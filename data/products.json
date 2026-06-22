@@ -6,11 +6,11 @@
   "name": "Accessories - Covers & Others",
   "cogs": 180.97,
   "weight": 0.4941,
+  "gst": 0.05,
   "variants": 4,
   "example": "Frido Deep Sleep pillow cover - Cooling Cover",
   "matched_family": "Deep Sleep Pillow patterned Cover",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 374
  },
  {
   "id": 2,
@@ -19,11 +19,11 @@
   "name": "Accessories - Covers & Others",
   "cogs": 209.49,
   "weight": 0.483,
+  "gst": 0.05,
   "variants": 2,
   "example": "Wedge Plus Cushion Cover - Teal Blue",
   "matched_family": "Wedge Plus Cushion Cover",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 599
  },
  {
   "id": 3,
@@ -32,11 +32,11 @@
   "name": "Accessories - Covers & Others",
   "cogs": 214.89,
   "weight": 0.483,
+  "gst": 0.05,
   "variants": 9,
   "example": "Wedge Plus Cushion Cover - Black",
   "matched_family": "Wedge Plus Cushion Cover",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 599
  },
  {
   "id": 4,
@@ -45,11 +45,11 @@
   "name": "Accessories - Covers & Others",
   "cogs": 231.85,
   "weight": 0.2,
+  "gst": 0.05,
   "variants": 2,
   "example": "Frido Latex Pillow - Cooling Cover",
   "matched_family": "Latex Pillow (Cooling Cover)",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 2999
  },
  {
   "id": 5,
@@ -58,11 +58,11 @@
   "name": "Accessories - Covers & Others",
   "cogs": 289.09,
   "weight": 0.483,
+  "gst": 0.05,
   "variants": 1,
   "example": "Frido Wedge Plus Cushion Cover - Cooling Cover",
   "matched_family": "Wedge Plus Cushion Cover",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 599
  },
  {
   "id": 6,
@@ -71,11 +71,11 @@
   "name": "Accessories - Covers & Others",
   "cogs": 732.57,
   "weight": 0.4941,
+  "gst": 0.05,
   "variants": 1,
   "example": "Frido Ultimate Deep Sleep Pillow - 4\" - Cooling Cover",
   "matched_family": "Deep Sleep Pillow patterned Cover",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 7,
@@ -84,11 +84,11 @@
   "name": "Accessories - Covers & Others",
   "cogs": 765.35,
   "weight": 0.4941,
+  "gst": 0.05,
   "variants": 1,
   "example": "Frido Ultimate Deep Sleep Pillow - 5\" - Cooling Cover",
   "matched_family": "Deep Sleep Pillow patterned Cover",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 8,
@@ -97,11 +97,11 @@
   "name": "Active socks (quarter length)",
   "cogs": 98.93,
   "weight": 0.299,
+  "gst": 0.05,
   "variants": 3,
   "example": "Active socks (quarter length) - Core White -L",
   "matched_family": "quarter length",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 399
  },
  {
   "id": 9,
@@ -110,11 +110,11 @@
   "name": "Adult Cast Cover",
   "cogs": 230.72,
   "weight": 0.2648,
+  "gst": 0.05,
   "variants": 1,
   "example": "Foot-Adult Cast Cover (Blue+White Ring with LDP Bag",
   "matched_family": "Foot Cast Cover",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 10,
@@ -123,11 +123,11 @@
   "name": "Adult Cast Cover",
   "cogs": 264.64,
   "weight": 0.2648,
+  "gst": 0.05,
   "variants": 1,
   "example": "Frido Adult Arm Cast Cover",
   "matched_family": "Arm Cast Cover",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 11,
@@ -136,11 +136,11 @@
   "name": "Adult Cast Cover",
   "cogs": 343.66,
   "weight": 0.4714,
+  "gst": 0.05,
   "variants": 1,
   "example": "XL Leg- Adult Cast Cover(Blue+White Ring with LDPBag)",
   "matched_family": "Leg Cast Cover",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 12,
@@ -149,11 +149,11 @@
   "name": "AeroMesh Classic- without Headrest",
   "cogs": 4675.41,
   "weight": 79.3915,
+  "gst": 0.18,
   "variants": 2,
   "example": "Frido AeroMesh Classic- without Headrest- Grey",
   "matched_family": "AeroMesh Ergo Classic Chair",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 13,
@@ -162,11 +162,11 @@
   "name": "Arcatron 2000 MAC101",
   "cogs": 6619.7,
   "weight": 0.0,
+  "gst": 0.18,
   "variants": 1,
   "example": "Arcatron 2000 MAC101 (w/o Top Seat)",
   "matched_family": "",
-  "gst": 0.18,
-  "gst_mapped": false
+  "mrp": 0
  },
  {
   "id": 14,
@@ -175,11 +175,11 @@
   "name": "Arcatron 2000 MAC101",
   "cogs": 7573.7,
   "weight": 0.0,
+  "gst": 0.18,
   "variants": 1,
   "example": "Arcatron 2000 MAC101",
   "matched_family": "",
-  "gst": 0.18,
-  "gst_mapped": false
+  "mrp": 0
  },
  {
   "id": 15,
@@ -188,11 +188,11 @@
   "name": "Arcatron Prime FPS005",
   "cogs": 14117.65,
   "weight": 0.0,
+  "gst": 0.18,
   "variants": 1,
   "example": "Arcatron Prime FPS005 (w/o Extension kit)",
   "matched_family": "",
-  "gst": 0.18,
-  "gst_mapped": false
+  "mrp": 0
  },
  {
   "id": 16,
@@ -201,11 +201,11 @@
   "name": "Arcatron Prime FPS005",
   "cogs": 18497.01,
   "weight": 0.0,
+  "gst": 0.18,
   "variants": 1,
   "example": "Arcatron Prime FPS005",
   "matched_family": "",
-  "gst": 0.18,
-  "gst_mapped": false
+  "mrp": 0
  },
  {
   "id": 17,
@@ -214,11 +214,11 @@
   "name": "Arcatron Prime FPX00X",
   "cogs": 12430.44,
   "weight": 0.0,
+  "gst": 0.18,
   "variants": 1,
   "example": "Arcatron Prime FPA007",
   "matched_family": "",
-  "gst": 0.18,
-  "gst_mapped": false
+  "mrp": 0
  },
  {
   "id": 18,
@@ -227,11 +227,11 @@
   "name": "Arcatron Prime SAC10X",
   "cogs": 9148.71,
   "weight": 0.0,
+  "gst": 0.18,
   "variants": 1,
   "example": "Arcatron SAC100",
   "matched_family": "",
-  "gst": 0.18,
-  "gst_mapped": false
+  "mrp": 0
  },
  {
   "id": 19,
@@ -240,11 +240,11 @@
   "name": "Arcatron Prime SXS100",
   "cogs": 12491.63,
   "weight": 0.0,
+  "gst": 0.18,
   "variants": 1,
   "example": "Arcatron Prime SAS100",
   "matched_family": "",
-  "gst": 0.18,
-  "gst_mapped": false
+  "mrp": 0
  },
  {
   "id": 20,
@@ -253,11 +253,11 @@
   "name": "Arcatron Prime SXS100",
   "cogs": 18826.19,
   "weight": 0.0,
+  "gst": 0.18,
   "variants": 1,
   "example": "Arcatron Prime SSS100",
   "matched_family": "",
-  "gst": 0.18,
-  "gst_mapped": false
+  "mrp": 0
  },
  {
   "id": 21,
@@ -266,11 +266,11 @@
   "name": "Arch Cushion Insoles - MaxComfort",
   "cogs": 104.49,
   "weight": 0.0,
+  "gst": 0.18,
   "variants": 1,
   "example": "Arch Cushion Insoles - MaxComfort - Small",
   "matched_family": "",
-  "gst": 0.18,
-  "gst_mapped": false
+  "mrp": 0
  },
  {
   "id": 22,
@@ -279,11 +279,11 @@
   "name": "Arch Cushion Insoles - MaxComfort",
   "cogs": 108.73,
   "weight": 0.0,
+  "gst": 0.18,
   "variants": 1,
   "example": "Arch Cushion Insoles - MaxComfort - Large",
   "matched_family": "",
-  "gst": 0.18,
-  "gst_mapped": false
+  "mrp": 0
  },
  {
   "id": 23,
@@ -292,11 +292,11 @@
   "name": "Arch Sports Insole",
   "cogs": 104.49,
   "weight": 0.4464,
+  "gst": 0.18,
   "variants": 1,
   "example": "Arch Sports Insole- Small",
   "matched_family": "Arch Sports Insole",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 499
  },
  {
   "id": 24,
@@ -305,11 +305,11 @@
   "name": "Arch Sports Insole",
   "cogs": 108.73,
   "weight": 0.4464,
+  "gst": 0.18,
   "variants": 1,
   "example": "Arch Sports Insole- Large",
   "matched_family": "Arch Sports Insole",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 25,
@@ -318,11 +318,11 @@
   "name": "Arch Sports Insole",
   "cogs": 120.39,
   "weight": 0.4464,
+  "gst": 0.18,
   "variants": 1,
   "example": "Arch Sports Insole- XL",
   "matched_family": "Arch Sports Insole",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 26,
@@ -331,11 +331,11 @@
   "name": "Arch Sports Insole",
   "cogs": 217.47,
   "weight": 0.4464,
+  "gst": 0.18,
   "variants": 1,
   "example": "Arch Sports Insole- Large Pack of 2",
   "matched_family": "Arch Sports Insole",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 27,
@@ -344,11 +344,11 @@
   "name": "Arch Support Insoles",
   "cogs": 277.27,
   "weight": 0.3852,
+  "gst": 0.18,
   "variants": 3,
   "example": "Arch Support Insoles -Large",
   "matched_family": "Arch Support Insoles Rigid",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 999
  },
  {
   "id": 28,
@@ -357,11 +357,11 @@
   "name": "Ball Of Foot Cushions",
   "cogs": 132.29,
   "weight": 0.204,
+  "gst": 0.18,
   "variants": 1,
   "example": "Ball Of Foot Cushions",
   "matched_family": "Ball of Foot Cushions",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 699
  },
  {
   "id": 29,
@@ -370,11 +370,11 @@
   "name": "Ball Of Foot Cushions Pro",
   "cogs": 87.8,
   "weight": 0.204,
+  "gst": 0.18,
   "variants": 1,
   "example": "Frido Ball of Foot Cushions Pro",
   "matched_family": "Ball of Foot Cushions",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 699
  },
  {
   "id": 30,
@@ -383,11 +383,11 @@
   "name": "COMBO - Ultimate Lumbar Cushion & Coccyx Cushion- L",
   "cogs": 1311.03,
   "weight": 2.701,
+  "gst": 0.18,
   "variants": 1,
   "example": "COMBO - Ultimate Lumbar Cushion & Coccyx Cushion- L",
   "matched_family": "Lumbar Cushion",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 31,
@@ -396,11 +396,11 @@
   "name": "COMBO - Ultimate Pro Seat Cushion & Pro Backrest Cushion",
   "cogs": 963.46,
   "weight": 6.348,
+  "gst": 0.05,
   "variants": 1,
   "example": "COMBO - Ultimate Pro Seat Cushion & Pro Backrest Cushion",
   "matched_family": "Pro Seat Cushion",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 1699
  },
  {
   "id": 32,
@@ -409,11 +409,11 @@
   "name": "COMBO-Frido Ultimate Car Backrest Cushion & Car Neck Pillow B",
   "cogs": 753.41,
   "weight": 3.9589,
+  "gst": 0.18,
   "variants": 1,
   "example": "COMBO-Frido Ultimate Car Backrest Cushion & Car Neck Pillow B",
   "matched_family": "Car Backrest Cushion",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 1199
  },
  {
   "id": 33,
@@ -422,11 +422,11 @@
   "name": "COMBO-Frido Ultimate Car Backrest Cushion & Car Neck Pillow G",
   "cogs": 753.41,
   "weight": 3.9589,
+  "gst": 0.18,
   "variants": 1,
   "example": "COMBO-Frido Ultimate Car Backrest Cushion & Car Neck Pillow G",
   "matched_family": "Car Backrest Cushion",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 1199
  },
  {
   "id": 34,
@@ -435,11 +435,11 @@
   "name": "Car Neck Pillow",
   "cogs": 280.56,
   "weight": 1.9035,
+  "gst": 0.18,
   "variants": 4,
   "example": "Car Neck Pillow Tan",
   "matched_family": "Car Neck Pillow",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 35,
@@ -448,11 +448,11 @@
   "name": "Car Neck Pillow",
   "cogs": 561.12,
   "weight": 1.9035,
+  "gst": 0.18,
   "variants": 1,
   "example": "Car Neck Pillow-Black (Pack of 2)",
   "matched_family": "Car Neck Pillow",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 36,
@@ -461,11 +461,11 @@
   "name": "Cloud Backrest Cushion",
   "cogs": 732.76,
   "weight": 1.935,
+  "gst": 0.18,
   "variants": 4,
   "example": "Frido Cloud Backrest Cushion- LILLY pad",
   "matched_family": "Cloud Backrest Cushion",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 1999
  },
  {
   "id": 37,
@@ -474,11 +474,11 @@
   "name": "Cloud Backrest Cushion",
   "cogs": 785.76,
   "weight": 1.935,
+  "gst": 0.18,
   "variants": 1,
   "example": "Frido Cloud Backrest Cushion- Black",
   "matched_family": "Cloud Backrest Cushion",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 1999
  },
  {
   "id": 38,
@@ -487,11 +487,11 @@
   "name": "Cloud Seat Cushion",
   "cogs": 599.2,
   "weight": 4.1454,
+  "gst": 0.18,
   "variants": 6,
   "example": "Frido Cloud Seat Cushion - Black",
   "matched_family": "Cloud Seat Cushion",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 1899
  },
  {
   "id": 39,
@@ -500,11 +500,11 @@
   "name": "Combo - Cloud Backrest & Cloud Seat Cushion BPink",
   "cogs": 1278.44,
   "weight": 1.935,
+  "gst": 0.18,
   "variants": 1,
   "example": "Combo - Cloud Backrest & Cloud Seat Cushion (BPink)",
   "matched_family": "Cloud Backrest Cushion",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 1899
  },
  {
   "id": 40,
@@ -513,11 +513,11 @@
   "name": "Combo - Cloud Backrest & Cloud Seat Cushion Black",
   "cogs": 1278.44,
   "weight": 1.935,
+  "gst": 0.18,
   "variants": 3,
   "example": "Combo - Cloud Backrest & Cloud Seat Cushion LP",
   "matched_family": "Cloud Backrest Cushion",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 1899
  },
  {
   "id": 41,
@@ -526,11 +526,11 @@
   "name": "Combo - Cloud Backrest & Cloud Seat Cushion Black",
   "cogs": 1331.44,
   "weight": 1.935,
+  "gst": 0.18,
   "variants": 2,
   "example": "Combo - Cloud Backrest & Cloud Seat Cushion Black",
   "matched_family": "Cloud Backrest Cushion",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 1899
  },
  {
   "id": 42,
@@ -539,11 +539,11 @@
   "name": "Combo - Cloud Backrest & Cloud Seat Cushion LP",
   "cogs": 1278.44,
   "weight": 1.935,
+  "gst": 0.18,
   "variants": 1,
   "example": "Combo - Cloud Backrest & Cloud Seat Cushion (LP)",
   "matched_family": "Cloud Backrest Cushion",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 1899
  },
  {
   "id": 43,
@@ -552,11 +552,11 @@
   "name": "Combo - Cloud Backrest & Cloud Seat Cushion MB",
   "cogs": 1278.44,
   "weight": 1.935,
+  "gst": 0.18,
   "variants": 1,
   "example": "Combo - Cloud Backrest & Cloud Seat Cushion (MB)",
   "matched_family": "Cloud Backrest Cushion",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 1899
  },
  {
   "id": 44,
@@ -565,11 +565,11 @@
   "name": "Combo - Cloud Backrest & Cloud Seat Cushion PGrey",
   "cogs": 1278.44,
   "weight": 1.935,
+  "gst": 0.18,
   "variants": 1,
   "example": "Combo - Cloud Backrest & Cloud Seat Cushion (PGrey)",
   "matched_family": "Cloud Backrest Cushion",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 1899
  },
  {
   "id": 45,
@@ -578,11 +578,11 @@
   "name": "Commode Chair",
   "cogs": 1583.14,
   "weight": 13.4028,
+  "gst": 0.05,
   "variants": 1,
   "example": "Arcatron Commode Chair- Narrow",
   "matched_family": "Frido Commode Chair",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 46,
@@ -591,11 +591,11 @@
   "name": "Commode Chair",
   "cogs": 1848.14,
   "weight": 13.4028,
+  "gst": 0.05,
   "variants": 1,
   "example": "Arcatron Commode Chair- Wide",
   "matched_family": "Frido Commode Chair",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 47,
@@ -604,11 +604,11 @@
   "name": "Complete Neck Support Combo",
   "cogs": 719.34,
   "weight": 0.0,
+  "gst": 0.18,
   "variants": 1,
   "example": "Complete Neck Support Combo - Black",
   "matched_family": "",
-  "gst": 0.18,
-  "gst_mapped": false
+  "mrp": 2399
  },
  {
   "id": 48,
@@ -617,11 +617,11 @@
   "name": "Electric Heating Pad",
   "cogs": 900.17,
   "weight": 0.924,
+  "gst": 0.18,
   "variants": 1,
   "example": "Electric Heating Pad - Grey",
   "matched_family": "Electric Heating Pad",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 49,
@@ -630,11 +630,11 @@
   "name": "Everyday Insole Combo",
   "cogs": 415.51,
   "weight": 0.0,
+  "gst": 0.18,
   "variants": 1,
   "example": "Everyday Insole Combo (S)",
   "matched_family": "",
-  "gst": 0.18,
-  "gst_mapped": false
+  "mrp": 1499
  },
  {
   "id": 50,
@@ -643,11 +643,11 @@
   "name": "Everyday Insole Combo",
   "cogs": 438.83,
   "weight": 0.0,
+  "gst": 0.18,
   "variants": 1,
   "example": "Everyday Insole Combo (L)",
   "matched_family": "",
-  "gst": 0.18,
-  "gst_mapped": false
+  "mrp": 1499
  },
  {
   "id": 51,
@@ -656,11 +656,11 @@
   "name": "Foldable Chair FSX10X",
   "cogs": 2586.2,
   "weight": 0.0,
+  "gst": 0.18,
   "variants": 1,
   "example": "Foldable Chair FSS101",
   "matched_family": "",
-  "gst": 0.18,
-  "gst_mapped": false
+  "mrp": 0
  },
  {
   "id": 52,
@@ -669,11 +669,11 @@
   "name": "Foldable Chair FSX10X",
   "cogs": 3010.2,
   "weight": 0.0,
+  "gst": 0.18,
   "variants": 1,
   "example": "Foldable Chair FSS100",
   "matched_family": "",
-  "gst": 0.18,
-  "gst_mapped": false
+  "mrp": 0
  },
  {
   "id": 53,
@@ -682,11 +682,11 @@
   "name": "Foldable Chair FSX10X",
   "cogs": 3699.2,
   "weight": 0.0,
+  "gst": 0.18,
   "variants": 1,
   "example": "Foldable Chair FSC101",
   "matched_family": "",
-  "gst": 0.18,
-  "gst_mapped": false
+  "mrp": 0
  },
  {
   "id": 54,
@@ -695,11 +695,11 @@
   "name": "Foldable Electric Wheelchair",
   "cogs": 22699.9,
   "weight": 53.136,
+  "gst": 0.05,
   "variants": 1,
   "example": "Frido Foldable Electric Wheelchair EL-FNN01",
   "matched_family": "Foldable Electric Wheelchair",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 55,
@@ -708,11 +708,11 @@
   "name": "Frido 3D Eye Mask",
   "cogs": 312.74,
   "weight": 0.2,
+  "gst": 0.05,
   "variants": 3,
   "example": "3D Eye Mask (Pro) - Grey",
   "matched_family": "3D Eye Mask",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 999
  },
  {
   "id": 56,
@@ -721,11 +721,11 @@
   "name": "Frido 3D Posture Plus Ergonomic Chair",
   "cogs": 7726.66,
   "weight": 94.3008,
+  "gst": 0.18,
   "variants": 4,
   "example": "Frido 3D Posture Plus Ergonomic Chair-Tan",
   "matched_family": "3DPP Ergonomic Chair",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 19999
  },
  {
   "id": 57,
@@ -734,11 +734,11 @@
   "name": "Frido Active Walking shoe",
   "cogs": 1291.01,
   "weight": 1.326,
+  "gst": 0.05,
   "variants": 13,
   "example": "Frido Active Walking shoe - Men's - Black-40",
-  "matched_family": "Men Active Walking Shoe",
-  "gst": 0.05,
-  "gst_mapped": true
+  "matched_family": "Women Active Walking Shoe",
+  "mrp": 0
  },
  {
   "id": 58,
@@ -747,11 +747,11 @@
   "name": "Frido AeroMesh Classic- with Headrest",
   "cogs": 4892.26,
   "weight": 79.3915,
+  "gst": 0.18,
   "variants": 2,
   "example": "Frido AeroMesh Classic- with Headrest- Grey",
   "matched_family": "AeroMesh Ergo Classic Chair With Headrest",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 59,
@@ -760,11 +760,11 @@
   "name": "Frido AeroMesh Ergo Chair",
   "cogs": 6876.73,
   "weight": 79.3915,
+  "gst": 0.18,
   "variants": 1,
   "example": "Frido AeroMesh Ergo Chair- Black",
   "matched_family": "AeroMesh Ergo Chair",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 15999
  },
  {
   "id": 60,
@@ -773,11 +773,11 @@
   "name": "Frido AeroMesh Ergo Chair",
   "cogs": 7867.83,
   "weight": 79.3915,
-  "variants": 1,
-  "example": "Frido AeroMesh Ergo Chair- Grey",
-  "matched_family": "AeroMesh Ergo Chair",
   "gst": 0.18,
-  "gst_mapped": true
+  "variants": 1,
+  "example": "Frido AeroMesh Ergo\u00a0Chair-\u00a0Grey",
+  "matched_family": "AeroMesh Ergo Chair",
+  "mrp": 15999
  },
  {
   "id": 61,
@@ -786,11 +786,11 @@
   "name": "Frido Arch Support Insole Rigid",
   "cogs": 277.27,
   "weight": 0.3852,
+  "gst": 0.18,
   "variants": 3,
   "example": "Frido Arch Support Insole Rigid- Large",
   "matched_family": "Arch Support Insole",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 999
  },
  {
   "id": 62,
@@ -799,11 +799,11 @@
   "name": "Frido Arch Support Insoles Rigid + Semi Rigid Combo",
   "cogs": 545.98,
   "weight": 0.3852,
+  "gst": 0.18,
   "variants": 1,
   "example": "Frido Arch Support Insoles Rigid + Semi Rigid Combo",
   "matched_family": "Arch Support Insoles Rigid",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 999
  },
  {
   "id": 63,
@@ -812,11 +812,11 @@
   "name": "Frido Baby Shoes",
   "cogs": 517.21,
   "weight": 0.3366,
-  "variants": 14,
-  "example": "Frido Baby Shoes -  Toffee Tan - EU-17",
-  "matched_family": "Baby Shoes",
   "gst": 0.05,
-  "gst_mapped": true
+  "variants": 14,
+  "example": "Frido Baby Shoes -\u00a0 Toffee Tan - EU-17",
+  "matched_family": "Baby Shoes",
+  "mrp": 1499
  },
  {
   "id": 64,
@@ -825,11 +825,11 @@
   "name": "Frido Bath Mat",
   "cogs": 480.48,
   "weight": 1.3536,
+  "gst": 0.18,
   "variants": 3,
   "example": "Frido Bath Mat - Grey",
   "matched_family": "Bath Mat",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 65,
@@ -838,11 +838,11 @@
   "name": "Frido Bear Grip Bath Mat",
   "cogs": 442.58,
   "weight": 5.0031,
-  "variants": 2,
-  "example": "Frido Bear Grip Bath Mat - Slate Grey - 800×400 mm",
-  "matched_family": "Bear Grip Bath Mat",
   "gst": 0.18,
-  "gst_mapped": true
+  "variants": 2,
+  "example": "Frido Bear Grip Bath Mat - Slate Grey - 800\u00d7400 mm",
+  "matched_family": "Bear Grip Bath Mat",
+  "mrp": 0
  },
  {
   "id": 66,
@@ -851,11 +851,11 @@
   "name": "Frido Bear Grip Bath Mat",
   "cogs": 473.93,
   "weight": 5.0031,
-  "variants": 2,
-  "example": "Frido Bear Grip Bath Mat - Slate Grey - 600×600 mm",
-  "matched_family": "Bear Grip Bath Mat",
   "gst": 0.18,
-  "gst_mapped": true
+  "variants": 2,
+  "example": "Frido Bear Grip Bath Mat - Slate Grey - 600\u00d7600 mm",
+  "matched_family": "Bear Grip Bath Mat",
+  "mrp": 0
  },
  {
   "id": 67,
@@ -864,11 +864,11 @@
   "name": "Frido Bear Grip Bath Mat",
   "cogs": 480.48,
   "weight": 5.0031,
+  "gst": 0.18,
   "variants": 1,
   "example": "Frido Bath Mat - Beige",
   "matched_family": "Bear Grip Bath Mat",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 68,
@@ -877,24 +877,24 @@
   "name": "Frido Bed Rail",
   "cogs": 1098.22,
   "weight": 12.4032,
+  "gst": 0.18,
   "variants": 1,
   "example": "Frido Bed Rail",
   "matched_family": "Frido Bed rail",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 69,
   "category": "Body Support",
-  "subcategory": "Frido Car Neck Rest Mini - Cream + Frido Slim Seat Cushion – Beige",
-  "name": "Frido Car Neck Rest Mini - Cream + Frido Slim Seat Cushion – Beige",
+  "subcategory": "Frido Car Neck Rest Mini - Cream + Frido Slim Seat Cushion \u2013 Beige",
+  "name": "Frido Car Neck Rest Mini - Cream + Frido Slim Seat Cushion \u2013 Beige",
   "cogs": 475.33,
   "weight": 2.3037,
-  "variants": 1,
-  "example": "Frido Car Neck Rest Mini - Cream + Frido Slim Seat Cushion – Beige",
-  "matched_family": "Slim Seat Cushion",
   "gst": 0.18,
-  "gst_mapped": true
+  "variants": 1,
+  "example": "Frido Car Neck Rest Mini - Cream + Frido Slim Seat Cushion \u2013 Beige",
+  "matched_family": "Slim Seat Cushion",
+  "mrp": 1299
  },
  {
   "id": 70,
@@ -903,11 +903,11 @@
   "name": "Frido Carbon Fiber Electric Wheelchair",
   "cogs": 74128.8,
   "weight": 45.024,
+  "gst": 0.05,
   "variants": 1,
   "example": "Frido Carbon Fiber Electric Wheelchair EL-FNN11",
   "matched_family": "Electric Wheelchair",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 71,
@@ -916,11 +916,11 @@
   "name": "Frido Carbon X Electric Wheelchair EL-FNN12",
   "cogs": 67375.88,
   "weight": 45.024,
+  "gst": 0.05,
   "variants": 1,
   "example": "Frido Carbon X Electric Wheelchair EL-FNN12",
   "matched_family": "Electric Wheelchair",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 72,
@@ -929,11 +929,11 @@
   "name": "Frido Cerebral Palsy Pediatric Wheelchair",
   "cogs": 19078.42,
   "weight": 57.2636,
+  "gst": 0.18,
   "variants": 1,
   "example": "Frido Cerebral Palsy Pediatric Wheelchair AP-DNN03",
   "matched_family": "Frido Cerebral Palsy Pediatric Wheelchair AP-DNN03",
-  "gst": 0.18,
-  "gst_mapped": false
+  "mrp": 0
  },
  {
   "id": 73,
@@ -942,11 +942,11 @@
   "name": "Frido Cervical Butterfly Pillow",
   "cogs": 691.52,
   "weight": 6.719,
+  "gst": 0.18,
   "variants": 6,
   "example": "Frido Cervical Butterfly Pillow-Blue",
   "matched_family": "Cervical Butterfly Pillow",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 1999
  },
  {
   "id": 74,
@@ -955,11 +955,11 @@
   "name": "Frido Cervical Butterfly Pillow",
   "cogs": 1383.05,
   "weight": 6.719,
+  "gst": 0.18,
   "variants": 1,
   "example": "Frido Cervical Butterfly Pillow- Blue (Pck of 2)",
   "matched_family": "Cervical Butterfly Pillow",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 1999
  },
  {
   "id": 75,
@@ -968,11 +968,11 @@
   "name": "Frido Chair Backrest Cushion",
   "cogs": 382.25,
   "weight": 2.4272,
+  "gst": 0.18,
   "variants": 1,
   "example": "Frido Chair Backrest Cushion",
   "matched_family": "Chair Backrest Cushion",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 76,
@@ -981,11 +981,11 @@
   "name": "Frido Cloud Comfort Arch Support Slippers",
   "cogs": 318.99,
   "weight": 0.9,
+  "gst": 0.05,
   "variants": 50,
   "example": "Frido Cloud Comfort Arch Support Slippers - Blue-3UK",
   "matched_family": "Arch Support Slippers",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 949
  },
  {
   "id": 77,
@@ -994,37 +994,37 @@
   "name": "Frido Cloud Comfort Shoes -Without Lace",
   "cogs": 803.41,
   "weight": 1.5028,
+  "gst": 0.05,
   "variants": 24,
   "example": "Frido Cloud Comfort Shoes - Without lace- Navy UK-6",
   "matched_family": "Without lace Shoes",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 78,
   "category": "Ortho Footwear",
-  "subcategory": "Frido Cloud Comfort Lace-up Shoes",
-  "name": "Frido Cloud Comfort Lace-up Shoes",
+  "subcategory": "Frido Cloud Comfort\u00a0Lace-up Shoes",
+  "name": "Frido Cloud Comfort\u00a0Lace-up Shoes",
   "cogs": 745.11,
   "weight": 1.9156,
+  "gst": 0.05,
   "variants": 25,
   "example": "Frido Women's Cloud Comfort laceup Shoes - Pink UK3",
   "matched_family": "Cloud Comfort lace-up Shoes",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 79,
   "category": "Ortho Footwear",
-  "subcategory": "Frido Cloud Comfort Lace-up Shoes",
-  "name": "Frido Cloud Comfort Lace-up Shoes",
+  "subcategory": "Frido Cloud Comfort\u00a0Lace-up Shoes",
+  "name": "Frido Cloud Comfort\u00a0Lace-up Shoes",
   "cogs": 808.71,
   "weight": 1.9156,
-  "variants": 24,
-  "example": "Frido Cloud Comfort Lace-up Shoes - Navy UK 6",
-  "matched_family": "Cloud Comfort lace-up Shoes",
   "gst": 0.05,
-  "gst_mapped": true
+  "variants": 24,
+  "example": "Frido Cloud Comfort\u00a0Lace-up Shoes - Navy UK 6",
+  "matched_family": "Cloud Comfort lace-up Shoes",
+  "mrp": 0
  },
  {
   "id": 80,
@@ -1033,219 +1033,219 @@
   "name": "Frido Cloud comfort Slippers",
   "cogs": 272.35,
   "weight": 0.9216,
+  "gst": 0.05,
   "variants": 50,
   "example": "Frido Cloud comfort Slippers - Blue-UK-3",
   "matched_family": "Cloud Comfort Slippers",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 849
  },
  {
   "id": 81,
   "category": "Ortho Footwear",
-  "subcategory": "Frido Cloud Comfort Sandal",
-  "name": "Frido Cloud Comfort Sandal",
+  "subcategory": "Frido Cloud\u00a0Comfort\u00a0Sandal",
+  "name": "Frido Cloud\u00a0Comfort\u00a0Sandal",
   "cogs": 668.79,
   "weight": 1.056,
-  "variants": 6,
-  "example": "Frido Cloud Comfort Sandal- Black -5",
-  "matched_family": "Cloud Comfort Sandal",
   "gst": 0.05,
-  "gst_mapped": true
+  "variants": 6,
+  "example": "Frido\u00a0Cloud\u00a0Comfort\u00a0Sandal-\u00a0Black -5",
+  "matched_family": "Cloud Comfort Sandal",
+  "mrp": 1899
  },
  {
   "id": 82,
   "category": "Ortho Footwear",
-  "subcategory": "Frido Cloud Comfort Sandal",
-  "name": "Frido Cloud Comfort Sandal",
+  "subcategory": "Frido Cloud\u00a0Comfort\u00a0Sandal",
+  "name": "Frido Cloud\u00a0Comfort\u00a0Sandal",
   "cogs": 673.03,
   "weight": 1.056,
+  "gst": 0.05,
   "variants": 17,
   "example": "Frido Cloud Comfort Sandal - Men - TAN UK-7",
   "matched_family": "Cloud Comfort Sandal",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 1899
  },
  {
   "id": 83,
   "category": "Ortho Footwear",
-  "subcategory": "Frido Cloud Comfort Sandal",
-  "name": "Frido Cloud Comfort Sandal",
+  "subcategory": "Frido Cloud\u00a0Comfort\u00a0Sandal",
+  "name": "Frido Cloud\u00a0Comfort\u00a0Sandal",
   "cogs": 678.44,
   "weight": 1.056,
+  "gst": 0.05,
   "variants": 1,
   "example": "Frido Cloud Comfort Sandal - Men - TAN UK-8",
   "matched_family": "Cloud Comfort Sandal",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 1899
  },
  {
   "id": 84,
   "category": "Ortho Footwear",
-  "subcategory": "Frido Cloud Comfort Sandal",
-  "name": "Frido Cloud Comfort Sandal",
+  "subcategory": "Frido Cloud\u00a0Comfort\u00a0Sandal",
+  "name": "Frido Cloud\u00a0Comfort\u00a0Sandal",
   "cogs": 679.39,
   "weight": 1.056,
-  "variants": 8,
-  "example": "Frido Cloud Comfort Sandal- Rose Pink - 4",
-  "matched_family": "Cloud Comfort Sandal",
   "gst": 0.05,
-  "gst_mapped": true
+  "variants": 8,
+  "example": "Frido\u00a0Cloud\u00a0Comfort\u00a0Sandal- Rose Pink - 4",
+  "matched_family": "Cloud Comfort Sandal",
+  "mrp": 1899
  },
  {
   "id": 85,
   "category": "Ortho Footwear",
-  "subcategory": "Frido Cloud Comfort Sandal",
-  "name": "Frido Cloud Comfort Sandal",
+  "subcategory": "Frido Cloud\u00a0Comfort\u00a0Sandal",
+  "name": "Frido Cloud\u00a0Comfort\u00a0Sandal",
   "cogs": 684.18,
   "weight": 1.056,
+  "gst": 0.05,
   "variants": 1,
   "example": "Frido Cloud Comfort Sandal - Men - TAN UK-11",
   "matched_family": "Cloud Comfort Sandal",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 1899
  },
  {
   "id": 86,
   "category": "Ortho Footwear",
-  "subcategory": "Frido Cloud Comfort Sandal",
-  "name": "Frido Cloud Comfort Sandal",
+  "subcategory": "Frido Cloud\u00a0Comfort\u00a0Sandal",
+  "name": "Frido Cloud\u00a0Comfort\u00a0Sandal",
   "cogs": 684.48,
   "weight": 1.056,
+  "gst": 0.05,
   "variants": 1,
   "example": "Frido Women's Cloud Comfort Sandal- Dark Silver-UK10",
   "matched_family": "Cloud Comfort Sandal",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 1899
  },
  {
   "id": 87,
   "category": "Ortho Footwear",
-  "subcategory": "Frido Cloud Comfort Sandal",
-  "name": "Frido Cloud Comfort Sandal",
+  "subcategory": "Frido Cloud\u00a0Comfort\u00a0Sandal",
+  "name": "Frido Cloud\u00a0Comfort\u00a0Sandal",
   "cogs": 686.96,
   "weight": 1.056,
+  "gst": 0.05,
   "variants": 1,
   "example": "Frido Women's Cloud Comfort Sandal- Dark Silver-UK9",
   "matched_family": "Cloud Comfort Sandal",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 1899
  },
  {
   "id": 88,
   "category": "Ortho Footwear",
-  "subcategory": "Frido Cloud Comfort Sandal",
-  "name": "Frido Cloud Comfort Sandal",
+  "subcategory": "Frido Cloud\u00a0Comfort\u00a0Sandal",
+  "name": "Frido Cloud\u00a0Comfort\u00a0Sandal",
   "cogs": 687.92,
   "weight": 1.056,
-  "variants": 1,
-  "example": "Frido Cloud Comfort Sandal- Black -9",
-  "matched_family": "Cloud Comfort Sandal",
   "gst": 0.05,
-  "gst_mapped": true
+  "variants": 1,
+  "example": "Frido\u00a0Cloud\u00a0Comfort\u00a0Sandal-\u00a0Black -9",
+  "matched_family": "Cloud Comfort Sandal",
+  "mrp": 1899
  },
  {
   "id": 89,
   "category": "Ortho Footwear",
-  "subcategory": "Frido Cloud Comfort Sandal",
-  "name": "Frido Cloud Comfort Sandal",
+  "subcategory": "Frido Cloud\u00a0Comfort\u00a0Sandal",
+  "name": "Frido Cloud\u00a0Comfort\u00a0Sandal",
   "cogs": 688.78,
   "weight": 1.056,
-  "variants": 1,
-  "example": "Frido Cloud Comfort Sandal- Black -6",
-  "matched_family": "Cloud Comfort Sandal",
   "gst": 0.05,
-  "gst_mapped": true
+  "variants": 1,
+  "example": "Frido\u00a0Cloud\u00a0Comfort\u00a0Sandal-\u00a0Black -6",
+  "matched_family": "Cloud Comfort Sandal",
+  "mrp": 1899
  },
  {
   "id": 90,
   "category": "Ortho Footwear",
-  "subcategory": "Frido Cloud Comfort Sandal",
-  "name": "Frido Cloud Comfort Sandal",
+  "subcategory": "Frido Cloud\u00a0Comfort\u00a0Sandal",
+  "name": "Frido Cloud\u00a0Comfort\u00a0Sandal",
   "cogs": 689.9,
   "weight": 1.056,
-  "variants": 1,
-  "example": "Frido Cloud Comfort Sandal- Black -7",
-  "matched_family": "Cloud Comfort Sandal",
   "gst": 0.05,
-  "gst_mapped": true
+  "variants": 1,
+  "example": "Frido\u00a0Cloud\u00a0Comfort\u00a0Sandal-\u00a0Black -7",
+  "matched_family": "Cloud Comfort Sandal",
+  "mrp": 1899
  },
  {
   "id": 91,
   "category": "Ortho Footwear",
-  "subcategory": "Frido Cloud Comfort Sandal",
-  "name": "Frido Cloud Comfort Sandal",
+  "subcategory": "Frido Cloud\u00a0Comfort\u00a0Sandal",
+  "name": "Frido Cloud\u00a0Comfort\u00a0Sandal",
   "cogs": 691.75,
   "weight": 1.056,
-  "variants": 1,
-  "example": "Frido Cloud Comfort Sandal - Taupe UK 4",
-  "matched_family": "Cloud Comfort Sandal",
   "gst": 0.05,
-  "gst_mapped": true
+  "variants": 1,
+  "example": "Frido Cloud\u00a0Comfort\u00a0Sandal\u00a0-\u00a0Taupe UK 4",
+  "matched_family": "Cloud Comfort Sandal",
+  "mrp": 1899
  },
  {
   "id": 92,
   "category": "Ortho Footwear",
-  "subcategory": "Frido Cloud Comfort Sandal",
-  "name": "Frido Cloud Comfort Sandal",
+  "subcategory": "Frido Cloud\u00a0Comfort\u00a0Sandal",
+  "name": "Frido Cloud\u00a0Comfort\u00a0Sandal",
   "cogs": 691.82,
   "weight": 1.056,
+  "gst": 0.05,
   "variants": 1,
   "example": "Frido Women's Cloud Comfort Sandal - Dark Silver-UK4",
   "matched_family": "Cloud Comfort Sandal",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 1899
  },
  {
   "id": 93,
   "category": "Ortho Footwear",
-  "subcategory": "Frido Cloud Comfort Sandal",
-  "name": "Frido Cloud Comfort Sandal",
+  "subcategory": "Frido Cloud\u00a0Comfort\u00a0Sandal",
+  "name": "Frido Cloud\u00a0Comfort\u00a0Sandal",
   "cogs": 692.11,
   "weight": 1.056,
-  "variants": 22,
-  "example": "Frido Cloud Comfort Sandal- Tan UK 5",
-  "matched_family": "Cloud Comfort Sandal",
   "gst": 0.05,
-  "gst_mapped": true
+  "variants": 22,
+  "example": "Frido Cloud\u00a0Comfort\u00a0Sandal- Tan UK 5",
+  "matched_family": "Cloud Comfort Sandal",
+  "mrp": 1899
  },
  {
   "id": 94,
   "category": "Ortho Footwear",
-  "subcategory": "Frido Cloud Comfort Sandal",
-  "name": "Frido Cloud Comfort Sandal",
+  "subcategory": "Frido Cloud\u00a0Comfort\u00a0Sandal",
+  "name": "Frido Cloud\u00a0Comfort\u00a0Sandal",
   "cogs": 696.35,
   "weight": 1.056,
+  "gst": 0.05,
   "variants": 2,
   "example": "Frido Cloud Comfort Sandal - Men - TAN UK-6",
   "matched_family": "Cloud Comfort Sandal",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 1899
  },
  {
   "id": 95,
   "category": "Ortho Footwear",
-  "subcategory": "Frido Cloud Comfort Sandal",
-  "name": "Frido Cloud Comfort Sandal",
+  "subcategory": "Frido Cloud\u00a0Comfort\u00a0Sandal",
+  "name": "Frido Cloud\u00a0Comfort\u00a0Sandal",
   "cogs": 696.88,
   "weight": 1.056,
+  "gst": 0.05,
   "variants": 1,
   "example": "Frido Women's Cloud Comfort Sandal - Dark Silver-UK3",
   "matched_family": "Cloud Comfort Sandal",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 1899
  },
  {
   "id": 96,
   "category": "Ortho Footwear",
-  "subcategory": "Frido Cloud Comfort Sandal",
-  "name": "Frido Cloud Comfort Sandal",
+  "subcategory": "Frido Cloud\u00a0Comfort\u00a0Sandal",
+  "name": "Frido Cloud\u00a0Comfort\u00a0Sandal",
   "cogs": 699.23,
   "weight": 1.056,
+  "gst": 0.05,
   "variants": 1,
   "example": "Frido Women's Cloud Comfort Sandal- Dark Silver-UK8",
   "matched_family": "Cloud Comfort Sandal",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 1899
  },
  {
   "id": 97,
@@ -1254,11 +1254,11 @@
   "name": "Frido Cold & Hot Therapy",
   "cogs": 365.94,
   "weight": 0.0343,
+  "gst": 0.18,
   "variants": 3,
   "example": "Frido Cold & Hot Therapy Cap Blue",
   "matched_family": "Hot & Cold Therapy Cap",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 1599
  },
  {
   "id": 98,
@@ -1267,11 +1267,11 @@
   "name": "Frido Comfort Formal Shoes",
   "cogs": 1244.37,
   "weight": 0.0,
+  "gst": 0.18,
   "variants": 16,
   "example": "Frido Comfort Formal Shoes - Black-39",
   "matched_family": "",
-  "gst": 0.18,
-  "gst_mapped": false
+  "mrp": 4499
  },
  {
   "id": 99,
@@ -1280,11 +1280,11 @@
   "name": "Frido Comfort School Sneakers",
   "cogs": 534.17,
   "weight": 0.0,
+  "gst": 0.18,
   "variants": 31,
   "example": "Frido Comfort School Sneakers Velcro-Black/Grey-18",
   "matched_family": "",
-  "gst": 0.18,
-  "gst_mapped": false
+  "mrp": 0
  },
  {
   "id": 100,
@@ -1293,11 +1293,11 @@
   "name": "Frido Comfort School Sneakers",
   "cogs": 608.37,
   "weight": 0.0,
+  "gst": 0.18,
   "variants": 6,
   "example": "Frido Comfort School Sneakers Velcro-Black/Grey-34",
   "matched_family": "",
-  "gst": 0.18,
-  "gst_mapped": false
+  "mrp": 0
  },
  {
   "id": 101,
@@ -1306,11 +1306,11 @@
   "name": "Frido Comfort School Sneakers",
   "cogs": 696.35,
   "weight": 0.0,
+  "gst": 0.18,
   "variants": 24,
   "example": "Frido Comfort School Sneakers Velcro-Black/Grey-39",
   "matched_family": "",
-  "gst": 0.18,
-  "gst_mapped": false
+  "mrp": 0
  },
  {
   "id": 102,
@@ -1319,11 +1319,11 @@
   "name": "Frido Comfort Sleep Bundle",
   "cogs": 1339.19,
   "weight": 0.0,
+  "gst": 0.18,
   "variants": 1,
   "example": "Frido Comfort Sleep Bundle",
   "matched_family": "",
-  "gst": 0.18,
-  "gst_mapped": false
+  "mrp": 0
  },
  {
   "id": 103,
@@ -1332,11 +1332,11 @@
   "name": "Frido Commode Chair",
   "cogs": 2287.48,
   "weight": 13.4028,
+  "gst": 0.05,
   "variants": 1,
   "example": "Frido Commode Chair",
   "matched_family": "Frido Commode Chair",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 104,
@@ -1345,11 +1345,11 @@
   "name": "Frido Cradle Arm Pillow",
   "cogs": 177.98,
   "weight": 1.7966,
+  "gst": 0.18,
   "variants": 2,
   "example": "Frido Cradle Arm Pillow - Blue",
   "matched_family": "Cradle Arm Pillow",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 105,
@@ -1358,11 +1358,11 @@
   "name": "Frido Cramp Relief Belt",
   "cogs": 914.07,
   "weight": 0.0,
+  "gst": 0.18,
   "variants": 2,
   "example": "Frido Cramp Relief Belt - Pink",
   "matched_family": "",
-  "gst": 0.18,
-  "gst_mapped": false
+  "mrp": 0
  },
  {
   "id": 106,
@@ -1371,11 +1371,11 @@
   "name": "Frido Crescent Adjustable Pillow",
   "cogs": 476.93,
   "weight": 6.1425,
+  "gst": 0.18,
   "variants": 1,
   "example": "Frido Crescent Adjustable Pillow-White",
   "matched_family": "Crescent Adjustable Pillow",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 1499
  },
  {
   "id": 107,
@@ -1384,11 +1384,11 @@
   "name": "Frido Cruise Mobility Scooter",
   "cogs": 22662.3,
   "weight": 58.344,
-  "variants": 2,
-  "example": "Frido Cruise Mobility Scooter SC-DNN01 - Black",
-  "matched_family": "Cruise Mobility Scooter",
   "gst": 0.05,
-  "gst_mapped": true
+  "variants": 2,
+  "example": "Frido Cruise Mobility Scooter SC-DNN01\u00a0- Black",
+  "matched_family": "Cruise Mobility Scooter",
+  "mrp": 0
  },
  {
   "id": 108,
@@ -1397,11 +1397,11 @@
   "name": "Frido Cruise Mobility Scooter",
   "cogs": 23025.03,
   "weight": 58.344,
+  "gst": 0.05,
   "variants": 1,
   "example": "Frido Cruise Mobility Scooter SC-DNN01 - Black",
   "matched_family": "Cruise Mobility Scooter",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 109,
@@ -1410,11 +1410,11 @@
   "name": "Frido Cruise Mobility Scooter",
   "cogs": 23655.87,
   "weight": 58.344,
+  "gst": 0.05,
   "variants": 1,
   "example": "Frido Cruise Mobility Scooter (Mobility Scooter - SC-DNN01)",
   "matched_family": "Cruise Mobility Scooter",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 110,
@@ -1423,11 +1423,11 @@
   "name": "Frido Cuddle Pillow",
   "cogs": 1036.98,
   "weight": 1.9652,
+  "gst": 0.18,
   "variants": 7,
   "example": "Frido Cuddle Pillow - Yellow",
   "matched_family": "Cuddle Pillow",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 111,
@@ -1436,11 +1436,11 @@
   "name": "Frido Cuddle Pillow",
   "cogs": 2073.95,
   "weight": 1.9652,
+  "gst": 0.18,
   "variants": 5,
   "example": "Frido Cuddle Pillow - Yellow (Pack of 2)",
   "matched_family": "Cuddle Pillow",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 112,
@@ -1449,11 +1449,11 @@
   "name": "Frido Dual Gel Pro Insoles",
   "cogs": 231.69,
   "weight": 0.57,
+  "gst": 0.18,
   "variants": 1,
   "example": "Frido Dual Gel Pro Insoles Women",
   "matched_family": "Dual Gel Pro Insoles",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 899
  },
  {
   "id": 113,
@@ -1462,11 +1462,11 @@
   "name": "Frido Dual Gel Pro Insoles",
   "cogs": 235.93,
   "weight": 0.57,
+  "gst": 0.18,
   "variants": 1,
   "example": "Frido Dual Gel Pro Insoles Men",
   "matched_family": "Dual Gel Pro Insoles",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 899
  },
  {
   "id": 114,
@@ -1475,11 +1475,11 @@
   "name": "Frido Dual Gel Pro Insoles",
   "cogs": 471.87,
   "weight": 0.57,
+  "gst": 0.18,
   "variants": 1,
   "example": "Frido Dual Gel Pro Insoles Men Pack of 2",
   "matched_family": "Dual Gel Pro Insoles",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 899
  },
  {
   "id": 115,
@@ -1488,11 +1488,11 @@
   "name": "Frido Embrace Ergo Chair",
   "cogs": 9655.57,
   "weight": 0.0,
+  "gst": 0.18,
   "variants": 2,
   "example": "Frido Embrace Ergo Chair - Core Grey",
   "matched_family": "",
-  "gst": 0.18,
-  "gst_mapped": false
+  "mrp": 25999
  },
  {
   "id": 116,
@@ -1501,11 +1501,11 @@
   "name": "Frido Embrace Ergo Chair",
   "cogs": 9939.05,
   "weight": 0.0,
+  "gst": 0.18,
   "variants": 1,
   "example": "Frido Embrace Ergo Chair - Core Black",
   "matched_family": "",
-  "gst": 0.18,
-  "gst_mapped": false
+  "mrp": 25999
  },
  {
   "id": 117,
@@ -1514,11 +1514,11 @@
   "name": "Frido ErgoLuxe Executive Chair",
   "cogs": 12752.15,
   "weight": 84.084,
-  "variants": 3,
-  "example": "Frido ErgoLuxe Executive Chair – Auburn",
-  "matched_family": "ErgoLuxe Executive Chairs",
   "gst": 0.18,
-  "gst_mapped": true
+  "variants": 3,
+  "example": "Frido ErgoLuxe Executive Chair \u2013 Auburn",
+  "matched_family": "ErgoLuxe Executive Chairs",
+  "mrp": 36999
  },
  {
   "id": 118,
@@ -1527,24 +1527,24 @@
   "name": "Frido ErgoLuxe Executive Chair",
   "cogs": 13049.64,
   "weight": 84.084,
-  "variants": 1,
-  "example": "Frido ErgoLuxe Executive Chair – Black",
-  "matched_family": "ErgoLuxe Executive Chairs",
   "gst": 0.18,
-  "gst_mapped": true
+  "variants": 1,
+  "example": "Frido ErgoLuxe Executive Chair \u2013 Black",
+  "matched_family": "ErgoLuxe Executive Chairs",
+  "mrp": 36999
  },
  {
   "id": 119,
   "category": "Ergo Furniture",
   "subcategory": "Frido ErgoLuxe Monitor Arm",
   "name": "Frido ErgoLuxe Monitor Arm",
-  "cogs": 4219.24,
+  "cogs": 5603.77,
   "weight": 2.898,
+  "gst": 0.18,
   "variants": 1,
   "example": "Frido ErgoLuxe Monitor Arm - Single -White - 2-10kg",
   "matched_family": "Monitor Arm",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 14999
  },
  {
   "id": 120,
@@ -1553,11 +1553,11 @@
   "name": "Frido Five Toe Socks",
   "cogs": 149.85,
   "weight": 0.299,
+  "gst": 0.18,
   "variants": 3,
   "example": "Frido Five Toe Socks - Universal Size / Ash Grey",
   "matched_family": "Five Toe Socks",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 599
  },
  {
   "id": 121,
@@ -1566,11 +1566,11 @@
   "name": "Frido Flip-Up Grab Bar",
   "cogs": 947.13,
   "weight": 3.375,
+  "gst": 0.18,
   "variants": 1,
   "example": "Frido Flip-Up Grab Bar (S)",
   "matched_family": "Flip Up Grab Bar",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 122,
@@ -1579,11 +1579,11 @@
   "name": "Frido Flip-Up Grab Bar",
   "cogs": 1008.76,
   "weight": 3.375,
+  "gst": 0.18,
   "variants": 1,
   "example": "Frido Flip-Up Grab Bar (M)",
   "matched_family": "Flip Up Grab Bar",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 123,
@@ -1592,11 +1592,11 @@
   "name": "Frido Flip-Up Grab Bar",
   "cogs": 1069.6,
   "weight": 3.375,
+  "gst": 0.18,
   "variants": 1,
   "example": "Frido Flip-Up Grab Bar (L)",
   "matched_family": "Flip Up Grab Bar",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 124,
@@ -1605,24 +1605,24 @@
   "name": "Frido Glide Ergo Chair",
   "cogs": 3725.72,
   "weight": 56.16,
+  "gst": 0.18,
   "variants": 4,
   "example": "Frido Glide Ergo Chair - Grey",
   "matched_family": "Glide Ergo chair",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 7999
  },
  {
   "id": 125,
   "category": "Orthotics",
-  "subcategory": "Frido Gym  Gloves",
-  "name": "Frido Gym  Gloves",
+  "subcategory": "Frido Gym\u00a0 Gloves",
+  "name": "Frido Gym\u00a0 Gloves",
   "cogs": 540.7,
   "weight": 0.3366,
+  "gst": 0.18,
   "variants": 17,
   "example": "Frido Gym Gloves - L - Grey",
-  "matched_family": "Gymï¿½ Gloves",
-  "gst": 0.18,
-  "gst_mapped": false
+  "matched_family": "Gym\u00ef\u00bf\u00bd Gloves",
+  "mrp": 0
  },
  {
   "id": 126,
@@ -1631,11 +1631,11 @@
   "name": "Frido Heavy Duty Commode Chair",
   "cogs": 4916.04,
   "weight": 18.5298,
+  "gst": 0.18,
   "variants": 1,
   "example": "Frido Heavy Duty Commode Chair",
   "matched_family": "Frido Heavy Duty Commode Chair",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 127,
@@ -1644,11 +1644,11 @@
   "name": "Frido Kids Cloud Comfort Shoes - Lace Ups",
   "cogs": 665.61,
   "weight": 1.9156,
+  "gst": 0.05,
   "variants": 44,
   "example": "Frido Kids Cloud Comfort Shoes - Lace Ups - Red-1",
   "matched_family": "Cloud Comfort lace-up Shoes",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 1999
  },
  {
   "id": 128,
@@ -1657,11 +1657,11 @@
   "name": "Frido Kids Socks-Quarter Length",
   "cogs": 76.64,
   "weight": 0.299,
+  "gst": 0.18,
   "variants": 10,
   "example": "Frido Kids Socks - Neon Green - Quarter Length 1-2 years",
   "matched_family": "quarter length",
-  "gst": 0.18,
-  "gst_mapped": false
+  "mrp": 399
  },
  {
   "id": 129,
@@ -1670,11 +1670,11 @@
   "name": "Frido Kids Socks-Quarter Length",
   "cogs": 79.82,
   "weight": 0.299,
+  "gst": 0.18,
   "variants": 4,
   "example": "Frido Kids Socks - Core Black - Quarter Length  4-6 years",
   "matched_family": "quarter length",
-  "gst": 0.18,
-  "gst_mapped": false
+  "mrp": 399
  },
  {
   "id": 130,
@@ -1683,11 +1683,11 @@
   "name": "Frido Kids Socks-Quarter Length",
   "cogs": 83.0,
   "weight": 0.299,
+  "gst": 0.18,
   "variants": 4,
   "example": "Frido Kids Socks - Core Black - Quarter Length  7-9 years",
   "matched_family": "quarter length",
-  "gst": 0.18,
-  "gst_mapped": false
+  "mrp": 399
  },
  {
   "id": 131,
@@ -1696,11 +1696,11 @@
   "name": "Frido Kids Travel Neck Pillow",
   "cogs": 331.63,
   "weight": 0.9241,
+  "gst": 0.18,
   "variants": 5,
   "example": "Frido Kids Travel Neck Pillow - Pink",
   "matched_family": "Travel Neck Pillow",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 999
  },
  {
   "id": 132,
@@ -1709,11 +1709,11 @@
   "name": "Frido Knee Pillow",
   "cogs": 298.53,
   "weight": 1.86,
+  "gst": 0.18,
   "variants": 2,
   "example": "Frido Knee Pillow - Grey",
   "matched_family": "Knee Pillow",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 1199
  },
  {
   "id": 133,
@@ -1722,11 +1722,11 @@
   "name": "Frido Knee Wrap",
   "cogs": 171.68,
   "weight": 0.2135,
+  "gst": 0.05,
   "variants": 11,
   "example": "Frido Knee Wrap - L- Black",
   "matched_family": "Knee Wrap",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 134,
@@ -1735,11 +1735,11 @@
   "name": "Frido Knee Wrap",
   "cogs": 178.04,
   "weight": 0.2135,
-  "variants": 5,
-  "example": "Frido Knee Wrap - M - White",
-  "matched_family": "Knee Wrap",
   "gst": 0.05,
-  "gst_mapped": true
+  "variants": 5,
+  "example": "Frido Knee Wrap - M\u00a0- White",
+  "matched_family": "Knee Wrap",
+  "mrp": 0
  },
  {
   "id": 135,
@@ -1748,11 +1748,11 @@
   "name": "Frido Maternity - Maternity pillow bundle - Baby Pink",
   "cogs": 615.99,
   "weight": 6.279,
+  "gst": 0.18,
   "variants": 2,
   "example": "Frido Maternity - Maternity pillow bundle - baby blue",
   "matched_family": "Maternity Pillow - Bundle",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 2199
  },
  {
   "id": 136,
@@ -1761,11 +1761,11 @@
   "name": "Frido Maternity Pillow Bundle Plus",
   "cogs": 855.88,
   "weight": 6.279,
+  "gst": 0.18,
   "variants": 2,
   "example": "Frido Maternity Pillow Bundle Plus - Baby Blue",
   "matched_family": "Maternity Pillow - Bundle",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 3099
  },
  {
   "id": 137,
@@ -1774,11 +1774,11 @@
   "name": "Frido Maternity Pillow Plus",
   "cogs": 639.42,
   "weight": 2.9106,
+  "gst": 0.18,
   "variants": 2,
   "example": "Frido Maternity Pillow Plus - Baby Blue",
   "matched_family": "Maternity Pillow",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 2499
  },
  {
   "id": 138,
@@ -1787,11 +1787,11 @@
   "name": "Frido Mattress Protector",
   "cogs": 315.36,
   "weight": 1.4492,
+  "gst": 0.05,
   "variants": 7,
   "example": "Frido Mattress Protector Grey - 36X72",
   "matched_family": "Mattress Protector",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 849
  },
  {
   "id": 139,
@@ -1800,11 +1800,11 @@
   "name": "Frido Mattress Protector",
   "cogs": 326.19,
   "weight": 1.4492,
+  "gst": 0.05,
   "variants": 1,
   "example": "Frido Mattress Protector Navy Blue - 36X72",
   "matched_family": "Mattress Protector",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 849
  },
  {
   "id": 140,
@@ -1813,11 +1813,11 @@
   "name": "Frido Mattress Protector",
   "cogs": 363.06,
   "weight": 1.4492,
+  "gst": 0.05,
   "variants": 4,
   "example": "Frido Mattress Protector Grey - 48X72",
   "matched_family": "Mattress Protector",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 849
  },
  {
   "id": 141,
@@ -1826,11 +1826,11 @@
   "name": "Frido Mattress Protector",
   "cogs": 409.7,
   "weight": 1.4492,
+  "gst": 0.05,
   "variants": 8,
   "example": "Frido Mattress Protector Grey - 60X72",
   "matched_family": "Mattress Protector",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 849
  },
  {
   "id": 142,
@@ -1839,11 +1839,11 @@
   "name": "Frido Mattress Protector",
   "cogs": 420.53,
   "weight": 1.4492,
+  "gst": 0.05,
   "variants": 4,
   "example": "Frido Mattress Protector Beige - 60X75",
   "matched_family": "Mattress Protector",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 849
  },
  {
   "id": 143,
@@ -1852,11 +1852,11 @@
   "name": "Frido Mattress Protector",
   "cogs": 422.65,
   "weight": 1.4492,
+  "gst": 0.05,
   "variants": 1,
   "example": "Frido Mattress Protector Grey - 60x78",
   "matched_family": "Mattress Protector",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 849
  },
  {
   "id": 144,
@@ -1865,11 +1865,11 @@
   "name": "Frido Mattress Protector",
   "cogs": 479.89,
   "weight": 1.4492,
+  "gst": 0.05,
   "variants": 11,
   "example": "Frido Mattress Protector Grey - 72x72",
   "matched_family": "Mattress Protector",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 849
  },
  {
   "id": 145,
@@ -1878,50 +1878,50 @@
   "name": "Frido Men's Comfort Dual Strap Sandals",
   "cogs": 787.51,
   "weight": 1.1033,
+  "gst": 0.05,
   "variants": 1,
   "example": "Frido Men's Comfort Dual Strap Sandals",
   "matched_family": "Dual Strap Sandals",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 2499
  },
  {
   "id": 146,
   "category": "Ortho Footwear",
-  "subcategory": "Frido Men’s Orthotics Dual Strap Sandals",
-  "name": "Frido Men’s Orthotics Dual Strap Sandals",
+  "subcategory": "Frido Men\u2019s Orthotics Dual Strap Sandals",
+  "name": "Frido Men\u2019s Orthotics Dual Strap Sandals",
   "cogs": 787.51,
   "weight": 1.1033,
+  "gst": 0.05,
   "variants": 56,
   "example": "Frido Men's Dual Strap Comfort Sandal - Black-UK-8",
   "matched_family": "Dual Strap Comfort Sandal",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 1999
  },
  {
   "id": 147,
   "category": "Ortho Footwear",
-  "subcategory": "Frido Men’s Orthotics Dual Strap Sandals",
-  "name": "Frido Men’s Orthotics Dual Strap Sandals",
+  "subcategory": "Frido Men\u2019s Orthotics Dual Strap Sandals",
+  "name": "Frido Men\u2019s Orthotics Dual Strap Sandals",
   "cogs": 988.91,
   "weight": 1.1033,
-  "variants": 14,
-  "example": "Frido Men’s Orthotics Dual Strap Sandals - Black-6UK",
-  "matched_family": "Dual Strap Sandals",
   "gst": 0.05,
-  "gst_mapped": true
+  "variants": 14,
+  "example": "Frido Men\u2019s Orthotics Dual Strap Sandals - Black-6UK",
+  "matched_family": "Dual Strap Sandals",
+  "mrp": 1999
  },
  {
   "id": 148,
   "category": "Ortho Footwear",
-  "subcategory": "Frido Men’s Orthotics Toe Ring Sandals",
-  "name": "Frido Men’s Orthotics Toe Ring Sandals",
+  "subcategory": "Frido Men\u2019s Orthotics Toe Ring Sandals",
+  "name": "Frido Men\u2019s Orthotics Toe Ring Sandals",
   "cogs": 988.91,
   "weight": 1.1033,
-  "variants": 14,
-  "example": "Frido Men’s Orthotics Toe Ring Sandals - Black-6UK",
-  "matched_family": "Toe Ring Sandals",
   "gst": 0.05,
-  "gst_mapped": true
+  "variants": 14,
+  "example": "Frido Men\u2019s Orthotics Toe Ring Sandals - Black-6UK",
+  "matched_family": "Toe Ring Sandals",
+  "mrp": 1999
  },
  {
   "id": 149,
@@ -1930,11 +1930,11 @@
   "name": "Frido Nasal Strips",
   "cogs": 89.65,
   "weight": 0.0462,
+  "gst": 0.18,
   "variants": 1,
   "example": "Frido Nasal Strips - Pack of 15",
   "matched_family": "Nasal Strip",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 499
  },
  {
   "id": 150,
@@ -1943,11 +1943,11 @@
   "name": "Frido Nasal Strips",
   "cogs": 156.12,
   "weight": 0.0462,
+  "gst": 0.18,
   "variants": 1,
   "example": "Frido Nasal Strips -Pack Of 30",
   "matched_family": "Nasal Strip",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 499
  },
  {
   "id": 151,
@@ -1956,11 +1956,11 @@
   "name": "Frido Office Chair Neck Rest Pillow",
   "cogs": 385.0,
   "weight": 1.944,
+  "gst": 0.18,
   "variants": 2,
   "example": "Frido Office Chair Neck Rest Pillow - Grey",
   "matched_family": "Office Neck Rest Pillow",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 152,
@@ -1969,11 +1969,11 @@
   "name": "Frido Ortho Slim Pillow",
   "cogs": 490.07,
   "weight": 0.9341,
+  "gst": 0.18,
   "variants": 2,
   "example": "Frido Ortho Slim Pillow",
   "matched_family": "Pillow",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 153,
@@ -1982,11 +1982,11 @@
   "name": "Frido Orthotics Compression Gloves",
   "cogs": 322.81,
   "weight": 0.24,
+  "gst": 0.05,
   "variants": 1,
   "example": "Frido Orthotics Compression Gloves Half - S",
   "matched_family": "Compression Gloves",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 999
  },
  {
   "id": 154,
@@ -1995,11 +1995,11 @@
   "name": "Frido Orthotics Compression Gloves",
   "cogs": 324.03,
   "weight": 0.24,
+  "gst": 0.05,
   "variants": 2,
   "example": "Frido Orthotics Compression Gloves Half-L",
   "matched_family": "Compression Gloves",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 999
  },
  {
   "id": 155,
@@ -2008,11 +2008,11 @@
   "name": "Frido Orthotics Compression Gloves",
   "cogs": 331.05,
   "weight": 0.24,
+  "gst": 0.05,
   "variants": 1,
   "example": "Frido Orthotics Compression Gloves Full -S",
   "matched_family": "Compression Gloves",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 999
  },
  {
   "id": 156,
@@ -2021,11 +2021,11 @@
   "name": "Frido Orthotics Compression Gloves",
   "cogs": 334.23,
   "weight": 0.24,
+  "gst": 0.05,
   "variants": 1,
   "example": "Frido Orthotics Compression Gloves Full -M",
   "matched_family": "Compression Gloves",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 999
  },
  {
   "id": 157,
@@ -2034,11 +2034,11 @@
   "name": "Frido Orthotics Compression Gloves",
   "cogs": 338.35,
   "weight": 0.24,
+  "gst": 0.05,
   "variants": 1,
   "example": "Frido Orthotics Compression Gloves Full -L",
   "matched_family": "Compression Gloves",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 999
  },
  {
   "id": 158,
@@ -2047,11 +2047,11 @@
   "name": "Frido Orthotics Compression Gloves",
   "cogs": 342.49,
   "weight": 0.24,
+  "gst": 0.05,
   "variants": 1,
   "example": "Frido Orthotics Compression Gloves Full -XL",
   "matched_family": "Compression Gloves",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 999
  },
  {
   "id": 159,
@@ -2060,11 +2060,11 @@
   "name": "Frido Orthotics Compression Gloves Half",
   "cogs": 324.54,
   "weight": 0.24,
+  "gst": 0.05,
   "variants": 1,
   "example": "Frido Orthotics Compression Gloves Half -XL",
   "matched_family": "Compression Gloves",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 999
  },
  {
   "id": 160,
@@ -2073,11 +2073,11 @@
   "name": "Frido Orthotics Heel Protector",
   "cogs": 284.96,
   "weight": 0.228,
+  "gst": 0.18,
   "variants": 6,
   "example": "Frido Orthotics Heel Protector - Beige - L",
   "matched_family": "Orthotics Heel Protector",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 899
  },
  {
   "id": 161,
@@ -2086,11 +2086,11 @@
   "name": "Frido Orthotics Knee Cap Support",
   "cogs": 292.11,
   "weight": 0.1596,
+  "gst": 0.05,
   "variants": 21,
   "example": "Frido Active Knee Cap Support Blue",
   "matched_family": "Knee Cap Support",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 899
  },
  {
   "id": 162,
@@ -2099,11 +2099,11 @@
   "name": "Frido Orthotics Knee Cap Support",
   "cogs": 584.23,
   "weight": 0.1596,
+  "gst": 0.05,
   "variants": 6,
   "example": "Frido Orthotics Knee Cap Support- Blue-L - Combo 2",
   "matched_family": "Orthotics Knee Cap",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 163,
@@ -2112,11 +2112,11 @@
   "name": "Frido Orthotics Lumbo Sacral Belt New",
   "cogs": 477.46,
   "weight": 0.4818,
+  "gst": 0.05,
   "variants": 1,
   "example": "Frido Orthotics Lumbo Sacral Belt New - S White",
   "matched_family": "Lumbo Sacral Belt",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 1599
  },
  {
   "id": 164,
@@ -2125,11 +2125,11 @@
   "name": "Frido Orthotics Lumbo Sacral Belt New",
   "cogs": 482.12,
   "weight": 0.4818,
+  "gst": 0.05,
   "variants": 1,
   "example": "Frido Orthotics Lumbo Sacral Belt New - M White",
   "matched_family": "Lumbo Sacral Belt",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 1599
  },
  {
   "id": 165,
@@ -2138,11 +2138,11 @@
   "name": "Frido Orthotics Lumbo Sacral Belt New",
   "cogs": 486.78,
   "weight": 0.4818,
+  "gst": 0.05,
   "variants": 1,
   "example": "Frido Orthotics Lumbo Sacral Belt New - L White",
   "matched_family": "Lumbo Sacral Belt",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 1599
  },
  {
   "id": 166,
@@ -2151,11 +2151,11 @@
   "name": "Frido Orthotics Lumbo Sacral Belt New",
   "cogs": 498.44,
   "weight": 0.4818,
+  "gst": 0.05,
   "variants": 1,
   "example": "Frido Orthotics Lumbo Sacral Belt New - XL White",
   "matched_family": "Lumbo Sacral Belt",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 1599
  },
  {
   "id": 167,
@@ -2164,11 +2164,11 @@
   "name": "Frido Orthotics Lumbo Sacral Belt New",
   "cogs": 507.77,
   "weight": 0.4818,
+  "gst": 0.05,
   "variants": 1,
   "example": "Frido Orthotics Lumbo Sacral Belt New - XXL White",
   "matched_family": "Lumbo Sacral Belt",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 1599
  },
  {
   "id": 168,
@@ -2177,11 +2177,11 @@
   "name": "Frido Orthotics Posture Corrector Seat",
   "cogs": 1392.95,
   "weight": 3.268,
+  "gst": 0.05,
   "variants": 1,
   "example": "Frido Orthotics Posture Corrector Seat - White",
   "matched_family": "Pro Posture Corrector",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 999
  },
  {
   "id": 169,
@@ -2190,11 +2190,11 @@
   "name": "Frido Orthotics Toe Seperator",
   "cogs": 59.82,
   "weight": 0.0,
+  "gst": 0.18,
   "variants": 3,
   "example": "Frido Orthotics Toe Seperator -L",
   "matched_family": "",
-  "gst": 0.18,
-  "gst_mapped": false
+  "mrp": 0
  },
  {
   "id": 170,
@@ -2203,11 +2203,11 @@
   "name": "Frido Orthotics Toe Seperator",
   "cogs": 119.63,
   "weight": 0.225,
+  "gst": 0.18,
   "variants": 1,
   "example": "Frido Orthotics Toe Separator -White-  Small 2 pairs",
   "matched_family": "Toe Separator",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 399
  },
  {
   "id": 171,
@@ -2216,11 +2216,11 @@
   "name": "Frido Plantar Fasciitis Combo",
   "cogs": 707.56,
   "weight": 0.0,
+  "gst": 0.18,
   "variants": 1,
   "example": "Frido Plantar Fasciitis Combo",
   "matched_family": "",
-  "gst": 0.18,
-  "gst_mapped": false
+  "mrp": 2199
  },
  {
   "id": 172,
@@ -2229,11 +2229,11 @@
   "name": "Frido Plantar Fasciitis Insole",
   "cogs": 388.57,
   "weight": 0.551,
-  "variants": 3,
-  "example": "Frido Plantar Fasciitis Insole – L",
-  "matched_family": "Plantar Fasciitis Insole",
   "gst": 0.18,
-  "gst_mapped": true
+  "variants": 3,
+  "example": "Frido Plantar Fasciitis Insole \u2013 L",
+  "matched_family": "Plantar Fasciitis Insole",
+  "mrp": 0
  },
  {
   "id": 173,
@@ -2242,11 +2242,11 @@
   "name": "Frido Premium Car Back Rest Cushion",
   "cogs": 561.51,
   "weight": 4.032,
+  "gst": 0.18,
   "variants": 4,
   "example": "Frido Premium Car Back Rest Cushion - Arctic Ivory",
   "matched_family": "Premium Car Back Rest Cushion",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 1799
  },
  {
   "id": 174,
@@ -2255,11 +2255,11 @@
   "name": "Frido Premium Car Comfort Bundle",
   "cogs": 1392.7,
   "weight": 0.0,
+  "gst": 0.18,
   "variants": 4,
   "example": "Frido Premium Car Comfort Bundle - Arctic Ivory",
   "matched_family": "",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 3999
  },
  {
   "id": 175,
@@ -2268,11 +2268,11 @@
   "name": "Frido Premium Car Neck Rest Cushion",
   "cogs": 387.2,
   "weight": 4.032,
+  "gst": 0.18,
   "variants": 5,
   "example": "Frido Premium Car Neck Rest Cushion",
   "matched_family": "Premium Car Back Rest Cushion",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 1499
  },
  {
   "id": 176,
@@ -2281,11 +2281,11 @@
   "name": "Frido Premium Car Wedge Seat Cushion",
   "cogs": 507.45,
   "weight": 3.384,
+  "gst": 0.18,
   "variants": 5,
   "example": "Frido Premium Car Wedge Seat Cushion",
   "matched_family": "Car Wedge Seat Cushion",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 1799
  },
  {
   "id": 177,
@@ -2294,11 +2294,11 @@
   "name": "Frido Prime Plus Electric Wheelchair",
   "cogs": 40028.02,
   "weight": 45.024,
+  "gst": 0.05,
   "variants": 1,
   "example": "Frido Prime Plus Electric Wheelchair",
   "matched_family": "Prime Plus Electric Wheelchair",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 178,
@@ -2307,11 +2307,11 @@
   "name": "Frido Prime Plus Electric Wheelchair",
   "cogs": 48773.02,
   "weight": 45.024,
+  "gst": 0.05,
   "variants": 1,
   "example": "Frido Prime Plus Electric Wheelchair with two batteries",
   "matched_family": "Prime Plus Electric Wheelchair",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 179,
@@ -2320,11 +2320,11 @@
   "name": "Frido School Shoe",
   "cogs": 506.61,
   "weight": 1.0659,
+  "gst": 0.18,
   "variants": 11,
   "example": "Frido School Shoe- Size- 28",
   "matched_family": "School Shoes",
-  "gst": 0.18,
-  "gst_mapped": false
+  "mrp": 1599
  },
  {
   "id": 180,
@@ -2333,11 +2333,11 @@
   "name": "Frido Shower Chair Curve",
   "cogs": 2930.08,
   "weight": 7.425,
+  "gst": 0.18,
   "variants": 1,
   "example": "Frido Shower Chair Curve",
   "matched_family": "Frido U shaped Shower Chair",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 181,
@@ -2346,11 +2346,11 @@
   "name": "Frido Shower Chair Pro",
   "cogs": 2195.82,
   "weight": 7.425,
+  "gst": 0.18,
   "variants": 1,
   "example": "Frido Shower Chair Pro (Shower Chair - HA-DSN01)",
   "matched_family": "Frido U shaped Shower Chair",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 182,
@@ -2359,11 +2359,11 @@
   "name": "Frido Standing Desk Converter",
   "cogs": 3850.82,
   "weight": 8.745,
+  "gst": 0.18,
   "variants": 1,
   "example": "Frido Standing Desk Converter",
   "matched_family": "Standing Desk Converter",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 7999
  },
  {
   "id": 183,
@@ -2372,11 +2372,11 @@
   "name": "Frido Swift Lite Everyday Wheelchair",
   "cogs": 35333.65,
   "weight": 51.52,
+  "gst": 0.05,
   "variants": 1,
   "example": "Frido Prime Electric Wheelchair (Electric Wheel Chair - EL-FNN02)",
   "matched_family": "Prime Electric Wheelchair (Electric Wheel Chair - EL-FNN02)",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 184,
@@ -2385,11 +2385,11 @@
   "name": "Frido Toilet Safety Gaurdrail",
   "cogs": 1803.74,
   "weight": 3.485,
+  "gst": 0.18,
   "variants": 1,
   "example": "Frido Toilet Safety Gaurdrail",
   "matched_family": "Toilet Safety Guardrail",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 185,
@@ -2398,11 +2398,11 @@
   "name": "Frido Transfer Lift",
   "cogs": 12813.07,
   "weight": 69.3132,
+  "gst": 0.05,
   "variants": 2,
   "example": "Frido Transfer Lift WideTR-DSC02",
   "matched_family": "Transfer Lift Chair- Wide",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 186,
@@ -2411,11 +2411,11 @@
   "name": "Frido Travel Neck Pillow - Bluish Grey (Pack of 2)",
   "cogs": 803.93,
   "weight": 0.9241,
+  "gst": 0.18,
   "variants": 1,
   "example": "Frido Travel Neck Pillow - Bluish Grey (Pack of 2)",
   "matched_family": "Travel Neck Pillow",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 1699
  },
  {
   "id": 187,
@@ -2424,11 +2424,11 @@
   "name": "Frido Travel Neck Pillow - Sapphire Blue (Pack of 2)",
   "cogs": 803.93,
   "weight": 0.9241,
+  "gst": 0.18,
   "variants": 1,
   "example": "Frido Travel Neck Pillow - Sapphire Blue (Pack of 2)",
   "matched_family": "Travel Neck Pillow",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 1699
  },
  {
   "id": 188,
@@ -2437,11 +2437,11 @@
   "name": "Frido Travel Neck Pillow - Wine (Pack of 2)",
   "cogs": 803.93,
   "weight": 0.9241,
+  "gst": 0.18,
   "variants": 1,
   "example": "Frido Travel Neck Pillow - Wine (Pack of 2)",
   "matched_family": "Travel Neck Pillow",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 1699
  },
  {
   "id": 189,
@@ -2450,11 +2450,11 @@
   "name": "Frido Travel Neck Pillow- Core Black (Pack of 2)",
   "cogs": 803.93,
   "weight": 0.9241,
+  "gst": 0.18,
   "variants": 1,
   "example": "Frido Travel Neck Pillow- Core Black (Pack of 2)",
   "matched_family": "Travel Neck Pillow",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 1699
  },
  {
   "id": 190,
@@ -2463,11 +2463,11 @@
   "name": "Frido Travel Sleep Combo",
   "cogs": 650.78,
   "weight": 1.1232,
+  "gst": 0.18,
   "variants": 4,
   "example": "Frido Travel Sleep Combo - Blue",
   "matched_family": "Travel Combo",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 1699
  },
  {
   "id": 191,
@@ -2476,11 +2476,11 @@
   "name": "Frido Travel Sleep Combo - Wine",
   "cogs": 650.78,
   "weight": 1.1232,
+  "gst": 0.18,
   "variants": 1,
   "example": "Frido Travel Sleep Combo - Wine",
   "matched_family": "Travel Combo",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 1699
  },
  {
   "id": 192,
@@ -2489,11 +2489,11 @@
   "name": "Frido Ultimate Car Backrest Cushion",
   "cogs": 472.84,
   "weight": 3.9589,
+  "gst": 0.18,
   "variants": 2,
   "example": "Frido Ultimate Car Backrest Cushion-Grey",
   "matched_family": "Car Backrest Cushion",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 1199
  },
  {
   "id": 193,
@@ -2502,11 +2502,11 @@
   "name": "Frido Ultimate Contour Cervical Pillow - Grey Mesh (Pack of 4)",
   "cogs": 1817.18,
   "weight": 3.2879,
+  "gst": 0.18,
   "variants": 1,
   "example": "Frido Ultimate Contour Cervical Pillow - Grey Mesh (Pack of 4)",
   "matched_family": "Contour Cervical Pillow",
-  "gst": 0.18,
-  "gst_mapped": false
+  "mrp": 0
  },
  {
   "id": 194,
@@ -2515,11 +2515,11 @@
   "name": "Frido Ultimate Contour Cervical Pillow - White Pack of 4",
   "cogs": 1817.18,
   "weight": 3.2879,
+  "gst": 0.18,
   "variants": 1,
   "example": "Frido Ultimate Contour Cervical Pillow - White Pack of 4",
   "matched_family": "Contour Cervical Pillow",
-  "gst": 0.18,
-  "gst_mapped": false
+  "mrp": 0
  },
  {
   "id": 195,
@@ -2528,11 +2528,11 @@
   "name": "Frido Ultimate Cozy Pillow",
   "cogs": 167.56,
   "weight": 3.4827,
-  "variants": 1,
-  "example": "Frido Ultimate Cozy Classic Pillow",
-  "matched_family": "Cozy Pillow",
   "gst": 0.18,
-  "gst_mapped": true
+  "variants": 1,
+  "example": "Frido Ultimate Cozy Classic\u00a0Pillow",
+  "matched_family": "Cozy Pillow",
+  "mrp": 999
  },
  {
   "id": 196,
@@ -2541,11 +2541,11 @@
   "name": "Frido Ultimate Cozy Pillow",
   "cogs": 198.78,
   "weight": 3.4827,
+  "gst": 0.18,
   "variants": 2,
   "example": "Ultimate Cozy Pillow",
   "matched_family": "Cozy Pillow",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 999
  },
  {
   "id": 197,
@@ -2554,11 +2554,11 @@
   "name": "Frido Ultimate Cozy Pillow - Pck of 2",
   "cogs": 417.07,
   "weight": 3.4827,
+  "gst": 0.18,
   "variants": 1,
   "example": "Frido Ultimate Cozy Pillow - Pck of 2",
   "matched_family": "Cozy Pillow",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 999
  },
  {
   "id": 198,
@@ -2567,11 +2567,11 @@
   "name": "Frido Ultimate Deep Sleep Pillow-X",
   "cogs": 613.45,
   "weight": 6.2361,
+  "gst": 0.18,
   "variants": 4,
   "example": "Queen Size Pillow",
   "matched_family": "Deep Sleep Pillow",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 199,
@@ -2580,11 +2580,11 @@
   "name": "Frido Ultimate Microfibre Sleeping pillow",
   "cogs": 167.56,
   "weight": 0.3572,
+  "gst": 0.18,
   "variants": 1,
   "example": "Frido Ultimate Microfibre Sleeping pillow (Pack of 1)",
   "matched_family": "Microfibre Sleeping pillow",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 200,
@@ -2593,11 +2593,11 @@
   "name": "Frido Ultimate Piles Pain Relief Seat Cushion",
   "cogs": 549.85,
   "weight": 6.348,
+  "gst": 0.05,
   "variants": 1,
   "example": "Frido Ultimate Piles Pain Relief Seat Cushion",
   "matched_family": "Pro Seat Cushion",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 1593
  },
  {
   "id": 201,
@@ -2606,11 +2606,11 @@
   "name": "Frido Ultimate Piles Pain Relief Seat Cushion Combo 4",
   "cogs": 2199.42,
   "weight": 6.348,
+  "gst": 0.05,
   "variants": 1,
   "example": "Frido Ultimate Piles Pain Relief Seat Cushion Combo 4",
   "matched_family": "Pro Seat Cushion",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 1593
  },
  {
   "id": 202,
@@ -2619,11 +2619,11 @@
   "name": "Frido Ultimate Wedge  Cushion- White & Grey Combo 2",
   "cogs": 1367.04,
   "weight": 4.6349,
+  "gst": 0.18,
   "variants": 1,
   "example": "Frido Ultimate Wedge  Cushion- White & Grey Combo 2",
   "matched_family": "Wedge Plus Cushion",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 1699
  },
  {
   "id": 203,
@@ -2632,11 +2632,11 @@
   "name": "Frido Ultimate Wedge Cushion",
   "cogs": 588.12,
   "weight": 4.6349,
+  "gst": 0.18,
   "variants": 1,
   "example": "Wedge Cushion - Black",
   "matched_family": "Wedge Plus Cushion",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 1699
  },
  {
   "id": 204,
@@ -2645,11 +2645,11 @@
   "name": "Frido Ultimate Wedge Cushion",
   "cogs": 683.52,
   "weight": 4.6349,
+  "gst": 0.18,
   "variants": 1,
   "example": "Frido Ultimate Wedge Cushion- White & Gray",
   "matched_family": "Wedge Plus Cushion",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 1699
  },
  {
   "id": 205,
@@ -2658,11 +2658,11 @@
   "name": "Frido Ultimate Wedge Cushion",
   "cogs": 688.82,
   "weight": 4.6349,
+  "gst": 0.18,
   "variants": 1,
   "example": "Wedge Cushion - White & Black",
   "matched_family": "Wedge Plus Cushion",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 1699
  },
  {
   "id": 206,
@@ -2671,11 +2671,11 @@
   "name": "Frido Ultimate Wedge Cushion-Cooling Cover",
   "cogs": 908.07,
   "weight": 0.483,
+  "gst": 0.05,
   "variants": 1,
   "example": "Frido Ultimate Wedge Plus Cushion - Cooling Cover",
   "matched_family": "Wedge Plus Cushion Cover",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 2199
  },
  {
   "id": 207,
@@ -2684,11 +2684,11 @@
   "name": "Frido Ultimate Wedge Plus Cushion",
   "cogs": 588.12,
   "weight": 4.6349,
+  "gst": 0.18,
   "variants": 1,
   "example": "Frido Ultimate Wedge Cushion- White",
   "matched_family": "Wedge Plus Cushion",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 2199
  },
  {
   "id": 208,
@@ -2697,11 +2697,11 @@
   "name": "Frido Ultimate Wedge Plus Cushion",
   "cogs": 598.9,
   "weight": 4.6349,
+  "gst": 0.18,
   "variants": 2,
   "example": "Frido Ultimate Wedge Plus Cushion- White",
   "matched_family": "Wedge Plus Cushion",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 2199
  },
  {
   "id": 209,
@@ -2710,11 +2710,11 @@
   "name": "Frido Ultimate Wedge Plus Cushion",
   "cogs": 663.56,
   "weight": 4.6349,
+  "gst": 0.18,
   "variants": 10,
   "example": "Ultimate Wedge Plus Cushion",
   "matched_family": "Wedge Plus Cushion",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 2199
  },
  {
   "id": 210,
@@ -2723,11 +2723,11 @@
   "name": "Frido Ultimate Wedge Plus Cushion- Black Combo 2",
   "cogs": 1327.12,
   "weight": 4.6349,
+  "gst": 0.18,
   "variants": 1,
   "example": "Frido Ultimate Wedge Plus Cushion- Black Combo 2",
   "matched_family": "Wedge Plus Cushion",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 2199
  },
  {
   "id": 211,
@@ -2736,11 +2736,11 @@
   "name": "Frido Ultimate Wedge Plus Cushion- White  Combo 2",
   "cogs": 1197.8,
   "weight": 4.6349,
+  "gst": 0.18,
   "variants": 1,
   "example": "Frido Ultimate Wedge Plus Cushion- White  Combo 2",
   "matched_family": "Wedge Plus Cushion",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 2199
  },
  {
   "id": 212,
@@ -2749,11 +2749,11 @@
   "name": "Frido Ultimate Wedge Plus Cushion- White & Gray Combo 2",
   "cogs": 1197.8,
   "weight": 4.6349,
+  "gst": 0.18,
   "variants": 1,
   "example": "Frido Ultimate Wedge Plus Cushion- White & Gray Combo 2",
   "matched_family": "Wedge Plus Cushion",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 2199
  },
  {
   "id": 213,
@@ -2762,11 +2762,11 @@
   "name": "Frido Ultimate Wedge Plus Cushion- White & Gray Combo 4",
   "cogs": 2395.6,
   "weight": 4.6349,
+  "gst": 0.18,
   "variants": 1,
   "example": "Frido Ultimate Wedge Plus Cushion- White & Gray Combo 4",
   "matched_family": "Wedge Plus Cushion",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 2199
  },
  {
   "id": 214,
@@ -2775,24 +2775,24 @@
   "name": "Frido Ultimate Wedge Plus Max Cushion",
   "cogs": 1105.64,
   "weight": 9.525,
+  "gst": 0.18,
   "variants": 3,
   "example": "Frido Ultimate Wedge Plus Max Cushion - Black",
   "matched_family": "Wedge Plus Max Cushion",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 2499
  },
  {
   "id": 215,
   "category": "Ortho Footwear",
-  "subcategory": "Frido Unisex orthoticsÂ  V-Strap Sandals",
-  "name": "Frido Unisex orthoticsÂ  V-Strap Sandals",
+  "subcategory": "Frido Unisex orthotics\u00c2\u00a0 V-Strap Sandals",
+  "name": "Frido Unisex orthotics\u00c2\u00a0 V-Strap Sandals",
   "cogs": 644.41,
   "weight": 1.7966,
-  "variants": 9,
-  "example": "Frido Unisex orthoticsÂ  V-Strap Sandals - Black-3UK",
-  "matched_family": "V-Strap Sandals",
   "gst": 0.05,
-  "gst_mapped": true
+  "variants": 9,
+  "example": "Frido Unisex orthotics\u00c2\u00a0 V-Strap Sandals - Black-3UK",
+  "matched_family": "V-Strap Sandals",
+  "mrp": 1999
  },
  {
   "id": 216,
@@ -2801,11 +2801,11 @@
   "name": "Frido Vajra Gaming Chair",
   "cogs": 20280.44,
   "weight": 0.0,
+  "gst": 0.18,
   "variants": 2,
   "example": "Frido Vajra Gaming Chair - Thunder Grey",
   "matched_family": "",
-  "gst": 0.18,
-  "gst_mapped": false
+  "mrp": 49000
  },
  {
   "id": 217,
@@ -2814,11 +2814,11 @@
   "name": "Frido Vajra Gaming Chair",
   "cogs": 25865.02,
   "weight": 0.0,
+  "gst": 0.18,
   "variants": 1,
   "example": "Frido Vajra Gaming Chair Pro - Lightening Yellow",
   "matched_family": "",
-  "gst": 0.18,
-  "gst_mapped": false
+  "mrp": 49000
  },
  {
   "id": 218,
@@ -2827,11 +2827,11 @@
   "name": "Frido Vajra Gaming Chair",
   "cogs": 26290.66,
   "weight": 0.0,
-  "variants": 1,
-  "example": "Frido Vajra Gaming Chair Pro - Thunder Grey",
-  "matched_family": "",
   "gst": 0.18,
-  "gst_mapped": false
+  "variants": 1,
+  "example": "Frido\u00a0Vajra Gaming Chair Pro - Thunder Grey",
+  "matched_family": "",
+  "mrp": 49000
  },
  {
   "id": 219,
@@ -2840,11 +2840,11 @@
   "name": "Frido Walker Prime With Wheels",
   "cogs": 1358.87,
   "weight": 23.716,
+  "gst": 0.05,
   "variants": 1,
   "example": "Frido Walker Prime With Wheels",
   "matched_family": "Frido Walker with wheels",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 220,
@@ -2853,11 +2853,11 @@
   "name": "Frido Women's Arch Comfort Sandals",
   "cogs": 662.43,
   "weight": 1.0846,
+  "gst": 0.18,
   "variants": 18,
   "example": "Frido Women's Arch Comfort Sandals - Rose Gold-3",
   "matched_family": "Arch Comfort Sandals",
-  "gst": 0.18,
-  "gst_mapped": false
+  "mrp": 1999
  },
  {
   "id": 221,
@@ -2866,11 +2866,11 @@
   "name": "Frido Women's Cloud Comfort Sandals -Toeless",
   "cogs": 681.77,
   "weight": 1.5028,
+  "gst": 0.18,
   "variants": 48,
   "example": "Frido Women's Cloud Comfort Sandals - Toeless - Tan-3",
   "matched_family": "Cloud Comfort Sandals Toeless",
-  "gst": 0.18,
-  "gst_mapped": false
+  "mrp": 2399
  },
  {
   "id": 222,
@@ -2879,11 +2879,11 @@
   "name": "Frido Women's Comfort Flat Sandals",
   "cogs": 644.41,
   "weight": 1.326,
+  "gst": 0.05,
   "variants": 40,
   "example": "Frido Women's Ethnic Comfort Flat Sandal - Nude Sand UK-3",
   "matched_family": "Comfort Flat Sandals",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 1899
  },
  {
   "id": 223,
@@ -2892,11 +2892,11 @@
   "name": "Frido Women's Comfort Flat Sandals",
   "cogs": 647.59,
   "weight": 1.326,
+  "gst": 0.18,
   "variants": 44,
   "example": "Frido Women's Comfort Flat Sandals - Black -38",
   "matched_family": "Comfort Flat Sandals",
-  "gst": 0.18,
-  "gst_mapped": false
+  "mrp": 1599
  },
  {
   "id": 224,
@@ -2905,24 +2905,24 @@
   "name": "Frido x HRX Barefoot Sock Shoe Pro",
   "cogs": 440.78,
   "weight": 0.3468,
+  "gst": 0.18,
   "variants": 5,
   "example": "Frido x HRX Barefoot Sock Shoe Pro-L",
   "matched_family": "HRX Barefoot Sock Shoe",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 1999
  },
  {
   "id": 225,
   "category": "Orthotics",
-  "subcategory": "Frido Eye Mask",
-  "name": "Frido Eye Mask",
+  "subcategory": "Frido\u00a0Eye Mask",
+  "name": "Frido\u00a0Eye Mask",
   "cogs": 248.81,
   "weight": 0.2,
+  "gst": 0.05,
   "variants": 8,
   "example": "Frido Eye Mask - Pink",
   "matched_family": "Eye Mask",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 699
  },
  {
   "id": 226,
@@ -2931,11 +2931,11 @@
   "name": "Gel Max Insole",
   "cogs": 250.99,
   "weight": 0.3848,
-  "variants": 2,
-  "example": "Frido Gel Max Insole – L",
-  "matched_family": "Gel Max Insole",
   "gst": 0.18,
-  "gst_mapped": true
+  "variants": 2,
+  "example": "Frido Gel Max Insole \u2013 L",
+  "matched_family": "Gel Max Insole",
+  "mrp": 0
  },
  {
   "id": 227,
@@ -2944,11 +2944,11 @@
   "name": "Heel Cup",
   "cogs": 78.79,
   "weight": 0.21,
+  "gst": 0.18,
   "variants": 1,
   "example": "Heel Cup (Women) - Frido",
   "matched_family": "Heel Pad",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 228,
@@ -2957,11 +2957,11 @@
   "name": "Heel Cup",
   "cogs": 87.27,
   "weight": 0.21,
+  "gst": 0.18,
   "variants": 1,
   "example": "Heel Cup (Men) - Frido",
   "matched_family": "Heel Pad",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 229,
@@ -2970,11 +2970,11 @@
   "name": "Heel Cup Pro",
   "cogs": 76.67,
   "weight": 0.21,
+  "gst": 0.18,
   "variants": 6,
   "example": "Frido Orthopaedic Heel Pad Pro - M",
   "matched_family": "Heel Pad",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 230,
@@ -2983,11 +2983,11 @@
   "name": "Insoles - Dual Gel",
   "cogs": 226.39,
   "weight": 0.57,
+  "gst": 0.18,
   "variants": 2,
   "example": "Insoles Men - Dual Gel",
   "matched_family": "Dual Gel Pro Insoles",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 231,
@@ -2996,11 +2996,11 @@
   "name": "Insoles - Gel Cloud",
   "cogs": 152.64,
   "weight": 0.4088,
+  "gst": 0.18,
   "variants": 2,
   "example": "Insoles Men - Gel Cloud",
   "matched_family": "Gel Cloud",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 232,
@@ -3009,11 +3009,11 @@
   "name": "Kinesiology Tape",
   "cogs": 181.3,
   "weight": 0.0596,
+  "gst": 0.05,
   "variants": 1,
   "example": "Kinesiology Tape - Light Blue",
   "matched_family": "Kinesiology Tape",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 499
  },
  {
   "id": 233,
@@ -3022,11 +3022,11 @@
   "name": "Kinesiology Tape",
   "cogs": 251.94,
   "weight": 0.0596,
+  "gst": 0.05,
   "variants": 1,
   "example": "Kinesiology Tape - Skin",
   "matched_family": "Kinesiology Tape",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 499
  },
  {
   "id": 234,
@@ -3035,11 +3035,11 @@
   "name": "Lap Desk Pillow",
   "cogs": 1354.39,
   "weight": 20.3344,
+  "gst": 0.18,
   "variants": 5,
   "example": "Ultimate Lap Desk Pillow",
   "matched_family": "Lap Desk Pillow",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 3299
  },
  {
   "id": 235,
@@ -3048,11 +3048,11 @@
   "name": "Latex Pillow",
   "cogs": 900.24,
   "weight": 5.28,
+  "gst": 0.18,
   "variants": 1,
   "example": "Standard Latex Pillow 60X40X12 CM",
   "matched_family": "Latex Pillow (Cooling)",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 2999
  },
  {
   "id": 236,
@@ -3061,11 +3061,11 @@
   "name": "Leg Elevation Pillow",
   "cogs": 841.35,
   "weight": 4.796,
+  "gst": 0.18,
   "variants": 10,
   "example": "Frido Leg Elevation Pillow -Blue",
   "matched_family": "Leg Elevation Pillow",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 2199
  },
  {
   "id": 237,
@@ -3074,11 +3074,11 @@
   "name": "Lumbo Sacral Belt",
   "cogs": 477.46,
   "weight": 0.4818,
+  "gst": 0.05,
   "variants": 2,
   "example": "Frido Orthotics Lumbo Sacral Belt - S",
   "matched_family": "Lumbo Sacral Belt",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 1599
  },
  {
   "id": 238,
@@ -3087,11 +3087,11 @@
   "name": "Lumbo Sacral Belt",
   "cogs": 482.12,
   "weight": 0.4818,
+  "gst": 0.05,
   "variants": 1,
   "example": "Frido Orthotics Lumbo Sacral Belt - M",
   "matched_family": "Lumbo Sacral Belt",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 1599
  },
  {
   "id": 239,
@@ -3100,11 +3100,11 @@
   "name": "Lumbo Sacral Belt",
   "cogs": 482.33,
   "weight": 0.4818,
+  "gst": 0.05,
   "variants": 1,
   "example": "Frido Orthotics Lumbo Sacral Belt Black - L",
   "matched_family": "Lumbo Sacral Belt",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 1599
  },
  {
   "id": 240,
@@ -3113,11 +3113,11 @@
   "name": "Lumbo Sacral Belt",
   "cogs": 486.78,
   "weight": 0.4818,
+  "gst": 0.05,
   "variants": 1,
   "example": "Frido Orthotics Lumbo Sacral Belt - L",
   "matched_family": "Lumbo Sacral Belt",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 1599
  },
  {
   "id": 241,
@@ -3126,11 +3126,11 @@
   "name": "Lumbo Sacral Belt",
   "cogs": 498.44,
   "weight": 0.4818,
+  "gst": 0.05,
   "variants": 1,
   "example": "Frido Orthotics Lumbo Sacral Belt - XL",
   "matched_family": "Lumbo Sacral Belt",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 1599
  },
  {
   "id": 242,
@@ -3139,11 +3139,11 @@
   "name": "Lumbo Sacral Belt",
   "cogs": 507.77,
   "weight": 0.4818,
+  "gst": 0.05,
   "variants": 1,
   "example": "Frido Orthotics Lumbo Sacral Belt - XXL",
   "matched_family": "Lumbo Sacral Belt",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 1599
  },
  {
   "id": 243,
@@ -3152,11 +3152,11 @@
   "name": "Masks",
   "cogs": 118.08,
   "weight": 0.0474,
+  "gst": 0.18,
   "variants": 3,
   "example": "Aerosilver - Grey - L Size",
   "matched_family": "Aerosilver Mask",
-  "gst": 0.18,
-  "gst_mapped": false
+  "mrp": 0
  },
  {
   "id": 244,
@@ -3165,11 +3165,11 @@
   "name": "Masks",
   "cogs": 279.69,
   "weight": 0.0474,
+  "gst": 0.05,
   "variants": 1,
   "example": "Frido Ultimate Face Mask Large - Black",
   "matched_family": "Ultimate Pro Face Mask",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 245,
@@ -3178,11 +3178,11 @@
   "name": "Masks",
   "cogs": 331.11,
   "weight": 0.4277,
+  "gst": 0.05,
   "variants": 1,
   "example": "Frido Ultimate Pro Mask Large - Black",
-  "matched_family": "Ultimate Mask",
-  "gst": 0.05,
-  "gst_mapped": true
+  "matched_family": "Ultimate Kids Mask",
+  "mrp": 0
  },
  {
   "id": 246,
@@ -3191,11 +3191,11 @@
   "name": "Masks",
   "cogs": 363.28,
   "weight": 0.4277,
+  "gst": 0.05,
   "variants": 4,
   "example": "Frido Ultimate Pro Mask Large - Grey",
-  "matched_family": "Ultimate Mask",
-  "gst": 0.05,
-  "gst_mapped": true
+  "matched_family": "Ultimate Kids Mask",
+  "mrp": 0
  },
  {
   "id": 247,
@@ -3204,11 +3204,11 @@
   "name": "Maternity Pillow",
   "cogs": 453.87,
   "weight": 2.9106,
+  "gst": 0.18,
   "variants": 2,
   "example": "Frido Maternity - Maternity pillow - Baby Blue",
   "matched_family": "Maternity Pillow",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 248,
@@ -3217,11 +3217,11 @@
   "name": "Maternity Wedge Pillow",
   "cogs": 331.02,
   "weight": 2.9106,
+  "gst": 0.18,
   "variants": 1,
   "example": "Maternity Wedge Pillow - Off White",
   "matched_family": "Maternity Wedge Pillow",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 249,
@@ -3230,11 +3230,11 @@
   "name": "Maternity Wedge Pillow",
   "cogs": 362.82,
   "weight": 2.9106,
+  "gst": 0.18,
   "variants": 1,
   "example": "Maternity Wedge Pillow - Grey",
   "matched_family": "Maternity Wedge Pillow",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 250,
@@ -3243,11 +3243,11 @@
   "name": "Mattress Topper",
   "cogs": 1767.56,
   "weight": 22.5264,
+  "gst": 0.18,
   "variants": 1,
   "example": "Frido Ultimate Mattress Topper - 72X36X2 WC",
   "matched_family": "Mattress Topper",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 251,
@@ -3256,11 +3256,11 @@
   "name": "Mattress Topper",
   "cogs": 1806.05,
   "weight": 22.5264,
+  "gst": 0.18,
   "variants": 1,
   "example": "Frido Ultimate Mattress Topper - 75X36X2 WC",
   "matched_family": "Mattress Topper",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 252,
@@ -3269,11 +3269,11 @@
   "name": "Mattress Topper",
   "cogs": 1921.46,
   "weight": 22.5264,
+  "gst": 0.18,
   "variants": 1,
   "example": "Frido Ultimate Mattress Topper - 84X36X2 WC",
   "matched_family": "Mattress Topper",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 253,
@@ -3282,11 +3282,11 @@
   "name": "Mattress Topper",
   "cogs": 1964.27,
   "weight": 22.5264,
+  "gst": 0.18,
   "variants": 1,
   "example": "Frido Ultimate Mattress Topper - 72X42X2 WC",
   "matched_family": "Mattress Topper",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 254,
@@ -3295,11 +3295,11 @@
   "name": "Mattress Topper",
   "cogs": 2008.55,
   "weight": 22.5264,
+  "gst": 0.18,
   "variants": 1,
   "example": "Frido Ultimate Mattress Topper - 78X36X2 WC",
   "matched_family": "Mattress Topper",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 255,
@@ -3308,11 +3308,11 @@
   "name": "Mattress Topper",
   "cogs": 2009.0,
   "weight": 22.5264,
+  "gst": 0.18,
   "variants": 1,
   "example": "Frido Ultimate Mattress Topper - 75X42X2 WC",
   "matched_family": "Mattress Topper",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 256,
@@ -3321,11 +3321,11 @@
   "name": "Mattress Topper",
   "cogs": 2048.68,
   "weight": 22.5264,
+  "gst": 0.18,
   "variants": 1,
   "example": "Ultimate Mattress Topper - 72 X 36 X 2",
   "matched_family": "Mattress Topper",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 257,
@@ -3334,11 +3334,11 @@
   "name": "Mattress Topper",
   "cogs": 2053.79,
   "weight": 22.5264,
+  "gst": 0.18,
   "variants": 1,
   "example": "Frido Ultimate Mattress Topper - 78X42X2 WC",
   "matched_family": "Mattress Topper",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 258,
@@ -3347,11 +3347,11 @@
   "name": "Mattress Topper",
   "cogs": 2087.16,
   "weight": 22.5264,
+  "gst": 0.18,
   "variants": 1,
   "example": "Ultimate Mattress Topper - 75 X 36 X 2",
   "matched_family": "Mattress Topper",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 259,
@@ -3360,11 +3360,11 @@
   "name": "Mattress Topper",
   "cogs": 2143.33,
   "weight": 22.5264,
+  "gst": 0.18,
   "variants": 1,
   "example": "Frido Ultimate Mattress Topper - 84X42X2 WC",
   "matched_family": "Mattress Topper",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 260,
@@ -3373,11 +3373,11 @@
   "name": "Mattress Topper",
   "cogs": 2164.13,
   "weight": 22.5264,
+  "gst": 0.18,
   "variants": 1,
   "example": "Frido Ultimate Mattress Topper - 72X48X2 WC",
   "matched_family": "Mattress Topper",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 261,
@@ -3386,11 +3386,11 @@
   "name": "Mattress Topper",
   "cogs": 2202.57,
   "weight": 22.5264,
+  "gst": 0.18,
   "variants": 1,
   "example": "Ultimate Mattress Topper -  84 X 36 X 2",
   "matched_family": "Mattress Topper",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 262,
@@ -3399,11 +3399,11 @@
   "name": "Mattress Topper",
   "cogs": 2215.17,
   "weight": 22.5264,
+  "gst": 0.18,
   "variants": 1,
   "example": "Frido Ultimate Mattress Topper - 75X48X2 WC",
   "matched_family": "Mattress Topper",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 263,
@@ -3412,11 +3412,11 @@
   "name": "Mattress Topper",
   "cogs": 2266.28,
   "weight": 22.5264,
+  "gst": 0.18,
   "variants": 1,
   "example": "Frido Ultimate Mattress Topper - 78X48X2 WC",
   "matched_family": "Mattress Topper",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 264,
@@ -3425,11 +3425,11 @@
   "name": "Mattress Topper",
   "cogs": 2288.1,
   "weight": 22.5264,
+  "gst": 0.18,
   "variants": 1,
   "example": "Ultimate Mattress Topper - 72 X 42 X 2",
   "matched_family": "Mattress Topper",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 265,
@@ -3438,11 +3438,11 @@
   "name": "Mattress Topper",
   "cogs": 2289.66,
   "weight": 22.5264,
+  "gst": 0.18,
   "variants": 1,
   "example": "Ultimate Mattress Topper - 78 X 36 X 2",
   "matched_family": "Mattress Topper",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 266,
@@ -3451,11 +3451,11 @@
   "name": "Mattress Topper",
   "cogs": 2332.83,
   "weight": 22.5264,
+  "gst": 0.18,
   "variants": 1,
   "example": "Ultimate Mattress Topper - 75 X 42 X 2",
   "matched_family": "Mattress Topper",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 267,
@@ -3464,11 +3464,11 @@
   "name": "Mattress Topper",
   "cogs": 2368.42,
   "weight": 22.5264,
+  "gst": 0.18,
   "variants": 1,
   "example": "Frido Ultimate Mattress Topper - 84X48X2 WC",
   "matched_family": "Mattress Topper",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 268,
@@ -3477,11 +3477,11 @@
   "name": "Mattress Topper",
   "cogs": 2377.62,
   "weight": 22.5264,
+  "gst": 0.18,
   "variants": 1,
   "example": "Ultimate Mattress Topper - 78  X 42 X 2",
   "matched_family": "Mattress Topper",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 269,
@@ -3490,11 +3490,11 @@
   "name": "Mattress Topper",
   "cogs": 2467.16,
   "weight": 22.5264,
+  "gst": 0.18,
   "variants": 1,
   "example": "Ultimate Mattress Topper -  84 X 42 X 2",
   "matched_family": "Mattress Topper",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 270,
@@ -3503,11 +3503,11 @@
   "name": "Mattress Topper",
   "cogs": 2529.3,
   "weight": 22.5264,
+  "gst": 0.18,
   "variants": 1,
   "example": "Ultimate Mattress Topper - 72 X 48 X 2",
   "matched_family": "Mattress Topper",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 271,
@@ -3516,11 +3516,11 @@
   "name": "Mattress Topper",
   "cogs": 2563.87,
   "weight": 22.5264,
+  "gst": 0.18,
   "variants": 1,
   "example": "Frido Ultimate Mattress Topper - 72X60X2 WC",
   "matched_family": "Mattress Topper",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 272,
@@ -3529,11 +3529,11 @@
   "name": "Mattress Topper",
   "cogs": 2580.34,
   "weight": 22.5264,
+  "gst": 0.18,
   "variants": 1,
   "example": "Ultimate Mattress Topper - 75 X 48 X 2",
   "matched_family": "Mattress Topper",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 273,
@@ -3542,11 +3542,11 @@
   "name": "Mattress Topper",
   "cogs": 2627.59,
   "weight": 22.5264,
+  "gst": 0.18,
   "variants": 1,
   "example": "Frido Ultimate Mattress Topper - 75X60X2 WC",
   "matched_family": "Mattress Topper",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 274,
@@ -3555,11 +3555,11 @@
   "name": "Mattress Topper",
   "cogs": 2631.45,
   "weight": 22.5264,
+  "gst": 0.18,
   "variants": 1,
   "example": "Ultimate Mattress Topper - 78 X 48 X 2",
   "matched_family": "Mattress Topper",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 275,
@@ -3568,11 +3568,11 @@
   "name": "Mattress Topper",
   "cogs": 2691.32,
   "weight": 22.5264,
+  "gst": 0.18,
   "variants": 1,
   "example": "Frido Ultimate Mattress Topper - 78X60X2 WC",
   "matched_family": "Mattress Topper",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 276,
@@ -3581,11 +3581,11 @@
   "name": "Mattress Topper",
   "cogs": 2733.59,
   "weight": 22.5264,
+  "gst": 0.18,
   "variants": 1,
   "example": "Ultimate Mattress Topper -  84 X 48 X 2",
   "matched_family": "Mattress Topper",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 277,
@@ -3594,11 +3594,11 @@
   "name": "Mattress Topper",
   "cogs": 2760.57,
   "weight": 22.5264,
+  "gst": 0.18,
   "variants": 1,
   "example": "Frido Ultimate Mattress Topper - 72X66X2 WC",
   "matched_family": "Mattress Topper",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 278,
@@ -3607,11 +3607,11 @@
   "name": "Mattress Topper",
   "cogs": 2818.62,
   "weight": 22.5264,
+  "gst": 0.18,
   "variants": 1,
   "example": "Frido Ultimate Mattress Topper - 84X60X2 WC",
   "matched_family": "Mattress Topper",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 279,
@@ -3620,11 +3620,11 @@
   "name": "Mattress Topper",
   "cogs": 2830.53,
   "weight": 22.5264,
+  "gst": 0.18,
   "variants": 1,
   "example": "Frido Ultimate Mattress Topper - 75X66X2 WC",
   "matched_family": "Mattress Topper",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 280,
@@ -3633,11 +3633,11 @@
   "name": "Mattress Topper",
   "cogs": 2900.56,
   "weight": 22.5264,
+  "gst": 0.18,
   "variants": 1,
   "example": "Frido Ultimate Mattress Topper - 78X66X2 WC",
   "matched_family": "Mattress Topper",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 281,
@@ -3646,11 +3646,11 @@
   "name": "Mattress Topper",
   "cogs": 2956.19,
   "weight": 22.5264,
+  "gst": 0.18,
   "variants": 1,
   "example": "Frido Ultimate Mattress Topper - 72X72X2 WC",
   "matched_family": "Mattress Topper",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 282,
@@ -3659,11 +3659,11 @@
   "name": "Mattress Topper",
   "cogs": 3011.72,
   "weight": 22.5264,
+  "gst": 0.18,
   "variants": 1,
   "example": "Ultimate Mattress Topper - 72 X 60 X 2",
   "matched_family": "Mattress Topper",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 283,
@@ -3672,11 +3672,11 @@
   "name": "Mattress Topper",
   "cogs": 3032.46,
   "weight": 22.5264,
+  "gst": 0.18,
   "variants": 1,
   "example": "Frido Ultimate Mattress Topper - 75X72X2 WC",
   "matched_family": "Mattress Topper",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 284,
@@ -3685,11 +3685,11 @@
   "name": "Mattress Topper",
   "cogs": 3040.55,
   "weight": 22.5264,
+  "gst": 0.18,
   "variants": 1,
   "example": "Frido Ultimate Mattress Topper - 84X66X2 WC",
   "matched_family": "Mattress Topper",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 285,
@@ -3698,11 +3698,11 @@
   "name": "Mattress Topper",
   "cogs": 3075.44,
   "weight": 22.5264,
+  "gst": 0.18,
   "variants": 1,
   "example": "Ultimate Mattress Topper - 75 X 60 X 2",
   "matched_family": "Mattress Topper",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 286,
@@ -3711,11 +3711,11 @@
   "name": "Mattress Topper",
   "cogs": 3108.81,
   "weight": 22.5264,
+  "gst": 0.18,
   "variants": 1,
   "example": "Frido Ultimate Mattress Topper - 78X72X2 WC",
   "matched_family": "Mattress Topper",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 287,
@@ -3724,11 +3724,11 @@
   "name": "Mattress Topper",
   "cogs": 3139.17,
   "weight": 22.5264,
+  "gst": 0.18,
   "variants": 1,
   "example": "Ultimate Mattress Topper - 78 X 60 X 2",
   "matched_family": "Mattress Topper",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 288,
@@ -3737,11 +3737,11 @@
   "name": "Mattress Topper",
   "cogs": 3251.14,
   "weight": 22.5264,
+  "gst": 0.18,
   "variants": 1,
   "example": "Ultimate Mattress Topper - 72 X 66 X 2",
   "matched_family": "Mattress Topper",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 289,
@@ -3750,11 +3750,11 @@
   "name": "Mattress Topper",
   "cogs": 3261.4,
   "weight": 22.5264,
+  "gst": 0.18,
   "variants": 1,
   "example": "Frido Ultimate Mattress Topper - 84X72X2 WC",
   "matched_family": "Mattress Topper",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 290,
@@ -3763,11 +3763,11 @@
   "name": "Mattress Topper",
   "cogs": 3266.47,
   "weight": 22.5264,
+  "gst": 0.18,
   "variants": 1,
   "example": "Ultimate Mattress Topper -  84 X 60 X 2",
   "matched_family": "Mattress Topper",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 291,
@@ -3776,11 +3776,11 @@
   "name": "Mattress Topper",
   "cogs": 3321.1,
   "weight": 22.5264,
+  "gst": 0.18,
   "variants": 1,
   "example": "Ultimate Mattress Topper - 75 X 66 X 2",
   "matched_family": "Mattress Topper",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 292,
@@ -3789,11 +3789,11 @@
   "name": "Mattress Topper",
   "cogs": 3343.51,
   "weight": 22.5264,
+  "gst": 0.18,
   "variants": 1,
   "example": "Frido Ultimate Mattress Topper - 84X78X2 WC",
   "matched_family": "Mattress Topper",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 293,
@@ -3802,11 +3802,11 @@
   "name": "Mattress Topper",
   "cogs": 3369.75,
   "weight": 22.5264,
+  "gst": 0.18,
   "variants": 1,
   "example": "Frido Ultimate Mattress Topper - 84X75X2 WC",
   "matched_family": "Mattress Topper",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 294,
@@ -3815,11 +3815,11 @@
   "name": "Mattress Topper",
   "cogs": 3391.13,
   "weight": 22.5264,
+  "gst": 0.18,
   "variants": 1,
   "example": "Ultimate Mattress Topper - 78 X 66 X 2",
   "matched_family": "Mattress Topper",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 295,
@@ -3828,11 +3828,11 @@
   "name": "Mattress Topper",
   "cogs": 3488.1,
   "weight": 22.5264,
+  "gst": 0.18,
   "variants": 1,
   "example": "Ultimate Mattress Topper - 72 X 72 X 2",
   "matched_family": "Mattress Topper",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 296,
@@ -3841,11 +3841,11 @@
   "name": "Mattress Topper",
   "cogs": 3531.12,
   "weight": 22.5264,
+  "gst": 0.18,
   "variants": 1,
   "example": "Ultimate Mattress Topper -  84 X 66 X 2",
   "matched_family": "Mattress Topper",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 297,
@@ -3854,11 +3854,11 @@
   "name": "Mattress Topper",
   "cogs": 3553.84,
   "weight": 22.5264,
+  "gst": 0.18,
   "variants": 1,
   "example": "Frido Ultimate Mattress Topper - 84X84X2 WC",
   "matched_family": "Mattress Topper",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 298,
@@ -3867,11 +3867,11 @@
   "name": "Mattress Topper",
   "cogs": 3564.37,
   "weight": 22.5264,
+  "gst": 0.18,
   "variants": 1,
   "example": "Ultimate Mattress Topper - 75 X 72 X 2",
   "matched_family": "Mattress Topper",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 299,
@@ -3880,11 +3880,11 @@
   "name": "Mattress Topper",
   "cogs": 3640.72,
   "weight": 22.5264,
+  "gst": 0.18,
   "variants": 1,
   "example": "Ultimate Mattress Topper - 78  X 72 X 2",
   "matched_family": "Mattress Topper",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 300,
@@ -3893,11 +3893,11 @@
   "name": "Mattress Topper",
   "cogs": 3793.31,
   "weight": 22.5264,
+  "gst": 0.18,
   "variants": 1,
   "example": "Ultimate Mattress Topper - 84 X 72 X 2",
   "matched_family": "Mattress Topper",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 301,
@@ -3906,11 +3906,11 @@
   "name": "Mattress Topper",
   "cogs": 3922.33,
   "weight": 22.5264,
+  "gst": 0.18,
   "variants": 1,
   "example": "Ultimate Mattress Topper - 84 X 75 X 2",
   "matched_family": "Mattress Topper",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 302,
@@ -3919,11 +3919,11 @@
   "name": "Mattress Topper",
   "cogs": 4041.45,
   "weight": 22.5264,
+  "gst": 0.18,
   "variants": 1,
   "example": "Ultimate Mattress Topper - 84 X 78 X 2",
   "matched_family": "Mattress Topper",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 303,
@@ -3932,11 +3932,11 @@
   "name": "Mattress Topper",
   "cogs": 4332.89,
   "weight": 22.5264,
+  "gst": 0.18,
   "variants": 1,
   "example": "Ultimate Mattress Topper - 84 X 84 X 2",
   "matched_family": "Mattress Topper",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 304,
@@ -3945,11 +3945,11 @@
   "name": "Mattress Topper-Cooling Cover",
   "cogs": 2336.71,
   "weight": 1.8239,
+  "gst": 0.05,
   "variants": 1,
   "example": "Frido Ultimate Mattress Topper - Cooling Cover-Single-72\" x 36\"",
   "matched_family": "Mattress Cover",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 305,
@@ -3958,11 +3958,11 @@
   "name": "Mattress Topper-Cooling Cover",
   "cogs": 2375.2,
   "weight": 1.8239,
+  "gst": 0.05,
   "variants": 1,
   "example": "Frido Ultimate Mattress Topper - Cooling Cover-Single-75\" x 36\"",
   "matched_family": "Mattress Cover",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 306,
@@ -3971,11 +3971,11 @@
   "name": "Mattress Topper-Cooling Cover",
   "cogs": 2490.6,
   "weight": 1.8239,
+  "gst": 0.05,
   "variants": 1,
   "example": "Frido Ultimate Mattress Topper - Cooling Cover-King-84\" x 36\"",
   "matched_family": "Mattress Cover",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 307,
@@ -3984,11 +3984,11 @@
   "name": "Mattress Topper-Cooling Cover",
   "cogs": 2577.69,
   "weight": 1.8239,
+  "gst": 0.05,
   "variants": 1,
   "example": "Frido Ultimate Mattress Topper - Cooling Cover-Single-78\" x 36\"",
   "matched_family": "Mattress Cover",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 308,
@@ -3997,11 +3997,11 @@
   "name": "Mattress Topper-Cooling Cover",
   "cogs": 2610.16,
   "weight": 1.8239,
+  "gst": 0.05,
   "variants": 1,
   "example": "Frido Ultimate Mattress Topper - Cooling Cover-Single-72\" x 42\"",
   "matched_family": "Mattress Cover",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 309,
@@ -4010,11 +4010,11 @@
   "name": "Mattress Topper-Cooling Cover",
   "cogs": 2654.89,
   "weight": 1.8239,
+  "gst": 0.05,
   "variants": 1,
   "example": "Frido Ultimate Mattress Topper - Cooling Cover-Single-75\" x 42\"",
   "matched_family": "Mattress Cover",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 310,
@@ -4023,11 +4023,11 @@
   "name": "Mattress Topper-Cooling Cover",
   "cogs": 2699.68,
   "weight": 1.8239,
+  "gst": 0.05,
   "variants": 1,
   "example": "Frido Ultimate Mattress Topper - Cooling Cover-Single-78\" x 42\"",
   "matched_family": "Mattress Cover",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 311,
@@ -4036,11 +4036,11 @@
   "name": "Mattress Topper-Cooling Cover",
   "cogs": 2789.21,
   "weight": 1.8239,
+  "gst": 0.05,
   "variants": 1,
   "example": "Frido Ultimate Mattress Topper - Cooling Cover-King-84\" x 42\"",
   "matched_family": "Mattress Cover",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 312,
@@ -4049,11 +4049,11 @@
   "name": "Mattress Topper-Cooling Cover",
   "cogs": 2893.65,
   "weight": 1.8239,
+  "gst": 0.05,
   "variants": 1,
   "example": "Frido Ultimate Mattress Topper - Cooling Cover-Double-72\" x 48\"",
   "matched_family": "Mattress Cover",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 313,
@@ -4062,11 +4062,11 @@
   "name": "Mattress Topper-Cooling Cover",
   "cogs": 2944.69,
   "weight": 1.8239,
+  "gst": 0.05,
   "variants": 1,
   "example": "Frido Ultimate Mattress Topper - Cooling Cover-Double-75\" x 48\"",
   "matched_family": "Mattress Cover",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 314,
@@ -4075,11 +4075,11 @@
   "name": "Mattress Topper-Cooling Cover",
   "cogs": 2995.8,
   "weight": 1.8239,
+  "gst": 0.05,
   "variants": 1,
   "example": "Frido Ultimate Mattress Topper - Cooling Cover-Single-78\" x 48\"",
   "matched_family": "Mattress Cover",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 315,
@@ -4088,11 +4088,11 @@
   "name": "Mattress Topper-Cooling Cover",
   "cogs": 3097.94,
   "weight": 1.8239,
+  "gst": 0.05,
   "variants": 1,
   "example": "Frido Ultimate Mattress Topper - Cooling Cover-King-84\" x 48\"",
   "matched_family": "Mattress Cover",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 316,
@@ -4101,11 +4101,11 @@
   "name": "Mattress Topper-Cooling Cover",
   "cogs": 3451.69,
   "weight": 1.8239,
+  "gst": 0.05,
   "variants": 1,
   "example": "Frido Ultimate Mattress Topper - Cooling Cover-Queen-72\" x 60\"",
   "matched_family": "Mattress Cover",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 317,
@@ -4114,11 +4114,11 @@
   "name": "Mattress Topper-Cooling Cover",
   "cogs": 3515.42,
   "weight": 1.8239,
+  "gst": 0.05,
   "variants": 1,
   "example": "Frido Ultimate Mattress Topper - Cooling Cover-Queen-75\" x 60\"",
   "matched_family": "Mattress Cover",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 318,
@@ -4127,11 +4127,11 @@
   "name": "Mattress Topper-Cooling Cover",
   "cogs": 3579.14,
   "weight": 1.8239,
+  "gst": 0.05,
   "variants": 1,
   "example": "Frido Ultimate Mattress Topper - Cooling Cover-Queen-78\" x 60\"",
   "matched_family": "Mattress Cover",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 319,
@@ -4140,11 +4140,11 @@
   "name": "Mattress Topper-Cooling Cover",
   "cogs": 3706.44,
   "weight": 1.8239,
+  "gst": 0.05,
   "variants": 1,
   "example": "Frido Ultimate Mattress Topper - Cooling Cover-Queen-84\" x 60\"",
   "matched_family": "Mattress Cover",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 320,
@@ -4153,11 +4153,11 @@
   "name": "Mattress Topper-Cooling Cover",
   "cogs": 3725.14,
   "weight": 1.8239,
+  "gst": 0.05,
   "variants": 1,
   "example": "Frido Ultimate Mattress Topper - Cooling Cover-Queen-72\" x 66\"",
   "matched_family": "Mattress Cover",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 321,
@@ -4166,11 +4166,11 @@
   "name": "Mattress Topper-Cooling Cover",
   "cogs": 3795.1,
   "weight": 1.8239,
+  "gst": 0.05,
   "variants": 1,
   "example": "Frido Ultimate Mattress Topper - Cooling Cover-Queen-75\" x 66\"",
   "matched_family": "Mattress Cover",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 322,
@@ -4179,11 +4179,11 @@
   "name": "Mattress Topper-Cooling Cover",
   "cogs": 3865.13,
   "weight": 1.8239,
+  "gst": 0.05,
   "variants": 1,
   "example": "Frido Ultimate Mattress Topper - Cooling Cover-Queen-78\" x 66\"",
   "matched_family": "Mattress Cover",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 323,
@@ -4192,11 +4192,11 @@
   "name": "Mattress Topper-Cooling Cover",
   "cogs": 4003.86,
   "weight": 1.8239,
+  "gst": 0.05,
   "variants": 1,
   "example": "Frido Ultimate Mattress Topper - Cooling Cover-King-72\" x 72\"",
   "matched_family": "Mattress Cover",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 324,
@@ -4205,11 +4205,11 @@
   "name": "Mattress Topper-Cooling Cover",
   "cogs": 4005.12,
   "weight": 1.8239,
+  "gst": 0.05,
   "variants": 1,
   "example": "Frido Ultimate Mattress Topper - Cooling Cover-Queen-84\" x 66\"",
   "matched_family": "Mattress Cover",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 325,
@@ -4218,11 +4218,11 @@
   "name": "Mattress Topper-Cooling Cover",
   "cogs": 4080.13,
   "weight": 1.8239,
+  "gst": 0.05,
   "variants": 1,
   "example": "Frido Ultimate Mattress Topper - Cooling Cover-King-75\" x 72\"",
   "matched_family": "Mattress Cover",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 326,
@@ -4231,11 +4231,11 @@
   "name": "Mattress Topper-Cooling Cover",
   "cogs": 4156.48,
   "weight": 1.8239,
+  "gst": 0.05,
   "variants": 1,
   "example": "Frido Ultimate Mattress Topper - Cooling Cover-King-78\" x 72\"",
   "matched_family": "Mattress Cover",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 327,
@@ -4244,11 +4244,11 @@
   "name": "Mattress Topper-Cooling Cover",
   "cogs": 4309.07,
   "weight": 1.8239,
+  "gst": 0.05,
   "variants": 1,
   "example": "Frido Ultimate Mattress Topper - Cooling Cover-King-84\" x 72\"",
   "matched_family": "Mattress Cover",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 328,
@@ -4257,11 +4257,11 @@
   "name": "Mattress Topper-Cooling Cover",
   "cogs": 4454.23,
   "weight": 1.8239,
+  "gst": 0.05,
   "variants": 1,
   "example": "Frido Ultimate Mattress Topper - Cooling Cover-King-84\" x 75\"",
   "matched_family": "Mattress Cover",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 329,
@@ -4270,11 +4270,11 @@
   "name": "Mattress Topper-Cooling Cover",
   "cogs": 4589.65,
   "weight": 1.8239,
+  "gst": 0.05,
   "variants": 1,
   "example": "Frido Ultimate Mattress Topper - Cooling Cover-King-84\" x 78\"",
   "matched_family": "Mattress Cover",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 330,
@@ -4283,11 +4283,11 @@
   "name": "Mattress Topper-Cooling Cover",
   "cogs": 4922.42,
   "weight": 1.8239,
+  "gst": 0.05,
   "variants": 1,
   "example": "Frido Ultimate Mattress Topper - Cooling Cover-King-84\" x 84\"",
   "matched_family": "Mattress Cover",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 331,
@@ -4296,11 +4296,11 @@
   "name": "Memory Hi- Per Foam Insole",
   "cogs": 105.02,
   "weight": 0.0297,
+  "gst": 0.18,
   "variants": 1,
   "example": "Frido Memory Hi- Per Foam Insole-Small",
   "matched_family": "Memory Hi-Per Foam Insoles",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 332,
@@ -4309,11 +4309,11 @@
   "name": "Memory Hi- Per Foam Insole",
   "cogs": 115.62,
   "weight": 0.0297,
+  "gst": 0.18,
   "variants": 1,
   "example": "Frido Memory Hi- Per Foam Insole-Large",
   "matched_family": "Memory Hi-Per Foam Insoles",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 333,
@@ -4322,11 +4322,11 @@
   "name": "Mini Car Neck Pillow",
   "cogs": 170.86,
   "weight": 0.483,
+  "gst": 0.18,
   "variants": 4,
   "example": "Mini Car Neck Pillow - Grey",
   "matched_family": "Mini Car Neck Pillow",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 334,
@@ -4335,11 +4335,11 @@
   "name": "Mini Car Neck Pillow",
   "cogs": 280.56,
   "weight": 0.483,
+  "gst": 0.18,
   "variants": 2,
   "example": "Ultimate Car Neck Rest Pillow",
   "matched_family": "Mini Car Neck Pillow",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 1099
  },
  {
   "id": 335,
@@ -4348,11 +4348,11 @@
   "name": "Mouse Wrist Support",
   "cogs": 130.49,
   "weight": 0.0693,
+  "gst": 0.18,
   "variants": 2,
   "example": "Frido Mouse Wrist Support - Left",
   "matched_family": "Mouse Wrist Support",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 699
  },
  {
   "id": 336,
@@ -4361,11 +4361,11 @@
   "name": "Mouse Wrist Support",
   "cogs": 260.97,
   "weight": 0.0693,
-  "variants": 1,
-  "example": "Frido Mouse Wrist Support – Left & Right",
-  "matched_family": "Mouse Wrist Support",
   "gst": 0.18,
-  "gst_mapped": true
+  "variants": 1,
+  "example": "Frido Mouse Wrist Support \u2013 Left & Right",
+  "matched_family": "Mouse Wrist Support",
+  "mrp": 699
  },
  {
   "id": 337,
@@ -4374,11 +4374,11 @@
   "name": "Ortho Memory Foam Pillow",
   "cogs": 291.21,
   "weight": 2.3166,
+  "gst": 0.18,
   "variants": 2,
   "example": "Ortho Memory Foam Pillow",
   "matched_family": "Ortho Memory Foam Pillow",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 999
  },
  {
   "id": 338,
@@ -4387,11 +4387,11 @@
   "name": "Orthopedic Cervical Pillow",
   "cogs": 438.78,
   "weight": 3.04,
+  "gst": 0.18,
   "variants": 2,
   "example": "Frido Orthopedic Cervical Pillow - White",
   "matched_family": "Cervical Neck Pillow",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 339,
@@ -4400,11 +4400,11 @@
   "name": "Orthopedic Cervical Pillow",
   "cogs": 459.98,
   "weight": 3.04,
+  "gst": 0.18,
   "variants": 1,
   "example": "Frido Orthopedic Cervical Pillow - Premium Blue",
   "matched_family": "Cervical Neck Pillow",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 340,
@@ -4413,11 +4413,11 @@
   "name": "Orthopedic Cervical Pillow",
   "cogs": 1755.12,
   "weight": 3.04,
+  "gst": 0.18,
   "variants": 1,
   "example": "Frido Orthopedic Cervical Pillow - White Combo 4",
   "matched_family": "Cervical Neck Pillow",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 341,
@@ -4426,11 +4426,11 @@
   "name": "Orthopedic Cervical Pillow Big",
   "cogs": 642.71,
   "weight": 0.0,
+  "gst": 0.18,
   "variants": 1,
   "example": "Orthopedic Cervical Pillow Big Premium Blue",
   "matched_family": "",
-  "gst": 0.18,
-  "gst_mapped": false
+  "mrp": 0
  },
  {
   "id": 342,
@@ -4439,11 +4439,11 @@
   "name": "Orthopedic Cervical Pillow Big",
   "cogs": 644.16,
   "weight": 0.0,
+  "gst": 0.18,
   "variants": 1,
   "example": "Orthopedic Cervical Pillow Big Grey Mesh",
   "matched_family": "",
-  "gst": 0.18,
-  "gst_mapped": false
+  "mrp": 0
  },
  {
   "id": 343,
@@ -4452,11 +4452,11 @@
   "name": "Orthopedic Cervical Pillow Big",
   "cogs": 658.08,
   "weight": 0.0,
+  "gst": 0.18,
   "variants": 1,
   "example": "Orthopedic Cervical Pillow Big White",
   "matched_family": "",
-  "gst": 0.18,
-  "gst_mapped": false
+  "mrp": 0
  },
  {
   "id": 344,
@@ -4465,11 +4465,11 @@
   "name": "Orthotics Bunion Corrector",
   "cogs": 660.39,
   "weight": 0.126,
+  "gst": 0.05,
   "variants": 1,
   "example": "Frido Orthotics Bunion Corrector",
   "matched_family": "Bunion Corrector",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 1899
  },
  {
   "id": 345,
@@ -4478,11 +4478,11 @@
   "name": "Orthotics Posture Corrector",
   "cogs": 144.66,
   "weight": 3.268,
+  "gst": 0.05,
   "variants": 1,
   "example": "Frido Orthotics Posture Corrector - S",
   "matched_family": "Pro Posture Corrector",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 999
  },
  {
   "id": 346,
@@ -4491,11 +4491,11 @@
   "name": "Orthotics Posture Corrector",
   "cogs": 148.9,
   "weight": 3.268,
-  "variants": 2,
-  "example": "Frido posture corrector - Medium",
-  "matched_family": "Pro Posture Corrector",
   "gst": 0.05,
-  "gst_mapped": true
+  "variants": 2,
+  "example": "Frido posture corrector\u00a0- Medium",
+  "matched_family": "Pro Posture Corrector",
+  "mrp": 999
  },
  {
   "id": 347,
@@ -4504,11 +4504,11 @@
   "name": "Orthotics Posture Corrector",
   "cogs": 155.89,
   "weight": 3.268,
+  "gst": 0.05,
   "variants": 1,
   "example": "Frido Orthotics Posture Corrector L",
   "matched_family": "Pro Posture Corrector",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 999
  },
  {
   "id": 348,
@@ -4517,11 +4517,11 @@
   "name": "Orthotics Posture Corrector",
   "cogs": 173.28,
   "weight": 3.268,
+  "gst": 0.05,
   "variants": 1,
   "example": "Frido Orthotics Posture Corrector - XL",
   "matched_family": "Pro Posture Corrector",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 999
  },
  {
   "id": 349,
@@ -4530,11 +4530,11 @@
   "name": "Orthotics Posture Corrector",
   "cogs": 289.32,
   "weight": 3.268,
+  "gst": 0.05,
   "variants": 1,
   "example": "Frido Orthotics Posture Corrector S Combo 2",
   "matched_family": "Pro Posture Corrector",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 999
  },
  {
   "id": 350,
@@ -4543,11 +4543,11 @@
   "name": "Orthotics Posture Corrector",
   "cogs": 297.8,
   "weight": 3.268,
+  "gst": 0.05,
   "variants": 1,
   "example": "Frido Orthotics Posture Corrector M Combo 2",
   "matched_family": "Pro Posture Corrector",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 999
  },
  {
   "id": 351,
@@ -4556,1323 +4556,1427 @@
   "name": "Orthotics Posture Corrector",
   "cogs": 311.79,
   "weight": 3.268,
+  "gst": 0.05,
   "variants": 1,
   "example": "Frido Orthotics Posture Corrector L Combo 2",
   "matched_family": "Pro Posture Corrector",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 999
  },
  {
   "id": 352,
-  "category": "Orthotics",
-  "subcategory": "Toe Separator",
-  "name": "Toe Separator",
+  "category": "Uncategorized",
+  "subcategory": "Other",
+  "name": "Other",
   "cogs": 57.61,
   "weight": 0.0,
+  "gst": 0.18,
   "variants": 1,
   "example": "Frido Orthotics Toe Seperator-S-White",
   "matched_family": "",
-  "gst": 0.18,
-  "gst_mapped": false
+  "mrp": 0
  },
  {
   "id": 353,
-  "category": "Ortho Footwear",
-  "subcategory": "Heel Pad",
-  "name": "Heel Pad",
+  "category": "Uncategorized",
+  "subcategory": "Other",
+  "name": "Other",
   "cogs": 72.04,
   "weight": 0.054,
+  "gst": 0.18,
   "variants": 1,
   "example": "Orthopaedic Heel Pad Pro S - Beige(sea)",
   "matched_family": "Orthopaedic Heel Pad Pro",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 354,
-  "category": "Ortho Footwear",
-  "subcategory": "Heel Pad",
-  "name": "Heel Pad",
+  "category": "Uncategorized",
+  "subcategory": "Other",
+  "name": "Other",
   "cogs": 89.91,
   "weight": 0.054,
+  "gst": 0.18,
   "variants": 1,
   "example": "Orthopaedic Heel Pad Pro S - Beige(air)",
   "matched_family": "Orthopaedic Heel Pad Pro",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 355,
-  "category": "Orthotics",
-  "subcategory": "Nasal Strips",
-  "name": "Nasal Strips",
+  "category": "Uncategorized",
+  "subcategory": "Other",
+  "name": "Other",
   "cogs": 90.07,
   "weight": 0.0462,
+  "gst": 0.18,
   "variants": 1,
   "example": "Nasal Strip Pro (Pack of 15)",
   "matched_family": "Nasal Strip",
-  "gst": 0.18,
-  "gst_mapped": false
+  "mrp": 599
  },
  {
   "id": 356,
-  "category": "Ortho Footwear",
-  "subcategory": "Sports Sock",
-  "name": "Sports Sock",
+  "category": "Uncategorized",
+  "subcategory": "Other",
+  "name": "Other",
   "cogs": 91.83,
   "weight": 0.299,
-  "variants": 1,
-  "example": "Active socks ankle length-Cyan - Medium",
-  "matched_family": "Active Socks - Ankle Length",
   "gst": 0.05,
-  "gst_mapped": true
+  "variants": 1,
+  "example": "Active socks ankle length-Cyan\u00a0- Medium",
+  "matched_family": "Active Socks - Ankle Length",
+  "mrp": 399
  },
  {
   "id": 357,
-  "category": "Ortho Footwear",
-  "subcategory": "Sports Sock",
-  "name": "Sports Sock",
+  "category": "Uncategorized",
+  "subcategory": "Other",
+  "name": "Other",
   "cogs": 96.07,
   "weight": 0.299,
+  "gst": 0.05,
   "variants": 1,
   "example": "Active socks ankle length-Medium-White",
   "matched_family": "Active Socks - Ankle Length",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 399
  },
  {
   "id": 358,
-  "category": "Orthotics",
-  "subcategory": "Nasal Strips",
-  "name": "Nasal Strips",
+  "category": "Uncategorized",
+  "subcategory": "Other",
+  "name": "Other",
   "cogs": 150.35,
   "weight": 0.0462,
+  "gst": 0.18,
   "variants": 1,
   "example": "Nasal Strip Pro (Pack of 30)",
   "matched_family": "Nasal Strip",
-  "gst": 0.18,
-  "gst_mapped": false
+  "mrp": 599
  },
  {
   "id": 359,
-  "category": "Orthotics",
-  "subcategory": "Elbow Support",
-  "name": "Elbow Support",
+  "category": "Uncategorized",
+  "subcategory": "Other",
+  "name": "Other",
   "cogs": 263.8,
   "weight": 0.0,
+  "gst": 0.18,
   "variants": 5,
   "example": "Frido Sports Elbow Support Cap - Black-M1",
   "matched_family": "",
-  "gst": 0.18,
-  "gst_mapped": false
+  "mrp": 0
  },
  {
   "id": 360,
-  "category": "Orthotics",
-  "subcategory": "Knee Cap Support",
-  "name": "Knee Cap Support",
+  "category": "Uncategorized",
+  "subcategory": "Other",
+  "name": "Other",
   "cogs": 329.22,
   "weight": 0.1596,
+  "gst": 0.05,
   "variants": 5,
   "example": "Frido Sports Knee Support Cap - Black-M1",
   "matched_family": "Knee Cap Support",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 361,
-  "category": "Body Support",
-  "subcategory": "Slim Seat Cushion",
-  "name": "Slim Seat Cushion",
-  "cogs": 474.36,
-  "weight": 2.3037,
-  "variants": 1,
-  "example": "Frido Car Neck Rest Mini - Black + Frido Slim Seat Cushion – Black",
-  "matched_family": "Slim Seat Cushion",
+  "category": "Uncategorized",
+  "subcategory": "Other",
+  "name": "Other",
+  "cogs": 472.23,
+  "weight": 6.1425,
   "gst": 0.18,
-  "gst_mapped": true
+  "variants": 1,
+  "example": "Crescent Pillow",
+  "matched_family": "Crescent Adjustable Pillow",
+  "mrp": 0
  },
  {
   "id": 362,
-  "category": "Body Support",
-  "subcategory": "Coccyx Seat Cushion",
-  "name": "Coccyx Seat Cushion",
-  "cogs": 646.84,
-  "weight": 3.4722,
-  "variants": 1,
-  "example": "Frido Slim Coccyx Seat Cushion - Red Wine",
-  "matched_family": "Coccyx Seat Cushion",
+  "category": "Uncategorized",
+  "subcategory": "Other",
+  "name": "Other",
+  "cogs": 474.36,
+  "weight": 2.3037,
   "gst": 0.18,
-  "gst_mapped": true
+  "variants": 1,
+  "example": "Frido Car Neck Rest Mini - Black + Frido Slim Seat Cushion \u2013 Black",
+  "matched_family": "Slim Seat Cushion",
+  "mrp": 1299
  },
  {
   "id": 363,
-  "category": "Ortho Footwear",
-  "subcategory": "Cloud Comfort Sandal",
-  "name": "Cloud Comfort Sandal",
-  "cogs": 697.99,
-  "weight": 1.056,
-  "variants": 2,
-  "example": "Frido Cloud Comfort Sandal- Tan UK 10",
-  "matched_family": "Cloud Comfort Sandal",
+  "category": "Uncategorized",
+  "subcategory": "Other",
+  "name": "Other",
+  "cogs": 601.02,
+  "weight": 1.4492,
   "gst": 0.05,
-  "gst_mapped": true
+  "variants": 1,
+  "example": "Bamboo Mattress protector( 72*36)",
+  "matched_family": "Mattress Protector",
+  "mrp": 849
  },
  {
   "id": 364,
-  "category": "Body Support",
-  "subcategory": "Coccyx Seat Cushion",
-  "name": "Coccyx Seat Cushion",
-  "cogs": 818.56,
-  "weight": 3.4722,
-  "variants": 2,
-  "example": "Frido Coccyx XL Cushion Wine",
-  "matched_family": "Coccyx Seat Cushion",
-  "gst": 0.18,
-  "gst_mapped": true
+  "category": "Uncategorized",
+  "subcategory": "Other",
+  "name": "Other",
+  "cogs": 611.62,
+  "weight": 1.4492,
+  "gst": 0.05,
+  "variants": 1,
+  "example": "Bamboo Mattress protector( 78*36)",
+  "matched_family": "Mattress Protector",
+  "mrp": 849
  },
  {
   "id": 365,
-  "category": "Ortho Footwear",
-  "subcategory": "Puneri Arch Comfort Sandal",
-  "name": "Puneri Arch Comfort Sandal",
-  "cogs": 852.75,
-  "weight": 1.4656,
+  "category": "Uncategorized",
+  "subcategory": "Other",
+  "name": "Other",
+  "cogs": 646.84,
+  "weight": 3.4722,
+  "gst": 0.18,
   "variants": 1,
-  "example": "Frido Puneri Arch Comfort Sandal-Black-UK 11",
-  "matched_family": "Puneri Arch Comfort Sandal",
-  "gst": 0.05,
-  "gst_mapped": true
+  "example": "Frido Slim Coccyx Seat Cushion - Red Wine",
+  "matched_family": "Coccyx Seat Cushion",
+  "mrp": 1999
  },
  {
   "id": 366,
-  "category": "Ergo Furniture",
-  "subcategory": "Workspace Accessories",
-  "name": "Workspace Accessories",
-  "cogs": 855.56,
-  "weight": 0.0,
-  "variants": 1,
-  "example": "Laptop Holder",
-  "matched_family": "",
-  "gst": 0.18,
-  "gst_mapped": false
+  "category": "Uncategorized",
+  "subcategory": "Other",
+  "name": "Other",
+  "cogs": 697.99,
+  "weight": 1.056,
+  "gst": 0.05,
+  "variants": 2,
+  "example": "Frido Cloud\u00a0Comfort\u00a0Sandal- Tan UK 10",
+  "matched_family": "Cloud Comfort Sandal",
+  "mrp": 1899
  },
  {
   "id": 367,
-  "category": "Ortho Footwear",
-  "subcategory": "Active Casual Sneakers",
-  "name": "Active Casual Sneakers",
-  "cogs": 1027.65,
-  "weight": 1.785,
-  "variants": 53,
-  "example": "Frido Active Casual sneakers - Aqua Blue UK-8",
-  "matched_family": "Active Casual Sneakers",
-  "gst": 0.18,
-  "gst_mapped": true
+  "category": "Uncategorized",
+  "subcategory": "Other",
+  "name": "Other",
+  "cogs": 727.16,
+  "weight": 1.4492,
+  "gst": 0.05,
+  "variants": 1,
+  "example": "Bamboo Mattress protector( 72*48)",
+  "matched_family": "Mattress Protector",
+  "mrp": 849
  },
  {
   "id": 368,
-  "category": "Body Support",
-  "subcategory": "Maternity Pillow",
-  "name": "Maternity Pillow",
-  "cogs": 1202.78,
-  "weight": 2.9106,
-  "variants": 1,
-  "example": "Maternity U Shaped Pillow",
-  "matched_family": "Maternity Pillow",
-  "gst": 0.18,
-  "gst_mapped": true
+  "category": "Uncategorized",
+  "subcategory": "Other",
+  "name": "Other",
+  "cogs": 818.56,
+  "weight": 3.4722,
+  "gst": 0.05,
+  "variants": 2,
+  "example": "Frido Coccyx XL Cushion Wine",
+  "matched_family": "Coccyx Seat Cushion",
+  "mrp": 0
  },
  {
   "id": 369,
-  "category": "Body Support",
-  "subcategory": "Maternity Pillow",
-  "name": "Maternity Pillow",
-  "cogs": 1336.37,
-  "weight": 2.9106,
-  "variants": 2,
-  "example": "Frido Maternity U-Shaped Pillow - Grey",
-  "matched_family": "Maternity Pillow",
-  "gst": 0.18,
-  "gst_mapped": true
+  "category": "Uncategorized",
+  "subcategory": "Other",
+  "name": "Other",
+  "cogs": 852.75,
+  "weight": 1.4656,
+  "gst": 0.05,
+  "variants": 1,
+  "example": "Frido Puneri Arch Comfort Sandal-Black-UK 11",
+  "matched_family": "Puneri Arch Comfort Sandal",
+  "mrp": 2499
  },
  {
   "id": 370,
-  "category": "Body Support",
-  "subcategory": "Cervical Butterfly Pillow",
-  "name": "Cervical Butterfly Pillow",
-  "cogs": 1394.49,
-  "weight": 6.719,
-  "variants": 1,
-  "example": "Combo-Cervical Butterfly Pillow - Blue - Pack of 2",
-  "matched_family": "Cervical Butterfly Pillow",
-  "gst": 0.18,
-  "gst_mapped": true
+  "category": "Uncategorized",
+  "subcategory": "Other",
+  "name": "Other",
+  "cogs": 853.3,
+  "weight": 1.4492,
+  "gst": 0.05,
+  "variants": 3,
+  "example": "Bamboo Mattress protector( 72*60)",
+  "matched_family": "Mattress Protector",
+  "mrp": 849
  },
  {
   "id": 371,
-  "category": "Personal Care",
-  "subcategory": "Neck Massager",
-  "name": "Neck Massager",
-  "cogs": 2487.43,
-  "weight": 1.3431,
+  "category": "Uncategorized",
+  "subcategory": "Other",
+  "name": "Other",
+  "cogs": 855.56,
+  "weight": 0.0,
+  "gst": 0.18,
   "variants": 1,
-  "example": "Five Finger Massager",
-  "matched_family": "Five Finger Neck Massager",
-  "gst": 0.05,
-  "gst_mapped": true
+  "example": "Laptop Holder",
+  "matched_family": "",
+  "mrp": 0
  },
  {
   "id": 372,
-  "category": "Body Support",
-  "subcategory": "Car Essentials Bundle",
-  "name": "Car Essentials Bundle",
-  "cogs": 2909.81,
-  "weight": 0.0,
-  "variants": 1,
-  "example": "Frido Leather Car Comfort Bundle - Beige",
-  "matched_family": "",
-  "gst": 0.18,
-  "gst_mapped": true
+  "category": "Uncategorized",
+  "subcategory": "Other",
+  "name": "Other",
+  "cogs": 974.14,
+  "weight": 1.4492,
+  "gst": 0.05,
+  "variants": 3,
+  "example": "Bamboo Mattress protector( 72*72)",
+  "matched_family": "Mattress Protector",
+  "mrp": 849
  },
  {
   "id": 373,
-  "category": "Ergo Furniture",
-  "subcategory": "Frido ErgoLuxe Monitor Arm",
+  "category": "Uncategorized",
+  "subcategory": "Other",
   "name": "Other",
-  "cogs": 4218.62,
-  "weight": 2.898,
-  "variants": 1,
-  "example": "Monitor Arm Single Screen",
-  "matched_family": "Monitor Arm",
+  "cogs": 1027.65,
+  "weight": 1.785,
   "gst": 0.18,
-  "gst_mapped": true
+  "variants": 53,
+  "example": "Frido Active Casual sneakers - Aqua Blue UK-8",
+  "matched_family": "Active Casual Sneakers",
+  "mrp": 0
  },
  {
   "id": 374,
-  "category": "Maternity & Baby Care",
-  "subcategory": "Baby Stroller",
-  "name": "Baby Stroller",
-  "cogs": 7454.96,
-  "weight": 0.0,
-  "variants": 1,
-  "example": "Baby Stroller",
-  "matched_family": "",
+  "category": "Uncategorized",
+  "subcategory": "Other",
+  "name": "Other",
+  "cogs": 1202.78,
+  "weight": 2.9106,
   "gst": 0.18,
-  "gst_mapped": false
+  "variants": 1,
+  "example": "Maternity U Shaped Pillow",
+  "matched_family": "Maternity Pillow",
+  "mrp": 2999
  },
  {
   "id": 375,
-  "category": "Ergo Furniture",
-  "subcategory": "Monitor Arm",
-  "name": "Monitor Arm",
-  "cogs": 8519.9,
-  "weight": 2.898,
-  "variants": 1,
-  "example": "Monitor Arm Double Screen",
-  "matched_family": "Monitor Arm",
+  "category": "Uncategorized",
+  "subcategory": "Other",
+  "name": "Other",
+  "cogs": 1336.37,
+  "weight": 2.9106,
   "gst": 0.18,
-  "gst_mapped": true
+  "variants": 2,
+  "example": "Frido Maternity U-Shaped Pillow - Grey",
+  "matched_family": "Maternity Pillow",
+  "mrp": 2999
  },
  {
   "id": 376,
-  "category": "Ergo Furniture",
-  "subcategory": "Chairs",
-  "name": "Chairs",
-  "cogs": 10849.95,
-  "weight": 93.4983,
-  "variants": 1,
-  "example": "Studio Chair",
-  "matched_family": "Chair",
+  "category": "Uncategorized",
+  "subcategory": "Other",
+  "name": "Other",
+  "cogs": 1394.49,
+  "weight": 6.719,
   "gst": 0.18,
-  "gst_mapped": true
+  "variants": 1,
+  "example": "Combo-Cervical Butterfly Pillow - Blue - Pack of 2",
+  "matched_family": "Cervical Butterfly Pillow",
+  "mrp": 1999
  },
  {
   "id": 377,
+  "category": "Uncategorized",
+  "subcategory": "Other",
+  "name": "Other",
+  "cogs": 2487.43,
+  "weight": 1.3431,
+  "gst": 0.05,
+  "variants": 1,
+  "example": "Five Finger Massager",
+  "matched_family": "Five Finger Neck Massager",
+  "mrp": 0
+ },
+ {
+  "id": 378,
+  "category": "Uncategorized",
+  "subcategory": "Other",
+  "name": "Other",
+  "cogs": 2909.81,
+  "weight": 0.0,
+  "gst": 0.18,
+  "variants": 1,
+  "example": "Frido Leather Car Comfort Bundle - Beige",
+  "matched_family": "",
+  "mrp": 2999
+ },
+ {
+  "id": 379,
+  "category": "Uncategorized",
+  "subcategory": "Other",
+  "name": "Other",
+  "cogs": 4218.62,
+  "weight": 2.898,
+  "gst": 0.18,
+  "variants": 1,
+  "example": "Monitor Arm Single Screen",
+  "matched_family": "Monitor Arm",
+  "mrp": 0
+ },
+ {
+  "id": 380,
+  "category": "Uncategorized",
+  "subcategory": "Other",
+  "name": "Other",
+  "cogs": 7454.96,
+  "weight": 0.0,
+  "gst": 0.18,
+  "variants": 1,
+  "example": "Baby Stroller",
+  "matched_family": "",
+  "mrp": 0
+ },
+ {
+  "id": 381,
+  "category": "Uncategorized",
+  "subcategory": "Other",
+  "name": "Other",
+  "cogs": 8519.9,
+  "weight": 2.898,
+  "gst": 0.18,
+  "variants": 1,
+  "example": "Monitor Arm Double Screen",
+  "matched_family": "Monitor Arm",
+  "mrp": 0
+ },
+ {
+  "id": 382,
+  "category": "Uncategorized",
+  "subcategory": "Other",
+  "name": "Other",
+  "cogs": 10849.95,
+  "weight": 93.4983,
+  "gst": 0.18,
+  "variants": 2,
+  "example": "Studio Chair",
+  "matched_family": "Chair",
+  "mrp": 0
+ },
+ {
+  "id": 383,
+  "category": "Uncategorized",
+  "subcategory": "Other",
+  "name": "Other",
+  "cogs": 13936.88,
+  "weight": 255.0,
+  "gst": 0.18,
+  "variants": 2,
+  "example": "Electric Standing Desk (150x70 cm) Black",
+  "matched_family": "Electric Standing Desk",
+  "mrp": 0
+ },
+ {
+  "id": 384,
+  "category": "Uncategorized",
+  "subcategory": "Other",
+  "name": "Other",
+  "cogs": 13966.56,
+  "weight": 255.0,
+  "gst": 0.18,
+  "variants": 3,
+  "example": "Electric Standing Desk (120x60 cm) Black",
+  "matched_family": "Electric Standing Desk",
+  "mrp": 0
+ },
+ {
+  "id": 385,
+  "category": "Uncategorized",
+  "subcategory": "Other",
+  "name": "Other",
+  "cogs": 15577.76,
+  "weight": 255.0,
+  "gst": 0.18,
+  "variants": 1,
+  "example": "Electric Standing Desk (150x70 cm) Walnut",
+  "matched_family": "Electric Standing Desk",
+  "mrp": 0
+ },
+ {
+  "id": 386,
   "category": "Insoles",
   "subcategory": "Other Services",
   "name": "Other Services",
   "cogs": 0.0,
   "weight": 0.0,
+  "gst": 0.18,
   "variants": 1,
   "example": "3D Foot Scan Service Fees",
   "matched_family": "",
-  "gst": 0.18,
-  "gst_mapped": false
+  "mrp": 0
  },
  {
-  "id": 378,
+  "id": 387,
   "category": "Others",
   "subcategory": "Others",
   "name": "Others",
   "cogs": 0.0,
   "weight": 0.0,
+  "gst": 0.18,
   "variants": 3,
   "example": "Coupon Charges",
   "matched_family": "",
-  "gst": 0.18,
-  "gst_mapped": false
+  "mrp": 0
  },
  {
-  "id": 379,
+  "id": 388,
   "category": "Body Support",
   "subcategory": "Pillow Trial Pack Combo",
   "name": "Pillow Trial Pack Combo",
   "cogs": 1239.88,
   "weight": 0.0,
+  "gst": 0.18,
   "variants": 1,
   "example": "Pillow Trial Pack Combo",
   "matched_family": "",
-  "gst": 0.18,
-  "gst_mapped": false
+  "mrp": 3299
  },
  {
-  "id": 380,
+  "id": 389,
   "category": "Ergo Furniture",
   "subcategory": "Portable Standing Desk",
   "name": "Portable Standing Desk",
   "cogs": 5266.64,
   "weight": 15.904,
+  "gst": 0.18,
   "variants": 3,
   "example": "Frido Portable Standing Desk Black",
   "matched_family": "Portable Standing Desk",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 10999
  },
  {
-  "id": 381,
+  "id": 390,
   "category": "Ortho Footwear",
   "subcategory": "Puneri Chappal",
   "name": "Puneri Chappal",
   "cogs": 933.91,
   "weight": 1.4438,
+  "gst": 0.05,
   "variants": 48,
   "example": "Frido Puneri Chappal - Men - Tan-6",
   "matched_family": "Puneri Chappal",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 1999
  },
  {
-  "id": 382,
+  "id": 391,
   "category": "Mobility",
   "subcategory": "Recliner Electric Whhelchair",
   "name": "Recliner Electric Whhelchair",
   "cogs": 35987.74,
   "weight": 77.5854,
+  "gst": 0.05,
   "variants": 1,
   "example": "Frido Heavy Duty Recliner Electric Wheelchair EL-FNN03",
   "matched_family": "Heavy Duty Recliner Electric Wheelchair",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
-  "id": 383,
+  "id": 392,
   "category": "Others",
   "subcategory": "Shipping Charges",
   "name": "Shipping Charges",
   "cogs": 0.0,
   "weight": 0.0,
+  "gst": 0.18,
   "variants": 2,
   "example": "Shipping Charges",
   "matched_family": "",
-  "gst": 0.18,
-  "gst_mapped": false
+  "mrp": 0
  },
  {
-  "id": 384,
+  "id": 393,
   "category": "Ortho Footwear",
   "subcategory": "Silicone Gel Insole",
   "name": "Silicone Gel Insole",
   "cogs": 153.25,
   "weight": 0.3942,
+  "gst": 0.18,
   "variants": 5,
   "example": "Frido Silicone Gel Insole - L",
   "matched_family": "Silicone Gel Insole",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 499
  },
  {
-  "id": 385,
+  "id": 394,
   "category": "Body Support",
   "subcategory": "Sleep Plus Memory Foam Pillow",
   "name": "Sleep Plus Memory Foam Pillow",
   "cogs": 497.84,
   "weight": 1.98,
+  "gst": 0.18,
   "variants": 3,
   "example": "Frido Sleep Plus Memory Foam Pillow - Yellow",
   "matched_family": "Memory Foam Pillow",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
-  "id": 386,
+  "id": 395,
   "category": "Body Support",
   "subcategory": "Sleep combo 4\" 2 combo",
   "name": "Sleep combo 4\" 2 combo",
   "cogs": 1181.05,
   "weight": 0.0,
+  "gst": 0.18,
   "variants": 1,
   "example": "Sleep combo 4\" 2 combo",
   "matched_family": "",
-  "gst": 0.18,
-  "gst_mapped": false
+  "mrp": 0
  },
  {
-  "id": 387,
+  "id": 396,
   "category": "Body Support",
   "subcategory": "Slim Seat Cushion",
   "name": "Slim Seat Cushion",
   "cogs": 304.46,
   "weight": 2.3037,
+  "gst": 0.18,
   "variants": 4,
   "example": "Frido Slim Seat Cushion - Tan",
   "matched_family": "Slim Seat Cushion",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 1299
  },
  {
-  "id": 388,
+  "id": 397,
   "category": "Mobility",
   "subcategory": "Smart Recliner Mattress",
   "name": "Smart Recliner Mattress",
   "cogs": 15128.93,
   "weight": 70.2152,
+  "gst": 0.18,
   "variants": 1,
   "example": "Frido Smart Recliner Mattress",
   "matched_family": "Recliner Mattress",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 28999
  },
  {
-  "id": 389,
+  "id": 398,
   "category": "Body Support",
   "subcategory": "Sofa Back Rest",
   "name": "Sofa Back Rest",
   "cogs": 399.86,
   "weight": 0.0,
+  "gst": 0.18,
   "variants": 2,
   "example": "Sofa Backrest - Premium Grey",
   "matched_family": "",
-  "gst": 0.18,
-  "gst_mapped": false
+  "mrp": 1199
  },
  {
-  "id": 390,
+  "id": 399,
   "category": "Body Support",
   "subcategory": "Sofa Back Rest",
   "name": "Sofa Back Rest",
   "cogs": 431.66,
   "weight": 0.0,
+  "gst": 0.18,
   "variants": 1,
   "example": "Sofa Backrest - Premium Bluish Grey",
   "matched_family": "",
-  "gst": 0.18,
-  "gst_mapped": false
+  "mrp": 1199
  },
  {
-  "id": 391,
+  "id": 400,
   "category": "Ortho Footwear",
   "subcategory": "Sports Sock",
   "name": "Sports Sock",
   "cogs": 97.76,
   "weight": 0.299,
+  "gst": 0.05,
   "variants": 14,
   "example": "Active socks ankle length- Cyan- Small",
   "matched_family": "Active Socks - Ankle Length",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 399
  },
  {
-  "id": 392,
+  "id": 401,
   "category": "Ortho Footwear",
   "subcategory": "Sports Sock",
   "name": "Sports Sock",
   "cogs": 102.43,
   "weight": 0.299,
+  "gst": 0.05,
   "variants": 12,
   "example": "Active socks quarter length-Cyan-L",
   "matched_family": "quarter length",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 399
  },
  {
-  "id": 393,
+  "id": 402,
   "category": "Body Support",
   "subcategory": "Travel Neck Pillow",
   "name": "Travel Neck Pillow",
   "cogs": 217.3,
   "weight": 0.9241,
+  "gst": 0.18,
   "variants": 2,
   "example": "Frido Travel Neck Pillow- Core Black (CP)",
   "matched_family": "Travel Neck Pillow",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 1699
  },
  {
-  "id": 394,
+  "id": 403,
   "category": "Body Support",
   "subcategory": "Travel Neck Pillow",
   "name": "Travel Neck Pillow",
   "cogs": 401.96,
   "weight": 0.9241,
+  "gst": 0.18,
   "variants": 7,
   "example": "Travel Neck Pillow",
   "matched_family": "Travel Neck Pillow",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 1699
  },
  {
-  "id": 395,
+  "id": 404,
   "category": "Mobility",
   "subcategory": "Travel Wheelchair",
   "name": "Travel Wheelchair",
   "cogs": 6152.81,
   "weight": 29.4,
+  "gst": 0.05,
   "variants": 1,
   "example": "Travel Wheelchair (Frido Foldable Travel Wheelchair - AP-FNN01)",
   "matched_family": "Travel Wheelchair (Frido Foldable Travel Wheelchair - AP-FNN01)",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
-  "id": 396,
+  "id": 405,
   "category": "Mobility",
   "subcategory": "Travel Wheelchair Plus",
   "name": "Travel Wheelchair Plus",
   "cogs": 6388.14,
   "weight": 36.609,
+  "gst": 0.05,
   "variants": 1,
   "example": "Frido Foldable Travel Wheelchair Plus",
   "matched_family": "Foldable Travel Plus Wheelchair",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
-  "id": 397,
+  "id": 406,
   "category": "Ortho Footwear",
   "subcategory": "Ultimate Barefoot Sock Shoe",
   "name": "Ultimate Barefoot Sock Shoe",
   "cogs": 395.2,
   "weight": 0.3366,
-  "variants": 4,
-  "example": "Frido Barefoot Classic L - Core Black",
-  "matched_family": "Barefoot Sock Shoe Pro",
   "gst": 0.18,
-  "gst_mapped": true
+  "variants": 4,
+  "example": "Frido Barefoot\u00a0Classic L - Core Black",
+  "matched_family": "Barefoot Sock Shoe Pro",
+  "mrp": 2299
  },
  {
-  "id": 398,
+  "id": 407,
   "category": "Ortho Footwear",
   "subcategory": "Ultimate Barefoot Sock Shoe",
   "name": "Ultimate Barefoot Sock Shoe",
   "cogs": 416.82,
   "weight": 0.3366,
+  "gst": 0.18,
   "variants": 5,
   "example": "Frido Barefoot Sock Shoe Classic - L",
   "matched_family": "Barefoot Sock Shoe Pro",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 2299
  },
  {
-  "id": 399,
+  "id": 408,
   "category": "Ortho Footwear",
   "subcategory": "Ultimate Barefoot Sock Shoe",
   "name": "Ultimate Barefoot Sock Shoe",
   "cogs": 440.78,
   "weight": 0.3366,
+  "gst": 0.18,
   "variants": 15,
   "example": "Frido Barefoot Sock Shoe Pro - XL",
   "matched_family": "Barefoot Sock Shoe Pro",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 2299
  },
  {
-  "id": 400,
+  "id": 409,
   "category": "Body Support",
   "subcategory": "Ultimate Car Comfort Bundle - Black",
   "name": "Ultimate Car Comfort Bundle - Black",
   "cogs": 1055.36,
   "weight": 0.0,
+  "gst": 0.18,
   "variants": 1,
   "example": "Ultimate Car Comfort Bundle - Black",
   "matched_family": "",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 2999
  },
  {
-  "id": 401,
+  "id": 410,
   "category": "Body Support",
   "subcategory": "Ultimate Car Comfort Bundle - Grey",
   "name": "Ultimate Car Comfort Bundle - Grey",
   "cogs": 1055.36,
   "weight": 0.0,
+  "gst": 0.18,
   "variants": 1,
   "example": "Ultimate Car Comfort Bundle - Grey",
   "matched_family": "",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 2999
  },
  {
-  "id": 402,
+  "id": 411,
   "category": "Body Support",
   "subcategory": "Ultimate Car Wedge Seat Cushion",
   "name": "Ultimate Car Wedge Seat Cushion",
   "cogs": 356.93,
   "weight": 3.384,
+  "gst": 0.05,
   "variants": 1,
   "example": "Ultimate Car Wedge Seat Cushion - Grey",
   "matched_family": "Car Wedge Seat Cushion",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 1199
  },
  {
-  "id": 403,
+  "id": 412,
   "category": "Body Support",
   "subcategory": "Ultimate Car Wedge Seat Cushion",
   "name": "Ultimate Car Wedge Seat Cushion",
   "cogs": 365.41,
   "weight": 3.384,
+  "gst": 0.05,
   "variants": 1,
   "example": "Ultimate Car Wedge Seat Cushion - Black",
   "matched_family": "Car Wedge Seat Cushion",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 1199
  },
  {
-  "id": 404,
+  "id": 413,
   "category": "Body Support",
   "subcategory": "Ultimate Car Wedge Seat Cushion - Black Pack of 2",
   "name": "Ultimate Car Wedge Seat Cushion - Black Pack of 2",
   "cogs": 730.83,
   "weight": 3.384,
+  "gst": 0.05,
   "variants": 1,
   "example": "Ultimate Car Wedge Seat Cushion - Black Pack of 2",
   "matched_family": "Car Wedge Seat Cushion",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 1199
  },
  {
-  "id": 405,
+  "id": 414,
   "category": "Body Support",
   "subcategory": "Ultimate Coccyx Seat Cushion",
   "name": "Ultimate Coccyx Seat Cushion",
   "cogs": 545.08,
   "weight": 3.4722,
+  "gst": 0.05,
   "variants": 2,
   "example": "Frido Ultimate Coccyx Seat Cushion",
   "matched_family": "Coccyx Seat Cushion",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 1593
  },
  {
-  "id": 406,
+  "id": 415,
   "category": "Body Support",
   "subcategory": "Ultimate Coccyx Seat Cushion",
   "name": "Ultimate Coccyx Seat Cushion",
   "cogs": 674.26,
   "weight": 3.4722,
+  "gst": 0.05,
   "variants": 1,
   "example": "Frido Ultimate Coccyx Seat Cushion - Large",
   "matched_family": "Coccyx Seat Cushion",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 1593
  },
  {
-  "id": 407,
+  "id": 416,
   "category": "Body Support",
   "subcategory": "Ultimate Contour Cervical Pillow",
   "name": "Ultimate Contour Cervical Pillow",
   "cogs": 454.29,
   "weight": 3.2879,
+  "gst": 0.18,
   "variants": 4,
   "example": "Ultimate Contour Cervical Neck Pillow",
   "matched_family": "Contour Cervical Pillow",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
-  "id": 408,
+  "id": 417,
   "category": "Insoles",
   "subcategory": "Ultimate Flat Feet Combo",
   "name": "Ultimate Flat Feet Combo",
   "cogs": 663.28,
   "weight": 0.0,
+  "gst": 0.18,
   "variants": 1,
   "example": "Ultimate Flat Feet Combo - M",
   "matched_family": "",
-  "gst": 0.18,
-  "gst_mapped": false
+  "mrp": 2599
  },
  {
-  "id": 409,
+  "id": 418,
   "category": "Insoles",
   "subcategory": "Ultimate Flat Feet Combo",
   "name": "Ultimate Flat Feet Combo",
   "cogs": 674.94,
   "weight": 0.0,
+  "gst": 0.18,
   "variants": 1,
   "example": "Ultimate Flat Feet Combo - L",
   "matched_family": "",
-  "gst": 0.18,
-  "gst_mapped": false
+  "mrp": 2599
  },
  {
-  "id": 410,
+  "id": 419,
   "category": "Insoles",
   "subcategory": "Ultimate Flat Feet Combo - S",
   "name": "Ultimate Flat Feet Combo - S",
   "cogs": 659.04,
   "weight": 0.0,
+  "gst": 0.18,
   "variants": 1,
   "example": "Ultimate Flat Feet Combo - S",
   "matched_family": "",
-  "gst": 0.18,
-  "gst_mapped": false
+  "mrp": 2599
  },
  {
-  "id": 411,
+  "id": 420,
   "category": "Body Support",
   "subcategory": "Ultimate Lumbar Cushion",
   "name": "Ultimate Lumbar Cushion",
   "cogs": 636.77,
   "weight": 3.081,
+  "gst": 0.18,
   "variants": 3,
   "example": "Ultimate Lumber Cushion-Grey",
   "matched_family": "Back Lumbar Cushion",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
-  "id": 412,
+  "id": 421,
   "category": "Body Support",
   "subcategory": "Ultimate Mattress Topper Cover",
   "name": "Ultimate Mattress Topper Cover",
   "cogs": 420.53,
   "weight": 1.8239,
+  "gst": 0.05,
   "variants": 1,
   "example": "Mattress Cover 60*78 - Grey",
   "matched_family": "Mattress Cover",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
-  "id": 413,
+  "id": 422,
   "category": "Body Support",
   "subcategory": "Ultimate Pro Backrest Cushion",
   "name": "Ultimate Pro Backrest Cushion",
   "cogs": 473.7,
   "weight": 3.9589,
+  "gst": 0.18,
   "variants": 1,
   "example": "Ultimate Pro Backrest Cushion",
   "matched_family": "Car Backrest Cushion",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
-  "id": 414,
+  "id": 423,
   "category": "Body Support",
   "subcategory": "Ultimate Pro Seat Cushion",
   "name": "Ultimate Pro Seat Cushion",
   "cogs": 536.07,
   "weight": 6.348,
+  "gst": 0.05,
   "variants": 1,
   "example": "Ultimate Pro Seat Cushion",
   "matched_family": "Pro Seat Cushion",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 1699
  },
  {
-  "id": 415,
+  "id": 424,
   "category": "Body Support",
   "subcategory": "Ultimate Sleep Pillow - Gel Cloud",
   "name": "Ultimate Sleep Pillow - Gel Cloud",
   "cogs": 590.53,
   "weight": 0.4088,
+  "gst": 0.18,
   "variants": 1,
   "example": "Frido Ultimate Sleep Pillow - Gel Cloud (Side Sleeping-4\")",
   "matched_family": "Gel Cloud",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
-  "id": 416,
+  "id": 425,
   "category": "Body Support",
   "subcategory": "Ultimate Socket Seat Cushion",
   "name": "Ultimate Socket Seat Cushion",
   "cogs": 589.07,
   "weight": 2.812,
+  "gst": 0.05,
   "variants": 1,
   "example": "Frido Ultimate Socket Seat Cushion (Double Hole)",
   "matched_family": "Socket Seat Cushion",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 1699
  },
  {
-  "id": 417,
+  "id": 426,
   "category": "Body Support",
   "subcategory": "Ultimate Tailbone Pain Relief Seat Cushion",
   "name": "Ultimate Tailbone Pain Relief Seat Cushion",
   "cogs": 541.9,
   "weight": 4.598,
+  "gst": 0.05,
   "variants": 3,
   "example": "Ultimate Tailbone Pain Relief Seat Cushion",
   "matched_family": "Tailbone Pain Relief Cushion",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 1593
  },
  {
-  "id": 418,
+  "id": 427,
   "category": "Mobility",
   "subcategory": "Walker",
   "name": "Walker",
   "cogs": 1171.66,
   "weight": 23.716,
+  "gst": 0.05,
   "variants": 1,
   "example": "Frido Walker",
   "matched_family": "Frido Walker Prime",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
-  "id": 419,
+  "id": 428,
   "category": "Body Support",
   "subcategory": "Wedge Cushion W + Lap Desk Pillow Blue",
   "name": "Wedge Cushion W + Lap Desk Pillow Blue",
   "cogs": 1942.51,
   "weight": 20.3344,
+  "gst": 0.18,
   "variants": 1,
   "example": "Wedge Cushion W + Lap Desk Pillow Blue",
   "matched_family": "Lap Desk Pillow",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 3299
  },
  {
-  "id": 420,
+  "id": 429,
   "category": "Body Support",
   "subcategory": "Wedge Cushion W + Lap Desk Pillow G",
   "name": "Wedge Cushion W + Lap Desk Pillow G",
   "cogs": 1942.51,
   "weight": 20.3344,
+  "gst": 0.18,
   "variants": 1,
   "example": "Wedge Cushion W + Lap Desk Pillow G",
   "matched_family": "Lap Desk Pillow",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 3299
  },
  {
-  "id": 421,
+  "id": 430,
   "category": "Body Support",
   "subcategory": "Wedge Plus Cushion - B + Wedge Plus Neckrest - B",
   "name": "Wedge Plus Cushion - B + Wedge Plus Neckrest - B",
   "cogs": 946.41,
   "weight": 1.8375,
+  "gst": 0.18,
   "variants": 1,
   "example": "Wedge Plus Cushion - B + Wedge Plus Neckrest - B",
   "matched_family": "Wedge Plus Neckrest Cushion",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 2199
  },
  {
-  "id": 422,
+  "id": 431,
   "category": "Body Support",
   "subcategory": "Wedge Plus Cushion - BP + Wedge Plus Neckrest - BP",
   "name": "Wedge Plus Cushion - BP + Wedge Plus Neckrest - BP",
   "cogs": 946.41,
   "weight": 1.8375,
+  "gst": 0.18,
   "variants": 1,
   "example": "Wedge Plus Cushion - BP + Wedge Plus Neckrest - BP",
   "matched_family": "Wedge Plus Neckrest Cushion",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 2199
  },
  {
-  "id": 423,
+  "id": 432,
   "category": "Body Support",
   "subcategory": "Wedge Plus Cushion - CB + Wedge Plus Neckrest - CB",
   "name": "Wedge Plus Cushion - CB + Wedge Plus Neckrest - CB",
   "cogs": 946.41,
   "weight": 1.8375,
+  "gst": 0.18,
   "variants": 1,
   "example": "Wedge Plus Cushion - CB + Wedge Plus Neckrest - CB",
   "matched_family": "Wedge Plus Neckrest Cushion",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 2199
  },
  {
-  "id": 424,
+  "id": 433,
   "category": "Body Support",
   "subcategory": "Wedge Plus Cushion - LC + Wedge Plus Neckrest - LC",
   "name": "Wedge Plus Cushion - LC + Wedge Plus Neckrest - LC",
   "cogs": 946.41,
   "weight": 1.8375,
+  "gst": 0.18,
   "variants": 1,
   "example": "Wedge Plus Cushion - LC + Wedge Plus Neckrest - LC",
   "matched_family": "Wedge Plus Neckrest Cushion",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 2199
  },
  {
-  "id": 425,
+  "id": 434,
   "category": "Body Support",
   "subcategory": "Wedge Plus Cushion - MY + Wedge Plus Neckrest - MY",
   "name": "Wedge Plus Cushion - MY + Wedge Plus Neckrest - MY",
   "cogs": 946.41,
   "weight": 1.8375,
+  "gst": 0.18,
   "variants": 1,
   "example": "Wedge Plus Cushion - MY + Wedge Plus Neckrest - MY",
   "matched_family": "Wedge Plus Neckrest Cushion",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 2199
  },
  {
-  "id": 426,
+  "id": 435,
   "category": "Body Support",
   "subcategory": "Wedge Plus Cushion - SG + Wedge Plus Neckrest - SG",
   "name": "Wedge Plus Cushion - SG + Wedge Plus Neckrest - SG",
   "cogs": 946.41,
   "weight": 1.8375,
+  "gst": 0.18,
   "variants": 1,
   "example": "Wedge Plus Cushion - SG + Wedge Plus Neckrest - SG",
   "matched_family": "Wedge Plus Neckrest Cushion",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 2199
  },
  {
-  "id": 427,
+  "id": 436,
   "category": "Body Support",
   "subcategory": "Wedge Plus Cushion - SGRN + Wedge Plus Neckrest - SGRN",
   "name": "Wedge Plus Cushion - SGRN + Wedge Plus Neckrest - SGRN",
   "cogs": 946.41,
   "weight": 1.8375,
+  "gst": 0.18,
   "variants": 1,
   "example": "Wedge Plus Cushion - SGRN + Wedge Plus Neckrest - SGRN",
   "matched_family": "Wedge Plus Neckrest Cushion",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 2199
  },
  {
-  "id": 428,
+  "id": 437,
   "category": "Body Support",
   "subcategory": "Wedge Plus Cushion - TB + Wedge Plus Neckrest - TB",
   "name": "Wedge Plus Cushion - TB + Wedge Plus Neckrest - TB",
   "cogs": 946.41,
   "weight": 1.8375,
+  "gst": 0.18,
   "variants": 1,
   "example": "Wedge Plus Cushion - TB + Wedge Plus Neckrest - TB",
   "matched_family": "Wedge Plus Neckrest Cushion",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 2199
  },
  {
-  "id": 429,
+  "id": 438,
   "category": "Body Support",
   "subcategory": "Wedge Plus Cushion - W + Wedge Plus Neckrest - W",
   "name": "Wedge Plus Cushion - W + Wedge Plus Neckrest - W",
   "cogs": 946.41,
   "weight": 1.8375,
+  "gst": 0.18,
   "variants": 1,
   "example": "Wedge Plus Cushion - W + Wedge Plus Neckrest - W",
   "matched_family": "Wedge Plus Neckrest Cushion",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 2199
  },
  {
-  "id": 430,
+  "id": 439,
   "category": "Body Support",
   "subcategory": "Wedge Plus Cushion - WG + Wedge Plus Neckrest - WG",
   "name": "Wedge Plus Cushion - WG + Wedge Plus Neckrest - WG",
   "cogs": 946.41,
   "weight": 1.8375,
+  "gst": 0.18,
   "variants": 1,
   "example": "Wedge Plus Cushion - WG + Wedge Plus Neckrest - WG",
   "matched_family": "Wedge Plus Neckrest Cushion",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 2199
  },
  {
-  "id": 431,
+  "id": 440,
   "category": "Body Support",
   "subcategory": "Wedge Plus Cushion Black + Lap Desk Pillow Black",
   "name": "Wedge Plus Cushion Black + Lap Desk Pillow Black",
   "cogs": 2017.95,
   "weight": 20.3344,
+  "gst": 0.18,
   "variants": 1,
   "example": "Wedge Plus Cushion Black + Lap Desk Pillow Black",
   "matched_family": "Lap Desk Pillow",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 2199
  },
  {
-  "id": 432,
+  "id": 441,
   "category": "Body Support",
   "subcategory": "Wedge Plus Cushion TB+ Lap Desk Pillow Blue",
   "name": "Wedge Plus Cushion TB+ Lap Desk Pillow Blue",
   "cogs": 2017.95,
   "weight": 20.3344,
+  "gst": 0.18,
   "variants": 1,
   "example": "Wedge Plus Cushion TB+ Lap Desk Pillow Blue",
   "matched_family": "Lap Desk Pillow",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 2199
  },
  {
-  "id": 433,
+  "id": 442,
   "category": "Body Support",
   "subcategory": "Wedge Plus Cushion W + Lap Desk Pillow B",
   "name": "Wedge Plus Cushion W + Lap Desk Pillow B",
   "cogs": 2017.95,
   "weight": 20.3344,
+  "gst": 0.18,
   "variants": 1,
   "example": "Wedge Plus Cushion W + Lap Desk Pillow B",
   "matched_family": "Lap Desk Pillow",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 2199
  },
  {
-  "id": 434,
+  "id": 443,
   "category": "Body Support",
   "subcategory": "Wedge Plus Cushion WG + Lap Desk Pillow G",
   "name": "Wedge Plus Cushion WG + Lap Desk Pillow G",
   "cogs": 2017.95,
   "weight": 20.3344,
+  "gst": 0.18,
   "variants": 1,
   "example": "Wedge Plus Cushion WG + Lap Desk Pillow G",
   "matched_family": "Lap Desk Pillow",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 2199
  },
  {
-  "id": 435,
+  "id": 444,
   "category": "Body Support",
   "subcategory": "Wedge Plus Neckrest Cushion",
   "name": "Wedge Plus Neckrest Cushion",
   "cogs": 292.27,
   "weight": 1.8375,
+  "gst": 0.18,
   "variants": 10,
   "example": "Frido Wedge Plus Neckrest Cushion - Black",
   "matched_family": "Wedge Plus Neckrest Cushion",
-  "gst": 0.18,
-  "gst_mapped": true
- },
- {
-  "id": 436,
-  "category": "Mobility",
-  "subcategory": "Wheelchair Spares",
-  "name": "Wheelchair Spares",
-  "cogs": 8.41,
-  "weight": 33.0752,
-  "variants": 1,
-  "example": "SSS100 Spares",
-  "matched_family": "Wheelchair",
-  "gst": 0.05,
-  "gst_mapped": true
- },
- {
-  "id": 437,
-  "category": "Mobility",
-  "subcategory": "Wheelchair Spares",
-  "name": "Wheelchair Spares",
-  "cogs": 21.2,
-  "weight": 0.8,
-  "variants": 1,
-  "example": "C Pin",
-  "matched_family": "Arcatron Go - C Pin",
-  "gst": 0.05,
-  "gst_mapped": true
- },
- {
-  "id": 438,
-  "category": "Mobility",
-  "subcategory": "Wheelchair Spares",
-  "name": "Wheelchair Spares",
-  "cogs": 74.2,
-  "weight": 33.0752,
-  "variants": 1,
-  "example": "Acessories- Armrest",
-  "matched_family": "Wheelchair",
-  "gst": 0.05,
-  "gst_mapped": true
- },
- {
-  "id": 439,
-  "category": "Mobility",
-  "subcategory": "Wheelchair Spares",
-  "name": "Wheelchair Spares",
-  "cogs": 265.0,
-  "weight": 33.0752,
-  "variants": 1,
-  "example": "FPA007 Spares",
-  "matched_family": "Wheelchair",
-  "gst": 0.05,
-  "gst_mapped": true
- },
- {
-  "id": 440,
-  "category": "Mobility",
-  "subcategory": "Wheelchair Spares",
-  "name": "Wheelchair Spares",
-  "cogs": 327.14,
-  "weight": 1.008,
-  "variants": 1,
-  "example": "Frido Joystick Cover AC-FNN01",
-  "matched_family": "Joystick Cover",
-  "gst": 0.05,
-  "gst_mapped": true
- },
- {
-  "id": 441,
-  "category": "Mobility",
-  "subcategory": "Wheelchair Spares",
-  "name": "Wheelchair Spares",
-  "cogs": 413.4,
-  "weight": 33.0752,
-  "variants": 1,
-  "example": "Caster Wheels",
-  "matched_family": "Wheelchair",
-  "gst": 0.05,
-  "gst_mapped": true
- },
- {
-  "id": 442,
-  "category": "Mobility",
-  "subcategory": "Wheelchair Spares",
-  "name": "Wheelchair Spares",
-  "cogs": 434.6,
-  "weight": 33.0752,
-  "variants": 2,
-  "example": "Accessories- Caster Wheel@5%",
-  "matched_family": "Wheelchair",
-  "gst": 0.05,
-  "gst_mapped": true
- },
- {
-  "id": 443,
-  "category": "Mobility",
-  "subcategory": "Wheelchair Spares",
-  "name": "Wheelchair Spares",
-  "cogs": 498.2,
-  "weight": 6.0,
-  "variants": 1,
-  "example": "Frido Go Armrest Cushion.",
-  "matched_family": "Arcatron Go-Armrest Cushion",
-  "gst": 0.05,
-  "gst_mapped": true
- },
- {
-  "id": 444,
-  "category": "Mobility",
-  "subcategory": "Wheelchair Spares",
-  "name": "Wheelchair Spares",
-  "cogs": 798.18,
-  "weight": 33.0752,
-  "variants": 1,
-  "example": "Ass-TSC",
-  "matched_family": "Wheelchair",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
   "id": 445,
   "category": "Mobility",
   "subcategory": "Wheelchair Spares",
   "name": "Wheelchair Spares",
-  "cogs": 3847.8,
+  "cogs": 8.41,
   "weight": 33.0752,
-  "variants": 1,
-  "example": "25.6V 12Ah LFP battery - Wheelchair",
-  "matched_family": "Wheelchair",
   "gst": 0.05,
-  "gst_mapped": true
+  "variants": 1,
+  "example": "SSS100 Spares",
+  "matched_family": "Wheelchair",
+  "mrp": 0
  },
  {
   "id": 446,
   "category": "Mobility",
   "subcategory": "Wheelchair Spares",
   "name": "Wheelchair Spares",
-  "cogs": 21316.56,
-  "weight": 33.0752,
-  "variants": 1,
-  "example": "Frido Go AP",
-  "matched_family": "Wheelchair",
+  "cogs": 21.2,
+  "weight": 0.8,
   "gst": 0.05,
-  "gst_mapped": true
+  "variants": 1,
+  "example": "C Pin",
+  "matched_family": "Arcatron Go - C Pin",
+  "mrp": 0
  },
  {
   "id": 447,
   "category": "Mobility",
   "subcategory": "Wheelchair Spares",
   "name": "Wheelchair Spares",
-  "cogs": 25747.36,
+  "cogs": 74.2,
   "weight": 33.0752,
-  "variants": 1,
-  "example": "Frido Go SP",
-  "matched_family": "Wheelchair",
   "gst": 0.05,
-  "gst_mapped": true
+  "variants": 1,
+  "example": "Acessories- Armrest",
+  "matched_family": "Wheelchair",
+  "mrp": 0
  },
  {
   "id": 448,
+  "category": "Mobility",
+  "subcategory": "Wheelchair Spares",
+  "name": "Wheelchair Spares",
+  "cogs": 265.0,
+  "weight": 33.0752,
+  "gst": 0.05,
+  "variants": 1,
+  "example": "FPA007 Spares",
+  "matched_family": "Wheelchair",
+  "mrp": 0
+ },
+ {
+  "id": 449,
+  "category": "Mobility",
+  "subcategory": "Wheelchair Spares",
+  "name": "Wheelchair Spares",
+  "cogs": 327.14,
+  "weight": 1.008,
+  "gst": 0.05,
+  "variants": 1,
+  "example": "Frido Joystick Cover AC-FNN01",
+  "matched_family": "Joystick Cover",
+  "mrp": 0
+ },
+ {
+  "id": 450,
+  "category": "Mobility",
+  "subcategory": "Wheelchair Spares",
+  "name": "Wheelchair Spares",
+  "cogs": 413.4,
+  "weight": 33.0752,
+  "gst": 0.05,
+  "variants": 1,
+  "example": "Caster Wheels",
+  "matched_family": "Wheelchair",
+  "mrp": 0
+ },
+ {
+  "id": 451,
+  "category": "Mobility",
+  "subcategory": "Wheelchair Spares",
+  "name": "Wheelchair Spares",
+  "cogs": 434.6,
+  "weight": 33.0752,
+  "gst": 0.05,
+  "variants": 2,
+  "example": "Accessories- Caster Wheel@5%",
+  "matched_family": "Wheelchair",
+  "mrp": 0
+ },
+ {
+  "id": 452,
+  "category": "Mobility",
+  "subcategory": "Wheelchair Spares",
+  "name": "Wheelchair Spares",
+  "cogs": 498.2,
+  "weight": 6.0,
+  "gst": 0.05,
+  "variants": 1,
+  "example": "Frido Go Armrest Cushion.",
+  "matched_family": "Arcatron Go-Armrest Cushion",
+  "mrp": 0
+ },
+ {
+  "id": 453,
+  "category": "Mobility",
+  "subcategory": "Wheelchair Spares",
+  "name": "Wheelchair Spares",
+  "cogs": 798.18,
+  "weight": 33.0752,
+  "gst": 0.05,
+  "variants": 1,
+  "example": "Ass-TSC",
+  "matched_family": "Wheelchair",
+  "mrp": 0
+ },
+ {
+  "id": 454,
+  "category": "Mobility",
+  "subcategory": "Wheelchair Spares",
+  "name": "Wheelchair Spares",
+  "cogs": 3847.8,
+  "weight": 33.0752,
+  "gst": 0.05,
+  "variants": 1,
+  "example": "25.6V 12Ah LFP battery - Wheelchair",
+  "matched_family": "Wheelchair",
+  "mrp": 0
+ },
+ {
+  "id": 455,
+  "category": "Mobility",
+  "subcategory": "Wheelchair Spares",
+  "name": "Wheelchair Spares",
+  "cogs": 21316.56,
+  "weight": 33.0752,
+  "gst": 0.05,
+  "variants": 1,
+  "example": "Frido Go AP",
+  "matched_family": "Wheelchair",
+  "mrp": 0
+ },
+ {
+  "id": 456,
+  "category": "Mobility",
+  "subcategory": "Wheelchair Spares",
+  "name": "Wheelchair Spares",
+  "cogs": 25747.36,
+  "weight": 33.0752,
+  "gst": 0.05,
+  "variants": 1,
+  "example": "Frido Go SP",
+  "matched_family": "Wheelchair",
+  "mrp": 0
+ },
+ {
+  "id": 457,
   "category": "Mobility",
   "subcategory": "Wheelchair Upgrades",
   "name": "Wheelchair Upgrades",
   "cogs": 1081.99,
   "weight": 33.0752,
+  "gst": 0.05,
   "variants": 1,
   "example": "Frido Self-to-attendant Joystick Converter AC-DNN01",
   "matched_family": "Wheelchair",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
-  "id": 449,
+  "id": 458,
   "category": "Ortho Footwear",
   "subcategory": "Winter socks",
   "name": "Winter socks",
   "cogs": 262.94,
   "weight": 0.3096,
+  "gst": 0.05,
   "variants": 5,
   "example": "Winter socks - Grey(Small-Medium)",
   "matched_family": "Winter Socks",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 799
  },
  {
-  "id": 450,
+  "id": 459,
   "category": "Orthotics",
   "subcategory": "Wrist Brace",
   "name": "Wrist Brace",
   "cogs": 134.14,
   "weight": 0.1224,
+  "gst": 0.05,
   "variants": 2,
   "example": "Frido Orthotics Wrist Brace Women Left",
   "matched_family": "Wrist Brace",
-  "gst": 0.05,
-  "gst_mapped": true
+  "mrp": 0
  },
  {
-  "id": 451,
+  "id": 460,
   "category": "Orthotics",
   "subcategory": "Wrist Brace",
   "name": "Wrist Brace",
   "cogs": 139.44,
   "weight": 0.1224,
+  "gst": 0.05,
   "variants": 2,
   "example": "Frido Orthotics Wrist Brace Men Left",
   "matched_family": "Wrist Brace",
-  "gst": 0.05,
-  "gst_mapped": true
- },
- {
-  "id": 452,
-  "category": "Ergo Furniture",
-  "subcategory": "Frido ErgoLuxe Studio Chair",
-  "name": "Frido ErgoLuxe Studio Chair",
-  "cogs": 10850,
-  "weight": 84.084,
-  "variants": 3,
-  "example": "Frido ErgoLuxe Studio Chair – Auburn",
-  "matched_family": "ErgoLuxe Studio Chairs",
-  "gst": 0.18,
-  "gst_mapped": true
+  "mrp": 0
  }
 ]
