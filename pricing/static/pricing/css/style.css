@@ -1,0 +1,239 @@
+/* Frido Pricing Builder — clean, high-contrast, large-type UI */
+:root{
+  --bg:#eef2f7; --surface:#ffffff; --surface2:#f5f8fc; --line:#d7e0ec;
+  --ink:#10243f; --ink2:#3f5066; --muted:#5b6b82;
+  --accent:#1e6bff; --accent-dark:#1551d6; --green:#0f9d6b; --red:#e23b3b;
+  --edit:#fff7e6; --edit-border:#f0c66b; --radius:14px;
+  --shadow:0 2px 10px rgba(20,40,80,.07);
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  color:var(--ink);
+  font-family:"Segoe UI",Inter,system-ui,-apple-system,Arial,sans-serif;
+  font-size:16px; line-height:1.45; -webkit-font-smoothing:antialiased;
+  height:100vh; overflow:hidden; display:flex; flex-direction:column;   /* whole app fits one screen */
+  /* soft brand backdrop, matching the login page */
+  background:radial-gradient(1200px 520px at 50% -12%, #e8eefc 0%, var(--bg) 58%);
+}
+.hidden{display:none !important}
+
+/* ---------- top bar ---------- */
+.topbar{
+  flex:0 0 auto;
+  display:flex; justify-content:space-between; align-items:center;
+  padding:12px 26px; background:var(--surface); border-top:3px solid var(--accent); border-bottom:1px solid var(--line);
+  z-index:20; box-shadow:var(--shadow);
+}
+.brand-pill{font-size:10.5px;font-weight:800;text-transform:uppercase;letter-spacing:.05em;
+  color:var(--accent-dark);background:#e1ecff;border:1px solid #b9d2ff;border-radius:999px;padding:3px 9px;margin-left:10px}
+.brand{display:flex; align-items:center; gap:14px; text-decoration:none; color:inherit}
+.brand-logo{height:40px;width:auto;display:block}
+.topbar h1{font-size:24px;margin:0;font-weight:800;letter-spacing:-.01em}
+.sub{margin:3px 0 0;color:var(--muted);font-size:14px;font-weight:600}
+.topbar-actions{display:flex;gap:12px;align-items:center}
+.cogs-drop{cursor:pointer;display:inline-flex;align-items:center;gap:6px;border-style:dashed}
+.cogs-drop.dragover{border-color:var(--accent);color:var(--accent);background:#eaf1ff;border-style:solid}
+.cogs-drop.busy{opacity:.7;pointer-events:none}
+.logout-form{margin:0}
+.user-chip{font-size:13px;font-weight:700;color:var(--muted);padding:0 4px 0 8px;border-left:1px solid var(--line)}
+
+/* ---------- login page ---------- */
+body.login-page{height:100vh;overflow:hidden;display:flex;align-items:center;justify-content:center;position:relative;
+  background:radial-gradient(1100px 600px at 50% -10%, #e8eefc 0%, var(--bg) 60%)}
+/* animated brand-colour background (Frido vibe) */
+.login-bg{position:absolute;inset:0;z-index:0;overflow:hidden}
+.blob{position:absolute;border-radius:50%;filter:blur(70px);opacity:.45;will-change:transform}
+.blob.b1{width:440px;height:440px;background:#1e6bff;top:-140px;left:-110px;animation:blobA 16s ease-in-out infinite}
+.blob.b2{width:400px;height:400px;background:#7b5cff;bottom:-160px;right:-90px;animation:blobB 20s ease-in-out infinite}
+.blob.b3{width:320px;height:320px;background:#21c08a;top:42%;left:64%;animation:blobC 18s ease-in-out infinite}
+.blob.b4{width:300px;height:300px;background:#ff7eb0;bottom:8%;left:6%;animation:blobA 22s ease-in-out infinite reverse}
+@keyframes blobA{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(60px,40px) scale(1.12)}}
+@keyframes blobB{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(-50px,-30px) scale(1.15)}}
+@keyframes blobC{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(-40px,50px) scale(.9)}}
+@media (prefers-reduced-motion: reduce){ .blob{animation:none} }
+.login-wrap{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;gap:14px;width:380px;max-width:92vw}
+.login-card{
+  background:var(--surface);border:1px solid var(--line);border-radius:18px;box-shadow:0 12px 40px rgba(16,36,63,.16);
+  padding:32px 32px 26px;width:100%;display:flex;flex-direction:column;border-top:4px solid var(--accent);
+}
+.login-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px}
+.login-logo{height:36px;width:auto;display:block}
+.login-pill{font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.05em;
+  color:var(--accent-dark);background:#e1ecff;border:1px solid #b9d2ff;border-radius:999px;padding:4px 10px}
+.login-title{margin:0;font-size:23px;font-weight:800;color:var(--ink)}
+.login-sub{margin:4px 0 18px;color:var(--muted);font-size:13.5px;font-weight:600}
+.login-label{font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);margin:10px 0 5px}
+.login-input{
+  background:var(--surface);border:1.5px solid var(--line);color:var(--ink);border-radius:9px;
+  padding:11px 12px;font-size:15px;font-weight:600;
+}
+.login-input:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 2px rgba(30,107,255,.15)}
+.login-btn{
+  margin-top:18px;border:none;border-radius:10px;padding:12px;font-size:15px;font-weight:800;color:#fff;
+  background:var(--accent);cursor:pointer;transition:.15s;
+}
+.login-btn:hover{background:var(--accent-dark)}
+.login-error{background:#fdecec;border:1px solid var(--red);color:#a11;padding:10px 12px;border-radius:9px;font-size:13px;font-weight:700;margin-bottom:6px}
+.login-notice{margin:16px 0 0;font-size:12px;font-weight:600;color:var(--muted);text-align:center;border-top:1px solid var(--line);padding-top:14px}
+.login-foot{margin:0;font-size:12.5px;font-weight:600;color:var(--muted)}
+.login-foot .heart{color:#e23b6d}
+.btn{
+  border:none;border-radius:10px;padding:12px 20px;font-size:15px;font-weight:700;
+  cursor:pointer;transition:.15s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 3px 10px rgba(30,107,255,.3)}
+.btn-primary:hover{background:var(--accent-dark)}
+.btn-ghost{background:var(--surface2);color:var(--ink);border:2px solid var(--line)}
+.btn-ghost:hover{border-color:var(--accent);color:var(--accent)}
+
+/* ---------- layout ---------- */
+.layout{flex:1 1 auto;min-height:0;display:grid;grid-template-columns:290px 1fr;gap:0}
+.panel{
+  padding:18px 20px;border-right:2px solid var(--line);
+  background:var(--surface);height:100%;overflow-y:auto;
+}
+.panel h2{margin:0 0 6px;font-size:21px;font-weight:800}
+.hint{color:var(--muted);font-size:14px;margin:0 0 22px;font-weight:600}
+.group{margin-bottom:26px}
+.group-title{
+  display:block;font-size:13px;text-transform:uppercase;letter-spacing:.06em;
+  color:var(--accent);font-weight:800;margin-bottom:14px;border-bottom:2px solid var(--line);padding-bottom:7px;
+}
+.control{margin-bottom:20px}
+.control label{display:block;font-size:16px;margin-bottom:9px;font-weight:700;color:var(--ink)}
+.control label small{color:var(--muted);font-weight:600;font-size:13px;margin-left:4px}
+.control-row{display:flex;align-items:center;gap:12px}
+.control-row input[type=range]{flex:1;accent-color:var(--accent);height:8px;cursor:pointer}
+.num{
+  width:78px;background:var(--surface);border:2px solid var(--line);color:var(--ink);
+  border-radius:9px;padding:9px 8px;font-size:17px;font-weight:800;text-align:right;
+}
+.num:focus{outline:none;border-color:var(--accent)}
+.unit{color:var(--muted);font-size:15px;font-weight:700;width:16px}
+
+.adv-toggle{
+  width:100%;background:var(--surface2);border:2px solid var(--line);color:var(--ink);
+  border-radius:11px;padding:13px 16px;font-size:16px;font-weight:800;cursor:pointer;
+  text-align:left;margin:6px 0 20px;transition:.15s;
+}
+.adv-toggle:hover{border-color:var(--accent);color:var(--accent)}
+.adv-toggle .chev{display:inline-block;width:18px;color:var(--accent);font-size:14px}
+.adv-panel{margin-bottom:6px}
+
+.warn{
+  background:#fdecec;border:2px solid var(--red);color:#a11;
+  padding:14px;border-radius:11px;font-size:14px;font-weight:700;
+}
+
+/* ---------- content ---------- */
+.content{padding:10px 18px 12px;height:100%;min-height:0;display:flex;flex-direction:column;overflow:hidden}
+.filters{
+  flex:0 0 auto;
+  display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:8px;
+  background:transparent;padding:0;border:none;box-shadow:none;
+}
+.filter{display:flex;align-items:center;gap:8px}
+.filter.grow{flex:1;min-width:180px}
+/* labels are redundant (placeholders/default options say it) — hide to save height */
+.filter label{display:none}
+.filter select,.filter input{
+  background:var(--surface);border:1.5px solid var(--line);color:var(--ink);
+  border-radius:9px;padding:8px 11px;font-size:14px;font-weight:600;min-width:150px;width:100%;
+}
+.filter select:focus,.filter input:focus{outline:none;border-color:var(--accent)}
+.denom-pill{margin-left:auto;text-align:right}
+.denom-pill label{display:block}
+.denom-pill span{font-weight:800;font-size:26px;color:var(--green)}
+
+.table-wrap{
+  flex:1 1 auto;min-height:0;
+  border:1px solid var(--line);border-radius:var(--radius);overflow-x:hidden;overflow-y:auto;
+  background:var(--surface);box-shadow:var(--shadow);
+}
+/* fit every column inside the window — no horizontal scroll */
+table{border-collapse:separate;border-spacing:0;width:100%;font-size:13px;table-layout:fixed;font-variant-numeric:tabular-nums}
+table td:first-child,table th:first-child{width:15%}
+table td:last-child,table th:last-child{width:34px}
+thead th{
+  position:sticky;top:0;background:#102a4d;color:#fff;
+  text-align:right;padding:10px 5px;font-weight:800;font-size:12px;white-space:normal;
+  vertical-align:bottom;z-index:5;letter-spacing:0;line-height:1.2;
+}
+thead th small{display:block;font-weight:500;font-size:10px;color:#9db7e0;margin-top:1px;text-transform:none}
+thead th:first-child{text-align:left}
+tbody td{padding:14px 5px;text-align:right;border-bottom:1px solid var(--line);white-space:nowrap;font-weight:800;font-size:14.5px;color:var(--ink);overflow:hidden;text-overflow:ellipsis}
+tbody td:first-child{text-align:left}
+/* keep the intermediate cost columns a touch lighter, but still bold + large */
+tbody td:nth-child(4),tbody td:nth-child(5),tbody td:nth-child(6){color:#46586f}
+tbody tr:nth-child(even){background:var(--surface2)}
+tbody tr:hover{background:#e8f0ff}
+.sticky-left{position:sticky;left:0;background:var(--surface);z-index:6;box-shadow:2px 0 4px rgba(0,0,0,.04)}
+tbody tr:nth-child(even) td.sticky-left{background:var(--surface2)}
+tbody tr:hover td.sticky-left{background:#e8f0ff}
+.pname{font-weight:800;font-size:13.5px;color:var(--ink);line-height:1.25;
+  display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;white-space:normal;word-break:break-word}
+.pcat{font-size:11.5px;color:var(--muted);font-weight:600;margin-top:2px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.vbadge{font-size:11px;background:#e1ecff;border:1px solid #b9d2ff;color:var(--accent-dark);border-radius:6px;padding:1px 6px;margin-left:5px;font-weight:800;vertical-align:middle}
+.pinbadge{font-size:11px;background:#fff2cc;border:1px solid #f0c66b;color:#7a5500;border-radius:6px;padding:1px 6px;margin-left:5px;font-weight:800;vertical-align:middle}
+.th-sel{display:flex;align-items:center;gap:8px;cursor:pointer}
+.th-sel input{width:17px;height:17px;cursor:pointer}
+.prow{display:flex;align-items:flex-start;gap:10px}
+.prow .rowsel{width:17px;height:17px;margin-top:2px;cursor:pointer;flex:none}
+.pinfo{min-width:0;overflow:hidden}
+tbody tr.selrow{background:#dbe8ff !important}
+tbody tr.selrow td.sticky-left{background:#dbe8ff !important}
+.selbar{
+  flex:0 0 auto;
+  display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;
+  background:#102a4d;color:#fff;border-radius:9px;padding:6px 14px;margin-bottom:8px;box-shadow:var(--shadow);
+}
+.selbar #selCount{font-weight:800;font-size:14px;white-space:nowrap}
+.selbar-actions{display:flex;gap:8px;flex-wrap:wrap}
+.selbar-actions .btn{padding:7px 12px;font-size:13px}
+.selbar .btn-ghost{background:transparent;color:#dbe8ff;border-color:#3a567f}
+.selbar .btn-ghost:hover{color:#fff;border-color:#fff}
+.cell-edit{
+  width:100%;max-width:100%;box-sizing:border-box;background:#fff8e8;color:#7a5500;font-weight:800;
+  border:2px solid var(--edit-border);border-radius:9px;padding:13px 6px;text-align:right;font-size:15px;
+}
+/* hide number spinner arrows so the full number is visible */
+.cell-edit::-webkit-outer-spin-button,
+.cell-edit::-webkit-inner-spin-button{ -webkit-appearance:none; margin:0; }
+.cell-edit[type=number]{ -moz-appearance:textfield; appearance:textfield; }
+.cell-edit:hover{border-color:#e0a93e}
+.cell-edit:focus{outline:none;border-color:var(--accent);background:#fff;box-shadow:0 0 0 2px rgba(30,107,255,.15)}
+select.cell-edit{appearance:none;-webkit-appearance:none;text-align:center;text-align-last:center;cursor:pointer;padding:10px 4px}
+.sp{color:var(--green);font-weight:800;font-size:16px}
+.offer{font-weight:800;font-size:16.5px;color:var(--accent-dark);background:#eaf1ff}
+.disc-pos{color:var(--green);font-weight:800}
+.disc-neg{color:var(--red);font-weight:800}
+.detail-btn{background:var(--surface2);border:2px solid var(--line);color:var(--muted);border-radius:8px;cursor:pointer;padding:5px 4px;font-size:16px;font-weight:800;line-height:1}
+.detail-btn:hover{color:#fff;background:var(--accent);border-color:var(--accent)}
+.rowcount{flex:0 0 auto;color:var(--muted);font-size:14px;margin:8px 0 0;font-weight:700}
+
+/* ---------- drawer ---------- */
+.overlay{position:fixed;inset:0;background:rgba(16,36,63,.45);z-index:30}
+.drawer{
+  position:fixed;top:0;right:0;width:440px;max-width:94vw;height:100vh;
+  background:var(--surface);border-left:2px solid var(--line);z-index:40;
+  padding:24px;overflow-y:auto;box-shadow:-10px 0 40px rgba(16,36,63,.25);
+}
+.drawer-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px;gap:12px}
+.drawer-actions{display:flex;gap:8px;align-items:center;flex:none}
+.drawer-actions .btn{padding:9px 14px;font-size:14px}
+.drawer-head h3{margin:0;font-size:20px;font-weight:800;line-height:1.3}
+.wf-row{display:flex;justify-content:space-between;padding:11px 0;border-bottom:1px solid var(--line);font-size:16px;font-weight:600}
+.wf-row.total{font-weight:800;color:var(--ink);font-size:17px;border-bottom:2px solid var(--line)}
+.wf-row.sub{color:var(--muted);font-size:14px;font-weight:600}
+.wf-row .v{font-variant-numeric:tabular-nums}
+.wf-section{margin:20px 0 8px;font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--accent);font-weight:800}
+
+@media(max-width:900px){
+  /* on narrow screens fall back to normal page scrolling */
+  body{height:auto;overflow:auto;display:block}
+  .layout{display:block}
+  .panel{height:auto;overflow:visible;border-right:none;border-bottom:2px solid var(--line)}
+  .content{height:auto;overflow:visible;display:block}
+  .table-wrap{max-height:70vh}
+}

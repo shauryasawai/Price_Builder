@@ -1,0 +1,243 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="csrf-token" content="{{ csrf_token }}">
+  <title>Frido Pricing Builder</title>
+  <link rel="stylesheet" href="{% static 'pricing/css/style.css' %}">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="https://myfrido.com/" target="_blank" rel="noopener"
+       title="Shop Innovative Ergonomic Products for Pain Relief &amp; Comfort">
+      <img class="brand-logo" src="https://cdn.shopify.com/s/files/1/0553/0419/2034/files/Layer_1_1.png?v=1739439173" alt="Frido">
+      <h1>Pricing Builder</h1>
+      <span class="brand-pill">Internal tool</span>
+    </a>
+    <div class="topbar-actions">
+      <label id="cogsDrop" class="btn btn-ghost cogs-drop" title="Drag &amp; drop a new COGS .xlsx here, or click to choose">
+        <span id="cogsLabel">⬆ Update COGS</span>
+        <input type="file" id="cogsFile" accept=".xlsx,.xls" hidden>
+      </label>
+      <button id="resetBtn" class="btn btn-ghost" type="button">Reset to defaults</button>
+      <button id="exportBtn" class="btn btn-primary" type="button">Export CSV</button>
+      <span class="user-chip" title="Signed in">{{ request.session.user }}</span>
+      <form method="post" action="{% url 'logout' %}" class="logout-form">{% csrf_token %}
+        <button class="btn btn-ghost" type="submit">Log out</button>
+      </form>
+    </div>
+  </header>
+
+  <main class="layout">
+    <!-- ASSUMPTIONS PANEL -->
+    <aside class="panel">
+      <h2>Assumptions</h2>
+
+      <div class="group">
+        <span class="group-title">Key levers</span>
+        <div class="control" data-key="ebitda_pct" data-type="pct">
+          <label>EBITDA Margin <small>% of SP</small></label>
+          <div class="control-row">
+            <input type="range" min="0" max="60" step="0.5">
+            <input type="number" class="num" min="0" step="0.5"><span class="unit">%</span>
+          </div>
+        </div>
+        <div class="control" data-key="logistics_rate" data-type="rate">
+          <label>Forward Logistics Rate <small>₹ / kg × weight</small></label>
+          <div class="control-row">
+            <input type="range" min="0" max="50" step="1">
+            <input type="number" class="num" min="0" step="1"><span class="unit">₹</span>
+          </div>
+        </div>
+      </div>
+
+      <button id="advToggle" class="adv-toggle" type="button" aria-expanded="false">
+        <span class="chev">▸</span> Advanced assumptions
+      </button>
+
+      <div id="advPanel" class="adv-panel hidden">
+        <div class="group">
+          <span class="group-title">% of Selling Price</span>
+          <div class="control" data-key="selling_incentives_pct" data-type="pct">
+            <label>Selling Incentives</label>
+            <div class="control-row">
+              <input type="range" min="0" max="30" step="0.5">
+              <input type="number" class="num" min="0" step="0.5"><span class="unit">%</span>
+            </div>
+          </div>
+          <div class="control" data-key="travelling_pct" data-type="pct">
+            <label>Travelling &amp; Event</label>
+            <div class="control-row">
+              <input type="range" min="0" max="30" step="0.5">
+              <input type="number" class="num" min="0" step="0.5"><span class="unit">%</span>
+            </div>
+          </div>
+          <div class="control" data-key="employee_pct" data-type="pct">
+            <label>Employee Cost</label>
+            <div class="control-row">
+              <input type="range" min="0" max="40" step="0.5">
+              <input type="number" class="num" min="0" step="0.5"><span class="unit">%</span>
+            </div>
+          </div>
+          <div class="control" data-key="office_pct" data-type="pct">
+            <label>Office Overheads</label>
+            <div class="control-row">
+              <input type="range" min="0" max="30" step="0.5">
+              <input type="number" class="num" min="0" step="0.5"><span class="unit">%</span>
+            </div>
+          </div>
+          <div class="control" data-key="pg_finance_pct" data-type="pct">
+            <label>PG / Finance Cost</label>
+            <div class="control-row">
+              <input type="range" min="0" max="30" step="0.5">
+              <input type="number" class="num" min="0" step="0.5"><span class="unit">%</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="group">
+          <span class="group-title">Cost &amp; output</span>
+          <div class="control" data-key="direct_labour_pct" data-type="pct">
+            <label>Direct Labour / Others <small>% of COGS</small></label>
+            <div class="control-row">
+              <input type="range" min="0" max="20" step="0.5">
+              <input type="number" class="num" min="0" step="0.5"><span class="unit">%</span>
+            </div>
+          </div>
+          <div class="control" data-key="round_to" data-type="int">
+            <label>Round SP to nearest</label>
+            <div class="control-row">
+              <input type="range" min="1" max="100" step="1">
+              <input type="number" class="num" min="1" step="1"><span class="unit">₹</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="denomWarn" class="warn hidden">
+        ⚠ The % of selling price levers sum to ≥ 100%. Selling price can't be solved — lower them.
+      </div>
+    </aside>
+
+    <!-- TABLE AREA -->
+    <section class="content">
+      <div class="filters">
+        <div class="filter">
+          <label>Category</label>
+          <select id="catSelect"></select>
+        </div>
+        <div class="filter">
+          <label>Subcategory</label>
+          <select id="subSelect"></select>
+        </div>
+        <div class="filter grow">
+          <label>Search</label>
+          <input type="text" id="searchBox" placeholder="Search product name…">
+        </div>
+      </div>
+
+      <div id="selBar" class="selbar hidden">
+        <span id="selCount">0 selected</span>
+        <div class="selbar-actions">
+          <button id="applyRatesBtn" class="btn btn-primary" type="button">Apply current rates to selected</button>
+          <button id="resetRatesBtn" class="btn btn-ghost" type="button">Reset to global rates</button>
+          <button id="clearSelBtn" class="btn btn-ghost" type="button">Clear selection</button>
+        </div>
+      </div>
+
+      <div class="table-wrap">
+        <table id="priceTable">
+          <thead>
+            <tr>
+              <th class="sticky-left"><label class="th-sel"><input type="checkbox" id="selAll" aria-label="Select all visible products"> Product</label></th>
+              <th>COGS (₹)</th>
+              <th>Weight (kg)</th>
+              <th>Fwd Logistics</th>
+              <th>CM1 Cost</th>
+              <th>CM2 Cost</th>
+              <th>EBITDA %</th>
+              <th>Est. SP <small>(ex-GST)</small></th>
+              <th>Rounded SP</th>
+              <th>GST %</th>
+              <th>Offer Price <small>(incl GST)</small></th>
+              <th>MRP</th>
+              <th>Disc. %</th>
+              <th></th>
+            </tr>
+          </thead>
+          <tbody id="tableBody"></tbody>
+        </table>
+      </div>
+      <p id="rowCount" class="rowcount"></p>
+    </section>
+  </main>
+
+  <!-- Detail drawer -->
+  <div id="drawer" class="drawer hidden">
+    <div class="drawer-head">
+      <h3 id="drawerTitle">Breakdown</h3>
+      <div class="drawer-actions">
+        <button id="drawerDownload" class="btn btn-primary" type="button">↓ Download</button>
+        <button id="drawerClose" class="btn btn-ghost" type="button">✕</button>
+      </div>
+    </div>
+    <div id="drawerBody"></div>
+  </div>
+  <div id="overlay" class="overlay hidden"></div>
+
+  {{ products|json_script:"products-data" }}
+  {{ categories|json_script:"categories-data" }}
+  {{ assumptions|json_script:"assumptions-data" }}
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+  <script src="{% static 'pricing/js/app.js' %}"></script>
+  <script>
+  (function () {
+    var drop = document.getElementById("cogsDrop");
+    var input = document.getElementById("cogsFile");
+    var label = document.getElementById("cogsLabel");
+    if (!drop || !input) return;
+
+    function upload(file) {
+      if (!file) return;
+      if (!/\.(xlsx|xls)$/i.test(file.name)) { alert("Please drop an .xlsx COGS file."); return; }
+      label.textContent = "⏳ Updating…";
+      drop.classList.add("busy");
+      var fd = new FormData();
+      fd.append("file", file);
+      var token = (document.querySelector('meta[name=csrf-token]') || {}).content || "";
+      fetch("{% url 'pricing:upload_cogs' %}", { method: "POST", body: fd, headers: { "X-CSRFToken": token } })
+        .then(function (r) { return r.json(); })
+        .then(function (d) {
+          if (d.ok) {
+            label.textContent = "✓ " + d.total + " products (" + d.added + " new)";
+            setTimeout(function () { location.reload(); }, 900);
+          } else {
+            label.textContent = "⬆ Update COGS";
+            drop.classList.remove("busy");
+            alert("Update failed: " + (d.error || "unknown error"));
+          }
+        })
+        .catch(function (e) {
+          label.textContent = "⬆ Update COGS";
+          drop.classList.remove("busy");
+          alert("Upload error: " + e);
+        });
+    }
+
+    input.addEventListener("change", function () { upload(input.files[0]); });
+    ["dragenter", "dragover"].forEach(function (ev) {
+      drop.addEventListener(ev, function (e) { e.preventDefault(); e.stopPropagation(); drop.classList.add("dragover"); });
+    });
+    ["dragleave", "drop"].forEach(function (ev) {
+      drop.addEventListener(ev, function (e) { e.preventDefault(); e.stopPropagation(); drop.classList.remove("dragover"); });
+    });
+    drop.addEventListener("drop", function (e) {
+      var f = e.dataTransfer && e.dataTransfer.files && e.dataTransfer.files[0];
+      upload(f);
+    });
+  })();
+  </script>
+</body>
+</html>

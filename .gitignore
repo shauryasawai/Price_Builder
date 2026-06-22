@@ -1,0 +1,20 @@
+# Secrets / local config
+.env
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Django
+db.sqlite3
+staticfiles/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# NOTE: data/ IS committed — its reference files (item_master.xlsx,
+# product_master.csv, product_pricing.xlsx) are needed by the COGS upload
+# pipeline on Vercel. Only the runtime-uploaded copy is ignored:
+data/cogs_current.xlsx

@@ -1,0 +1,45 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sign in · Frido Pricing Builder</title>
+  <link rel="stylesheet" href="{% static 'pricing/css/style.css' %}">
+</head>
+<body class="login-page">
+  <div class="login-bg" aria-hidden="true">
+    <span class="blob b1"></span>
+    <span class="blob b2"></span>
+    <span class="blob b3"></span>
+    <span class="blob b4"></span>
+  </div>
+  <div class="login-wrap">
+    <form class="login-card" method="post" action="">
+      {% csrf_token %}
+      <div class="login-head">
+        <img class="login-logo" src="https://cdn.shopify.com/s/files/1/0553/0419/2034/files/Layer_1_1.png?v=1739439173" alt="Frido">
+        <span class="login-pill">Internal tool</span>
+      </div>
+      <h1 class="login-title">Pricing Builder</h1>
+      <p class="login-sub">For the Frido internal team only · sign in to continue</p>
+
+      {% if form_error %}
+        <div class="login-error">Invalid username or password. Please try again.</div>
+      {% endif %}
+
+      <label class="login-label" for="id_username">Username</label>
+      <input class="login-input" type="text" name="username" id="id_username" autocomplete="username" autofocus required>
+
+      <label class="login-label" for="id_password">Password</label>
+      <input class="login-input" type="password" name="password" id="id_password" autocomplete="current-password" required>
+
+      <input type="hidden" name="next" value="{{ next }}">
+      <button class="login-btn" type="submit">Sign in</button>
+
+      <p class="login-notice">🔒 Authorised Frido team members only. Do not share your credentials.</p>
+    </form>
+    <p class="login-foot">Made with <span class="heart">♥</span> by an intern</p>
+  </div>
+</body>
+</html>
