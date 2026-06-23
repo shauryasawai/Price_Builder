@@ -5978,5 +5978,44 @@
   "example": "Frido Orthotics Wrist Brace Men Left",
   "matched_family": "Wrist Brace",
   "mrp": 0
- }
+ },
+ {
+    "id": 461,
+    "category": "Ergo Furniture",
+    "subcategory": "Frido Ergoluxe Electric Standing Desk 150x70 cm",
+    "name": "Electric Standing Desk (150x70 cm)",
+    "cogs": 13937,
+    "weight": 38.28,
+    "gst": 0.18,
+    "variants": 2,
+    "example": "Electric Standing Desk (150x70 cm) Black",
+    "matched_family": "Electric Standing Desk",
+    "mrp": 48000
+  },
+  {
+    "id": 462,
+    "category": "Ergo Furniture",
+    "subcategory": "Frido Ergoluxe Electric Standing Desk 150x70 cm",
+    "name": "Electric Standing Desk (150x70 cm) Walnut",
+    "cogs": 15578,
+    "weight": 38.28,
+    "gst": 0.18,
+    "variants": 1,
+    "example": "Electric Standing Desk (150x70 cm) Walnut",
+    "matched_family": "Electric Standing Desk",
+    "mrp": 48000
+  },
+  {
+    "id": 463,
+    "category": "Ergo Furniture",
+    "subcategory": "Frido Ergoluxe Electric Standing Desk 120x60 cm",
+    "name": "Electric Standing Desk (120x60 cm)",
+    "cogs": 13967,
+    "weight": 38.28,
+    "gst": 0.18,
+    "variants": 3,
+    "example": "Electric Standing Desk (120x60 cm) Black",
+    "matched_family": "Electric Standing Desk",
+    "mrp": 45000
+  }
 ]
